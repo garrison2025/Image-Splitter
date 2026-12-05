@@ -1,2 +1,10 @@
-# V1.3 release state
-Preview only; 32 planned routes and derived 326 assignments. Original Semrush files and commercial research remain private. Mapping is not implementation evidence. No production domain, real contact mailbox, verified platform sizes, CMP, ad ID or Search Console property. Never publish the preview as an indexed production site. Full QA pending.
+# V1.3 release state — preview implementation
+- Scope: 32 planned static product routes (25 EN + 7 ES), 326 derived keyword-to-route/section/test mappings. This is a code mapping, not 326 tested SEO features. The raw commercial dataset remains private.
+- Implemented code: separate Astro shell and React/Vite local workspace; basic grid, fixed tiles, diagonal and polygon, guide dragging, selected output, local batch, ZIP, PDF, GIF frame extraction and animated tile encoding, composition, dimensions, color, crop, resize, perspective, social custom dimensions; sample and JSON settings, theme controls.
+- Known incomplete or unverified: per-file rule overrides and retry, true worker/streaming memory control, frame loop/disposal fidelity and time-range selection, full platform simulations and verified presets, transparent sprite trim, individual layer controls, crop/perspective draggable handles and rotation, proper cross-tool non-destructive chain rather than retaining original file, pixel-level and mobile physical test suite, complete SEO section anchoring, original per-page examples/FAQ and full Spanish error copy. Public metadata is the V1.3 planned metadata; the preview UI discloses unfinished work.
+- LOCAL: not independently built in the current offline environment.
+- GITHUB: branch commits; CI workflow provides build, numerical tests and browser smoke tests; inspect actual outcome before merge. No dependency lockfile yet; generate and review lock before production.
+- CLOUDFLARE: not configured, no live URL confirmed.
+- SEO_LIVE: noindex on both builds; no sitemap or production canonical/hreflang deployment, Search Console unconfigured.
+- ADS: no ad scripts, no publisher ID, CMP or consent configuration. Isolation must be verified across two origins before ads are ever enabled.
+- No domain purchase or GO recommendation. Research gate remains PENDING_NEW_ENTRANT_VALIDATION.

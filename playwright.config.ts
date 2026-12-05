@@ -1,0 +1,2 @@
+import {defineConfig} from '@playwright/test';
+export default defineConfig({testDir:'./tests/browser',timeout:45000,workers:1,reporter:'list',use:{baseURL:'http://localhost:4173',headless:true,trace:'retain-on-failure',acceptDownloads:true},webServer:[{command:'npm run preview:site',url:'http://localhost:4173',timeout:60000,reuseExistingServer:!process.env.CI},{command:'npm run preview:editor',url:'http://localhost:4174',timeout:60000,reuseExistingServer:!process.env.CI}]});
