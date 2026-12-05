@@ -49,3 +49,8 @@ test('worker tile encoding preserves odd pixel dimensions',async({page})=>{
  await ed.getByTestId('generate').click();await expect(ed.getByText('21 files ready to save')).toBeVisible({timeout:30000});
  const ev=page.waitForEvent('download');await ed.getByRole('button',{name:'Download sample_01_001.png'}).click();const png=readFileSync(await (await ev).path());expect(png.readUInt32BE(16)).toBe(171);expect(png.readUInt32BE(20)).toBe(300);
 });
+
+test('poster assembly preview shows sheets, and crop chain replays original',async({page})=>{
+ await page.goto('/split-image-for-printing/');let ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Try an original sample'}).click();await expect(ed.locator('.paper-map button')).toHaveCount(4);await ed.getByRole('button',{name:'R2 C2'}).click();await expect(ed.locator('.print-preview small')).toContainText('4/4');
+ await page.goto('/crop-image/');ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Try an original sample'}).click();await expect(ed.getByText('1200 × 900 px',{exact:true})).toBeVisible();await ed.getByLabel('Width (0 = all)',{exact:true}).fill('600');await ed.getByLabel('Height (0 = all)',{exact:true}).fill('300');await expect(ed.getByText('600 × 300 px',{exact:true})).toBeVisible();await ed.getByRole('button',{name:'Apply & continue to splitter'}).click();await expect(ed.getByText('600 × 300 px · 9 pieces')).toBeVisible();await ed.getByTestId('generate').click();await expect(ed.getByText('9 files ready to save')).toBeVisible();const ev=page.waitForEvent('download');await ed.getByRole('button',{name:'Download sample_01_001.png'}).click();const png=readFileSync(await (await ev).path());expect(png.readUInt32BE(16)).toBe(200);expect(png.readUInt32BE(20)).toBe(100);
+});

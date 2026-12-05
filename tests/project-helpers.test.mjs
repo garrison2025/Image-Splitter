@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {posterLayout,remapOverrides} from '../editor/src/project-helpers.mjs';
+const settings={paper:'A4',paperW:210,paperH:297,printMode:'size',posterW:370,posterH:544,paperMargin:10,overlap:10,autoPaperOrientation:false,preservePosterRatio:false};
+test('poster orientation uses no more sheets and ratio option fits',()=>{const img={width:1200,height:900},a=posterLayout(img,settings),b=posterLayout(img,{...settings,autoPaperOrientation:true}),c=posterLayout(img,{...settings,preservePosterRatio:true});assert.equal(a.pages.length,4);assert(b.pages.length<=a.pages.length);assert(Math.abs(c.w/c.h-4/3)<1e-9);assert(c.w<=370&&c.h<=544)});
+test('batch overrides follow reordered and removed files',()=>{assert.deepEqual(remapOverrides({0:{rows:2},2:{rows:4}},[2,0,1]),{0:{rows:4},1:{rows:2}});assert.deepEqual(remapOverrides({0:{rows:2},2:{rows:4}},[1,2]),{1:{rows:4}})});
