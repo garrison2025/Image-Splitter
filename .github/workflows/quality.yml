@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '24'
       - name: Install (lockfile required before production)
         run: |
           if test -f package-lock.json; then npm ci; else npm install --no-fund; fi

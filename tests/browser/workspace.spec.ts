@@ -1,6 +1,7 @@
 
 import {test,expect} from '@playwright/test';
-import routes from '../../src/data/routes.json';
+import {readFileSync} from 'node:fs';
+const routes=JSON.parse(readFileSync(new URL('../../src/data/routes.json',import.meta.url),'utf8'));
 test('all 32 routes render real editor and unique title',async({page,request})=>{
  const titles=new Set<string>();for(const r of routes){const response=await request.get(r.route);expect(response.ok()).toBeTruthy();const html=await response.text();expect(html).toContain('noindex');expect(html).toContain(r.h1);expect(html).toContain('iframe');titles.add(r.title)}expect(titles.size).toBe(32);
 });

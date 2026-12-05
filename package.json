@@ -13,13 +13,13 @@
     "preview:editor": "vite preview --config editor/vite.config.ts --host localhost --port 4174"
   },
   "engines": {
-    "node": ">=22.12.0"
+    "node": ">=24.0.0"
   },
   "dependencies": {
-    "astro": "6.4.6",
+    "astro": "7.4.14",
     "react": "19.2.0",
     "react-dom": "19.2.0",
-    "fflate": "0.8.2",
+    "fflate": "0.8.3",
     "pdf-lib": "1.17.1",
     "gifuct-js": "2.1.2",
     "gifenc": "1.0.3"
