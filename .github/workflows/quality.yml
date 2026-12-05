@@ -1,0 +1,54 @@
+name: Build and verify image workspace
+on:
+  push:
+    branches: [main, v1.3-preview]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '0 3 5 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: quality-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ASTRO_TELEMETRY_DISABLED: '1'
+      PUBLIC_EDITOR_ORIGIN: 'http://localhost:4174'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install (lockfile required before production)
+        run: |
+          if test -f package-lock.json; then npm ci; else npm install --no-fund; fi
+      - name: Geometry tests
+        run: npm test
+      - name: Build both static outputs
+        run: |
+          npm run build
+          npm run build:editor
+          npm run check:seo
+          node scripts/check-assets.mjs
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Browser smoke tests
+        run: npm run test:browser
+      - name: Dependency vulnerability report
+        if: always()
+        run: npm audit --omit=dev --audit-level=high
+      - name: Store test evidence and generated lockfile
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-qa
+          path: |
+            package-lock.json
+            test-results/
+          if-no-files-found: warn
+          retention-days: 7
