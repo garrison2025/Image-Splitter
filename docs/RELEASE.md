@@ -1,0 +1,25 @@
+# V1.3 release state — preview implementation
+- Scope: 32 planned static product routes (25 EN + 7 ES), 326 derived keyword-to-route/section/test mappings. This is a code mapping, not 326 tested SEO features. The raw commercial dataset remains private.
+- Implemented code: separate Astro shell and React/Vite local workspace; basic grid, fixed tiles, diagonal and polygon, guide dragging, selected output, local batch, ZIP, PDF, GIF frame extraction and animated tile encoding, composition, dimensions, color, crop, resize, perspective, social custom dimensions; sample and JSON settings, theme controls.
+- Known incomplete or unverified: per-file rule overrides and retry, true worker/streaming memory control, frame loop/disposal fidelity and time-range selection, full platform simulations and verified presets, transparent sprite trim, individual layer controls, crop/perspective draggable handles and rotation, proper cross-tool non-destructive chain rather than retaining original file, pixel-level and mobile physical test suite, complete SEO section anchoring, original per-page examples/FAQ and full Spanish error copy. Public metadata is the V1.3 planned metadata; the preview UI discloses unfinished work.
+- LOCAL: not independently built in the current offline environment.
+- GITHUB: branch commits; CI workflow provides build, numerical tests and browser smoke tests; inspect actual outcome before merge. No dependency lockfile yet; generate and review lock before production.
+- CLOUDFLARE: not configured, no live URL confirmed.
+- SEO_LIVE: noindex on both builds; no sitemap or production canonical/hreflang deployment, Search Console unconfigured.
+- ADS: no ad scripts, no publisher ID, CMP or consent configuration. Isolation must be verified across two origins before ads are ever enabled.
+- No domain purchase or GO recommendation. Research gate remains PENDING_NEW_ENTRANT_VALIDATION.
+
+## Subsequent preview changes
+Added a parameterized crop/color chain replayed from original source, geometry overrides per input, partial batch failures and retry input selection, synchronous original sample generation, related links and FAQ markup. These are implementation changes pending independent browser tests; batch preview/reorder override persistence, worker memory and full chain undo remain open. CI at dc7859ec: both builds and geometry tests passed; dependency audit zero vulnerabilities; grid ZIP passed; route assertion (HTML entity encoding), sample PDF and Spanish mobile failed. Re-run after fixes.
+
+- CI 01b9361f / run 47581389664: all existing four browser smoke tests, both builds, geometry tests and production dependency audit passed. New changes add 43 intent-specific content anchors, image header preflight, async ZIP and cross-origin DOM check; these require a fresh run. No production gate is marked complete.
+
+- CI d71b3542 / run 47581660374 passed all five browser tests, both builds, SEO anchors and production dependency audit. Subsequent implementation: source-loop parser, GIF time clipping/speed/loop UI, frame playback, sprite transparent trim with source-offset metadata, profile/grid and carousel previews with reverse export numbering. These require fresh tests. Real social platform layout verification and GIF disposal/alpha fidelity across a broader fixture set remain open.
+
+- Added transferable cropped bitmap Web Worker encoding for ordinary grid/polygon tiles with serial queue, termination on cancel, and fallback when Worker/OffscreenCanvas is unavailable; canvas allocations now enforce device-sized pixel caps. Worker coverage is not the full V1.3 worker architecture (color, GIF, PDF and sprite work still partly main-thread). Added odd-pixel downloaded PNG check. Pending new CI.
+
+- CI 5170b180 / runs 47582028252 and 47582032646 passed. Reviewed actual desktop and mobile screenshots: desktop canvas top clipped; mobile requires long scroll. This update adds poster orientation/ratio and sheet assembly previews, a 50 mm calibration marker where margins permit, reorder-preserving batch rules, v2 settings files containing edit chain (no images), and desktop canvas layout adjustments. New tests verify preview and crop-chain PNG dimensions. Physical printing and Safari remain external gates.
+
+- Added GIF decoded-header/buffer/frame guards, background disposal handling, explicit transparent palette entries, built-in GIF sample, and real uploaded GIF/PNG sprite export fixtures checking output dimensions, frame delays, loop and alpha, and metadata offsets. Need CI confirmation; not a universal GIF fidelity guarantee.
+
+- CI b57172a9: both static builds, numerical tests and audit passed, 8/10 browser tests passed. GIF and sprite tests reached upload but timed out selecting controls because implicit select label includes option text. Explicit accessible names added; actual output assertions retained. Main is for noindex preview deployment only; production gates remain open.

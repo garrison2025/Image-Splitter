@@ -1,0 +1,7 @@
+---
+import '../styles/site.css';
+const pages={about:['About','SliceStudio is a free local-first image editing project. This is a development preview.'],contact:['Contact','Report reproducible problems through the project repository. A production support address has not yet been configured.'],privacy:['Privacy','Image files are processed in the editor on your device. This preview does not include advertising, analytics, accounts or image uploads. The host may process normal HTTP request metadata.'],terms:['Terms','Preview software is provided as is. Keep your original files and check outputs before using them. Only process images you have permission to use.'],cookies:['Cookies','This preview does not set advertising or analytics cookies. Editor preferences may be stored locally in your browser.']};
+export function getStaticPaths(){return Object.keys({about:1,contact:1,privacy:1,terms:1,cookies:1}).map(legal=>({params:{legal}}))}
+const [title,body]=pages[Astro.params.legal];
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="robots" content="noindex,follow"/><title>{title} – SliceStudio</title></head><body><header><nav><a class="brand" href="/">SliceStudio</a></nav></header><main><h1>{title}</h1><p>{body}</p>{Astro.params.legal==='contact'&&<p><a href="https://github.com/garrison2025/Image-Splitter">Project repository</a></p>}<p><a href="/">Back to tools</a></p></main></body></html>

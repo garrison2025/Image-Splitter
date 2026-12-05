@@ -1,0 +1,97 @@
+import {clamp,checkPixels,homography} from './geometry.mjs';
+import {imageHeader} from './image-header.mjs';
+export const canvas=(w,h)=>{checkPixels(w,h,typeof matchMedia!=='undefined'&&matchMedia('(max-width: 700px)').matches);const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+export const ctx=c=>c.getContext('2d',{willReadFrequently:true});
+export function release(c){if(c instanceof HTMLCanvasElement){c.width=1;c.height=1}else c?.close?.()}
+export async function decode(file,mobile){
+  if(!file||file.size>50*1024*1024)throw Error('File is missing or exceeds 50 MiB');
+  if(!['image/jpeg','image/png','image/webp','image/gif'].includes(file.type))throw Error('Choose PNG, JPEG, WebP or GIF');
+  const {width,height}=imageHeader(new Uint8Array(await file.slice(0,1024*1024).arrayBuffer()),file.type);checkPixels(width,height,mobile);
+  const b=await createImageBitmap(file,{imageOrientation:'from-image'});
+  try{checkPixels(b.width,b.height,mobile);return b}catch(e){b.close();throw e}
+}
+export function region(img,t){
+  const c=canvas(t.ow||t.w,t.oh||t.h),g=ctx(c);
+  if(t.poly){g.beginPath();t.poly.forEach(([x,y],i)=>i?g.lineTo(x-t.x,y-t.y):g.moveTo(x-t.x,y-t.y));g.closePath();g.clip()}
+  g.drawImage(img,t.x,t.y,t.w,t.h,0,0,t.w,t.h);return c;
+}
+export function fit(img,w,h,mode='fit',bg='transparent',fx=.5,fy=.5){
+  const c=canvas(w,h),g=ctx(c);if(bg!=='transparent'){g.fillStyle=bg;g.fillRect(0,0,w,h)}
+  const scale=mode==='fill'?Math.max(w/img.width,h/img.height):Math.min(w/img.width,h/img.height);
+  g.drawImage(img,(w-img.width*scale)*fx,(h-img.height*scale)*fy,img.width*scale,img.height*scale);return c;
+}
+export function scaled(img,w,h){const c=canvas(w,h);const g=ctx(c);g.imageSmoothingQuality='high';g.drawImage(img,0,0,w,h);return c}
+export function parseHex(h){return /^#[a-f0-9]{6}$/i.test(h)?[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)):[0,255,0]}
+export function editColor(img,s,mode){
+  const c=canvas(img.width,img.height),g=ctx(c);g.drawImage(img,0,0);
+  const data=g.getImageData(0,0,c.width,c.height),p=data.data,target=parseHex(s.key),replacement=parseHex(s.replacement);
+  let clipping=0,alpha=false;
+  for(let i=0;i<p.length;i+=4){
+    let r=p[i],g0=p[i+1],b=p[i+2],a=p[i+3];if(a<255)alpha=true;
+    if(mode==='invert-image-colors'){r=255-r;g0=255-g0;b=255-b}
+    if(mode==='green-screen-remover'||mode==='recolor-image'){
+      const d=Math.hypot(r-target[0],g0-target[1],b-target[2]);
+      const k=1-clamp((d-s.tolerance)/Math.max(1,s.feather),0,1);
+      if(mode==='green-screen-remover'){a*=1-k;alpha||=a<255}
+      else {r=r*(1-k)+replacement[0]*k;g0=g0*(1-k)+replacement[1]*k;b=b*(1-k)+replacement[2]*k}
+    }
+    if(mode==='brighten-image'||mode==='recolor-image'){
+      const lum=(r*.2126+g0*.7152+b*.0722)/255;
+      const off=s.shadows*(1-lum)**2+s.highlights*lum**2;
+      const f=x=>((x*Math.pow(2,s.exposure)+s.brightness+off)-128)*(1+s.contrast/100)+128;
+      r=f(r);g0=f(g0);b=f(b);
+      const l=.2126*r+.7152*g0+.0722*b,k=1+s.saturation/100;
+      r=l+(r-l)*k;g0=l+(g0-l)*k;b=l+(b-l)*k;
+      const t=s.hue*Math.PI/180,co=Math.cos(t),si=Math.sin(t);
+      if(s.hue){const nr=(.213+.787*co-.213*si)*r+(.715-.715*co-.715*si)*g0+(.072-.072*co+.928*si)*b;const ng=(.213-.213*co+.143*si)*r+(.715+.285*co+.14*si)*g0+(.072-.072*co-.283*si)*b;const nb=(.213-.213*co-.787*si)*r+(.715-.715*co+.715*si)*g0+(.072+.928*co+.072*si)*b;r=nr;g0=ng;b=nb}
+      if(r>255||g0>255||b>255)clipping++;
+    }
+    p[i]=r;p[i+1]=g0;p[i+2]=b;p[i+3]=a;
+  }
+  g.putImageData(data,0,0);return {canvas:c,clipping:clipping/(p.length/4),alpha};
+}
+export function perspective(img,quad,w,h){
+  const map=homography(quad),input=canvas(img.width,img.height);ctx(input).drawImage(img,0,0);
+  const src=ctx(input).getImageData(0,0,input.width,input.height),c=canvas(w,h),g=ctx(c),d=g.createImageData(w,h);
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+    const [u,v]=map((x+.5)/w,(y+.5)/h),xx=clamp(Math.floor(u),0,src.width-1),yy=clamp(Math.floor(v),0,src.height-1);
+    const k=(yy*src.width+xx)*4,i=(y*w+x)*4;d.data.set(src.data.subarray(k,k+4),i);
+  }g.putImageData(d,0,0);release(input);return c;
+}
+export function compose(images,s,mode){
+  if(!images.length)throw Error('Add images first');
+  const first=images[0],gap=s.gap;
+  if(mode==='overlay-images'){
+    const c=canvas(first.width,first.height),g=ctx(c);g.drawImage(first,0,0);
+    for(const im of images.slice(1)){g.save();g.globalAlpha=s.opacity/100;g.translate(c.width*s.focusX/100,c.height*s.focusY/100);g.rotate(s.rotation*Math.PI/180);const w=im.width*s.scale/100,h=im.height*s.scale/100;g.drawImage(im,-w/2,-h/2,w,h);g.restore()}
+    textLayer(g,c,s.text);return c;
+  }
+  if(mode==='split-screen-photo'){
+    if(images.length<2)throw Error('Add two photos');
+    const w=s.outW,h=s.outH,c=canvas(w,h),g=ctx(c),horizontal=s.layout!=='vertical';
+    const n=horizontal?w:h,k=Math.round((n-gap)*s.divider/100);
+    if(k<1||n-gap-k<1)throw Error('Divider leaves no space');
+    const a=fit(images[0],horizontal?k:w,horizontal?h:k,'fill',s.background,s.focusX/100,.5);
+    const b=fit(images[1],horizontal?n-gap-k:w,horizontal?h:n-gap-k,'fill',s.background,s.secondFocus/100,.5);
+    g.fillStyle=s.background;g.fillRect(0,0,w,h);g.drawImage(a,0,0);g.drawImage(b,horizontal?k+gap:0,horizontal?0:k+gap);
+    if(s.labels){g.font='bold '+Math.max(14,Math.round(w/35))+'px system-ui';g.fillStyle='#fff';g.strokeStyle='#111';g.lineWidth=3;const [aLabel,bLabel]=s.labels.split('|');g.strokeText(aLabel||'Before',12,30);g.fillText(aLabel||'Before',12,30);g.strokeText(bLabel||'After',horizontal?k+gap+12:12,horizontal?30:k+gap+30);g.fillText(bLabel||'After',horizontal?k+gap+12:12,horizontal?30:k+gap+30)}
+    release(a);release(b);return c;
+  }
+  const cols=s.layout==='vertical'?1:s.layout==='grid'?Math.min(s.cols,images.length):images.length,rows=Math.ceil(images.length/cols);
+  const widths=Array.from({length:cols},(_,c)=>Math.max(...images.filter((_,i)=>i%cols===c).map(im=>im.width)));
+  const heights=Array.from({length:rows},(_,r)=>Math.max(...images.slice(r*cols,(r+1)*cols).map(im=>im.height)));
+  const c=canvas(widths.reduce((a,b)=>a+b,0)+gap*(cols-1),heights.reduce((a,b)=>a+b,0)+gap*(rows-1)),g=ctx(c);
+  g.fillStyle=s.background;g.fillRect(0,0,c.width,c.height);
+  images.forEach((im,i)=>{const col=i%cols,row=Math.floor(i/cols),x=widths.slice(0,col).reduce((a,b)=>a+b,0)+gap*col,y=heights.slice(0,row).reduce((a,b)=>a+b,0)+gap*row;g.drawImage(im,x+(widths[col]-im.width)*s.align/100,y+(heights[row]-im.height)*s.align/100)});return c;
+}
+export function textLayer(g,c,text){if(!text)return;g.font='bold '+Math.max(14,Math.round(c.width/18))+'px system-ui';g.textAlign='center';g.textBaseline='middle';g.lineWidth=3;g.strokeStyle='#141b31';g.fillStyle='#fff';g.strokeText(text.slice(0,100),c.width/2,c.height/2,c.width*.9);g.fillText(text.slice(0,100),c.width/2,c.height/2,c.width*.9)}
+export function sample(){
+  const c=canvas(1200,900),g=ctx(c),grad=g.createLinearGradient(0,0,1200,900);grad.addColorStop(0,'#283754');grad.addColorStop(.5,'#8787d1');grad.addColorStop(1,'#f2b78b');g.fillStyle=grad;g.fillRect(0,0,1200,900);g.fillStyle='#f5d9ac';g.beginPath();g.arc(850,240,112,0,Math.PI*2);g.fill();
+  const shape=(color,pts)=>{g.fillStyle=color;g.beginPath();pts.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.closePath();g.fill()};
+  shape('#526d86',[[0,680],[310,285],[545,640],[765,390],[1200,700],[1200,900],[0,900]]);shape('#183e47',[[0,760],[270,520],[600,790],[1000,470],[1200,680],[1200,900],[0,900]]);shape('#71a89a',[[0,810],[400,710],[740,870],[1200,725],[1200,900],[0,900]]);
+  return c;
+}
+export async function encode(c,format='png',quality=.92,bg='#ffffff'){
+  let image=c;if(format==='jpeg'){image=canvas(c.width,c.height);const g=ctx(image);g.fillStyle=bg;g.fillRect(0,0,image.width,image.height);g.drawImage(c,0,0)}
+  try{const type='image/'+format,b=await new Promise(resolve=>image.toBlob(resolve,type,quality));if(!b||b.type!==type)throw Error('Requested encoding is unavailable');return b}finally{if(image!==c)release(image)}
+}
