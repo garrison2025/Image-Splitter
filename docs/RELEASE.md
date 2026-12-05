@@ -11,3 +11,5 @@
 
 ## Subsequent preview changes
 Added a parameterized crop/color chain replayed from original source, geometry overrides per input, partial batch failures and retry input selection, synchronous original sample generation, related links and FAQ markup. These are implementation changes pending independent browser tests; batch preview/reorder override persistence, worker memory and full chain undo remain open. CI at dc7859ec: both builds and geometry tests passed; dependency audit zero vulnerabilities; grid ZIP passed; route assertion (HTML entity encoding), sample PDF and Spanish mobile failed. Re-run after fixes.
+
+- CI 01b9361f / run 47581389664: all existing four browser smoke tests, both builds, geometry tests and production dependency audit passed. New changes add 43 intent-specific content anchors, image header preflight, async ZIP and cross-origin DOM check; these require a fresh run. No production gate is marked complete.

@@ -27,3 +27,10 @@ test('merge, recolor and Spanish mobile workspace',async({page})=>{
  await page.goto('/merge-images/');let ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Try an original sample'}).click();await expect(ed.getByText('1800 × 900 px')).toBeVisible();await ed.getByTestId('generate').click();await expect(ed.getByRole('button',{name:'Download composition.png'})).toBeVisible();
  await page.setViewportSize({width:390,height:844});await page.goto('/es/');ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Probar ejemplo original'}).click();await expect(ed.getByText('1200 × 900 px · 9 piezas')).toBeVisible({timeout:20000});await page.screenshot({path:'test-results/home-mobile.png',fullPage:true});
 });
+
+test('cross-origin editor prevents parent DOM access and renders all mapped anchors',async({page})=>{
+ await page.goto('/');const ed=page.frameLocator('iframe');await expect(ed.getByRole('button',{name:'Try an original sample'})).toBeVisible();
+ const isolated=await page.evaluate(()=>{const f=document.querySelector('iframe');try{return f.contentWindow.document.body===null}catch(e){return e.name==='SecurityError'}});expect(isolated).toBe(true);
+ const mapping=JSON.parse(readFileSync(new URL('../../src/data/keyword-map.json',import.meta.url),'utf8'));
+ for(const [route,ids] of Object.entries(mapping.reduce((a,k)=>{(a[k.route]??=[]).push(k.section);return a},{}))){await page.goto(route,{waitUntil:'domcontentloaded'});for(const id of new Set(ids))await expect(page.locator('[id="'+id+'"]')).toHaveCount(1)}
+});

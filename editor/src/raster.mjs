@@ -1,10 +1,12 @@
 import {clamp,checkPixels,homography} from './geometry.mjs';
+import {imageHeader} from './image-header.mjs';
 export const canvas=(w,h)=>{checkPixels(w,h);const c=document.createElement('canvas');c.width=w;c.height=h;return c};
 export const ctx=c=>c.getContext('2d',{willReadFrequently:true});
 export function release(c){if(c instanceof HTMLCanvasElement){c.width=1;c.height=1}else c?.close?.()}
 export async function decode(file,mobile){
   if(!file||file.size>50*1024*1024)throw Error('File is missing or exceeds 50 MiB');
   if(!['image/jpeg','image/png','image/webp','image/gif'].includes(file.type))throw Error('Choose PNG, JPEG, WebP or GIF');
+  const {width,height}=imageHeader(new Uint8Array(await file.slice(0,1024*1024).arrayBuffer()),file.type);checkPixels(width,height,mobile);
   const b=await createImageBitmap(file,{imageOrientation:'from-image'});
   try{checkPixels(b.width,b.height,mobile);return b}catch(e){b.close();throw e}
 }

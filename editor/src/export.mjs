@@ -1,4 +1,4 @@
-import {zipSync,strToU8} from 'fflate';
+import {zip,strToU8} from 'fflate';
 import {PDFDocument,rgb,StandardFonts} from 'pdf-lib';
 import {canvas,ctx,encode,release} from './raster.mjs';
 import {mmToPt,safeName} from './geometry.mjs';
@@ -6,7 +6,7 @@ export async function zipFiles(items,notes=''){
   const entries=Object.create(null);let bytes=0;
   for(const item of items){let name=item.name;if(name.split('/').some(x=>x==='..'||!x)||entries[name])throw Error('Unsafe or duplicate ZIP entry');const data=new Uint8Array(await item.blob.arrayBuffer());bytes+=data.length;if(bytes>64*1024*1024)throw Error('ZIP exceeds 64 MiB; export a smaller selection');entries[name]=data}
   if(notes)entries['README.txt']=strToU8(notes);
-  return new Blob([zipSync(entries,{level:0})],{type:'application/zip'});
+  const bytesOut=await new Promise((resolve,reject)=>zip(entries,{level:0},(error,data)=>error?reject(error):resolve(data)));return new Blob([bytesOut],{type:'application/zip'});
 }
 export async function posterPDF(img,plan,marks=true,onProgress=()=>{}){
   const pdf=await PDFDocument.create();const font=await pdf.embedFont(StandardFonts.Helvetica);
