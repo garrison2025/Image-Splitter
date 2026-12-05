@@ -34,3 +34,10 @@ test('cross-origin editor prevents parent DOM access and renders all mapped anch
  const mapping=JSON.parse(readFileSync(new URL('../../src/data/keyword-map.json',import.meta.url),'utf8'));
  for(const [route,ids] of Object.entries(mapping.reduce((a,k)=>{(a[k.route]??=[]).push(k.section);return a},{}))){await page.goto(route,{waitUntil:'domcontentloaded'});for(const id of new Set(ids))await expect(page.locator('[id="'+id+'"]')).toHaveCount(1)}
 });
+
+test('social profile and carousel previews show ordered panels',async({page})=>{
+ await page.goto('/instagram-grid-maker/');const ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Try an original sample'}).click();
+ await expect(ed.getByText('3240 × 3240 px · 9 pieces')).toBeVisible({timeout:20000});
+ await ed.getByRole('button',{name:'Profile mockup'}).click();await expect(ed.locator('.profile-grid img')).toHaveCount(9);await expect(ed.locator('.profile-grid figcaption').first()).toHaveText('9');
+ await ed.getByRole('button',{name:'Carousel preview'}).click();await expect(ed.locator('.carousel-preview figcaption')).toHaveText('1/9');await ed.locator('.carousel-preview button').last().click();await expect(ed.locator('.carousel-preview figcaption')).toHaveText('2/9');
+});

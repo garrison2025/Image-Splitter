@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {alphaBounds,gifLoop,selectFrames,outputNumber} from '../editor/src/advanced.mjs';
+test('transparent sprite crop geometry',()=>{const a=new Uint8Array(4*5*4);a[(1*4+2)*4+3]=255;a[(3*4+3)*4+3]=1;assert.deepEqual(alphaBounds(a,4,5),{x:2,y:1,w:2,h:3});assert.equal(alphaBounds(new Uint8Array(16),2,2),null)});
+test('GIF application loop block parsing',()=>{const raw=Uint8Array.from([...Buffer.from('GIF89a'),1,0,1,0,0,0,0,33,255,11,...Buffer.from('NETSCAPE2.0'),3,1,5,0,0,59]);assert.equal(gifLoop(raw),5);assert.equal(gifLoop(Uint8Array.from([...raw.slice(0,13),59])),-1)});
+test('GIF time selection clips first and last delays',()=>{const a=[{delay:100},{delay:200},{delay:100}];assert.deepEqual(selectFrames(a,{gifRange:'time',timeStart:.05,timeEnd:.35}).map(x=>[x.index,Math.round(x.delay)]),[[0,50],[1,200],[2,50]]);assert.equal(outputNumber(0,9,true),9)});
