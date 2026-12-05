@@ -26,3 +26,5 @@ Added a parameterized crop/color chain replayed from original source, geometry o
 
 ## Single Pages project revision (user requested)
 Main and editor now share one origin, with editor at /editor/ packaged into dist by the build. PUBLIC_EDITOR_ORIGIN removed. Same-origin iframe is not a security isolation boundary; strict first-party-only resource policy and no ads remain mandatory. Former cross-origin gate explicitly deferred to future advertising work; never claim it passes under same-origin architecture. No production index release or domain purchase. New integration CI pending.
+
+- Single-project CI eee14218 passed. User's deployed screenshot shows correct editor but prominent nested scrollbars. UI refresh changes the shell hierarchy, workspace sizing, desktop scroll containment, sidebar control sizing, mobile iframe sizing and grouped content. Added a desktop no-outer-scroll regression test. No changes to tool count, processing engine, noindex or advertising policy. Visual confirmation and CI pending.
