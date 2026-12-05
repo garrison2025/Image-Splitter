@@ -1,0 +1,1260 @@
+[
+  {
+    "route": "/",
+    "lang": "en",
+    "title": "Free Image Splitter Online – Split Pictures into Parts",
+    "h1": "Image Splitter",
+    "description": "Split images into grids, equal parts or custom slices. Drag cut lines, preview the result and download selected pieces or a ZIP locally.",
+    "primary": "image splitter",
+    "example": "Split a 1200 × 900 PNG into a 3 × 3 grid of 400 × 300 tiles; reassemble the tiles to compare pixels.",
+    "headings": [
+      "How to split an image",
+      "Grid, pixel and custom cut modes",
+      "Batch splitting and file naming",
+      "Export formats and limits",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Can I split an image into unequal parts?",
+        "Yes, move the guides or enter exact pixel positions."
+      ],
+      [
+        "Are my photos uploaded?",
+        "The core processing is local in your browser; memory limits depend on your device."
+      ]
+    ],
+    "related": [
+      [
+        "Split Image in Half",
+        "/split-image-in-2/"
+      ],
+      [
+        "Split Image into 3",
+        "/split-image-in-3/"
+      ],
+      [
+        "Image Splitter for Printing",
+        "/split-image-for-printing/"
+      ],
+      [
+        "Instagram Grid Maker",
+        "/instagram-grid-maker/"
+      ],
+      [
+        "GIF Splitter",
+        "/gif-splitter/"
+      ]
+    ]
+  },
+  {
+    "route": "/split-image-in-2/",
+    "lang": "en",
+    "title": "Split Image in Half – Free 2-Part Photo Splitter",
+    "h1": "Split Image in Half",
+    "description": "Cut an image into two pieces horizontally or vertically. Adjust the dividing line, preview both halves and download them separately.",
+    "primary": "split image in half",
+    "example": "Split a 1001 × 600 PNG vertically into widths 500 and 501; both pieces together retain all source pixels.",
+    "headings": [
+      "Split an image into two parts",
+      "Horizontal vs vertical halves",
+      "Uneven pixel dimensions and downloads",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Can I split a PNG in half?",
+        "Yes, PNG output preserves transparency."
+      ],
+      [
+        "What happens with an odd width?",
+        "One half receives the extra pixel, so no column is lost."
+      ]
+    ],
+    "related": [
+      [
+        "Image Splitter",
+        "/"
+      ],
+      [
+        "Split Image into 3",
+        "/split-image-in-3/"
+      ],
+      [
+        "Instagram Carousel Splitter",
+        "/instagram-carousel-splitter/"
+      ]
+    ]
+  },
+  {
+    "route": "/split-image-in-3/",
+    "lang": "en",
+    "title": "Split Image into 3 – Free Three-Part Image Splitter",
+    "h1": "Split Image into 3",
+    "description": "Divide a photo into three horizontal or vertical pieces. Preview a triptych, adjust the two cutting lines and export numbered images.",
+    "primary": "split image into 3",
+    "example": "Split a 1500 × 600 photo into three 500 × 600 panels and export 01–03.",
+    "headings": [
+      "Make three equal slices",
+      "Choose horizontal or vertical layout",
+      "Preview and download a triptych",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Can I cut a photo into three unequal pieces?",
+        "Yes, drag both guides to the desired positions."
+      ],
+      [
+        "Can I download all three at once?",
+        "Yes, choose ZIP or download individual panels."
+      ]
+    ],
+    "related": [
+      [
+        "Image Splitter",
+        "/"
+      ],
+      [
+        "Split Image in Half",
+        "/split-image-in-2/"
+      ],
+      [
+        "Split Image into 4",
+        "/split-image-in-4/"
+      ],
+      [
+        "TikTok Banner Maker",
+        "/tiktok-banner-maker/"
+      ]
+    ]
+  },
+  {
+    "route": "/split-image-in-4/",
+    "lang": "en",
+    "title": "Split Image into 4 – Free Four-Part Image Splitter",
+    "h1": "Split Image into 4",
+    "description": "Divide an image into four pieces using a 2 × 2 grid or a strip of four. Preview the layout and export numbered images.",
+    "primary": "split image in 4",
+    "example": "Split an 800 × 600 image into four 400 × 300 pieces in a 2 × 2 grid.",
+    "headings": [
+      "Choose a 2 by 2 or four-strip layout",
+      "Make four equal pieces",
+      "Download and reassemble the result",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Can I split an image into four vertical strips?",
+        "Yes, choose the 1 by 4 layout."
+      ],
+      [
+        "How do I reconstruct the picture?",
+        "Use the numbered row-major order and original tile dimensions."
+      ]
+    ],
+    "related": [
+      [
+        "Image Splitter",
+        "/"
+      ],
+      [
+        "Split Image into 3",
+        "/split-image-in-3/"
+      ],
+      [
+        "Split Image into 9",
+        "/split-image-in-9/"
+      ]
+    ]
+  },
+  {
+    "route": "/split-image-in-9/",
+    "lang": "en",
+    "title": "Split Image into 9 – Free 3×3 Photo Grid Splitter",
+    "h1": "Split Image into 9",
+    "description": "Create nine image tiles from a single picture. Export a 3 × 3 grid in order and use the Instagram tool for profile-specific previews.",
+    "primary": "",
+    "example": "Split a 900 × 900 image into nine 300 × 300 tiles; preview row-major order.",
+    "headings": [
+      "Split a photo into nine pieces",
+      "Original pixels vs social crop",
+      "Numbered downloads",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Is this the same as an Instagram profile grid?",
+        "This tool creates generic nine tiles; use the profile grid maker to simulate cropping and posting order."
+      ],
+      [
+        "Can I keep the original proportions?",
+        "Yes, use original-pixel mode rather than a social preset."
+      ]
+    ],
+    "related": [
+      [
+        "Image Splitter",
+        "/"
+      ],
+      [
+        "Split Image into 4",
+        "/split-image-in-4/"
+      ],
+      [
+        "Instagram Grid Maker",
+        "/instagram-grid-maker/"
+      ]
+    ]
+  },
+  {
+    "route": "/long-image-splitter/",
+    "lang": "en",
+    "title": "Long Image Splitter – Cut Tall Images into Sections",
+    "h1": "Long Image Splitter",
+    "description": "Cut tall or wide images into sections by a chosen pixel height or width. Preview the remainder and export pieces in order.",
+    "primary": "long image splitter",
+    "example": "Split an 800 × 3500 image by 1000 px height into three 1000 px sections and one 500 px section.",
+    "headings": [
+      "Choose maximum segment height or width",
+      "Handle the final remainder",
+      "Export long images on limited-memory devices",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Does the last section have to be the same size?",
+        "No, the remainder can be kept at its actual size."
+      ],
+      [
+        "Can I split a wide image?",
+        "Yes, use width-based segmentation."
+      ]
+    ],
+    "related": [
+      [
+        "Image Splitter",
+        "/"
+      ],
+      [
+        "Image Splitter for Printing",
+        "/split-image-for-printing/"
+      ],
+      [
+        "Crop Image",
+        "/crop-image/"
+      ]
+    ]
+  },
+  {
+    "route": "/instagram-grid-maker/",
+    "lang": "en",
+    "title": "Instagram Grid Maker – Free Profile Photo Splitter",
+    "h1": "Instagram Grid Maker",
+    "description": "Split a photo into a 3, 6 or 9-tile Instagram profile grid. Preview cropping, adjust the focal point and download tiles in posting order.",
+    "primary": "instagram grid maker",
+    "example": "Create a 3 × 3 profile grid from an original illustration; simulate nine numbered posts using configurable crop settings.",
+    "headings": [
+      "Choose a profile grid layout",
+      "Preview crop and safe areas",
+      "Grid sizes and adjustable aspect ratios",
+      "How to post tiles in order",
+      "Grid vs carousel",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Is a profile grid the same as a carousel?",
+        "No, a profile grid uses separate posts; a carousel uses slides in one post."
+      ],
+      [
+        "Will the platform always display the same crop?",
+        "No, presets can change; confirm the current preview and adjust the aspect ratio before posting."
+      ]
+    ],
+    "related": [
+      [
+        "Split Image into 9",
+        "/split-image-in-9/"
+      ],
+      [
+        "Instagram Carousel Splitter",
+        "/instagram-carousel-splitter/"
+      ],
+      [
+        "TikTok Banner Maker",
+        "/tiktok-banner-maker/"
+      ]
+    ]
+  },
+  {
+    "route": "/instagram-carousel-splitter/",
+    "lang": "en",
+    "title": "Instagram Carousel Splitter – Seamless Panorama Slides",
+    "h1": "Instagram Carousel Splitter",
+    "description": "Turn a wide photo into consecutive carousel slides. Set the panel count and aspect ratio, preview seams and export in swipe order.",
+    "primary": "instagram carousel splitter",
+    "example": "Split a 3000 × 1000 panorama into three square slides; swipe across the seams in preview.",
+    "headings": [
+      "Create seamless carousel panels",
+      "Set panel count and ratio",
+      "Preview seams and safe areas",
+      "Download in swipe order",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "How do I split a landscape photo into two?",
+        "Choose two panels and adjust the crop or padding."
+      ],
+      [
+        "Will the tool upload to Instagram?",
+        "No, it only prepares and downloads images."
+      ]
+    ],
+    "related": [
+      [
+        "Instagram Grid Maker",
+        "/instagram-grid-maker/"
+      ],
+      [
+        "Split Image in Half",
+        "/split-image-in-2/"
+      ],
+      [
+        "Image Aspect Ratio Changer",
+        "/aspect-ratio-changer/"
+      ]
+    ]
+  },
+  {
+    "route": "/tiktok-banner-maker/",
+    "lang": "en",
+    "title": "TikTok Banner Maker – Profile Grid Banner Splitter",
+    "h1": "TikTok Banner Maker",
+    "description": "Design a profile-grid banner from your own image and text. Preview a multi-tile layout, adjust safe areas and export numbered pieces.",
+    "primary": "tiktok banner maker",
+    "example": "Build a three-tile banner using original artwork and a text layer; preview crop guides and export a ZIP with ordering notes.",
+    "headings": [
+      "Design a profile-grid banner",
+      "Choose 3, 6 or 9 tiles",
+      "Preview focal point and posting order",
+      "Export and platform limitations",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Is this a TikTok LIVE cover maker?",
+        "No, this tool focuses on profile-grid banners made from consecutive tiles."
+      ],
+      [
+        "Does it post automatically?",
+        "No, it exports files and ordering instructions only."
+      ]
+    ],
+    "related": [
+      [
+        "Instagram Grid Maker",
+        "/instagram-grid-maker/"
+      ],
+      [
+        "Split Image into 3",
+        "/split-image-in-3/"
+      ],
+      [
+        "Overlay Images",
+        "/overlay-images/"
+      ]
+    ]
+  },
+  {
+    "route": "/split-image-for-printing/",
+    "lang": "en",
+    "title": "Image Splitter for Printing – Multi-Page Poster PDF",
+    "h1": "Image Splitter for Printing",
+    "description": "Split a large image into printable sheets with custom paper size, margins, overlap and crop marks. Preview and export a multi-page PDF.",
+    "primary": "image splitter for printing",
+    "example": "Use a 400 × 560 mm poster on A4 sheets with 5 mm margins and 5 mm overlap; printable area 200 × 287 mm, step 195 × 282 mm, requiring 3 × 2 sheets.",
+    "headings": [
+      "Set poster size and paper format",
+      "Calculate page count and effective DPI",
+      "Adjust overlap and trim marks",
+      "Export PDF and print at actual size",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Can I print a poster over several A4 pages?",
+        "Yes, choose A4 and your desired physical size; the tool calculates the tiles."
+      ],
+      [
+        "How do I preserve print size?",
+        "Print at actual size or 100%, checking a calibration mark and printer margins."
+      ]
+    ],
+    "related": [
+      [
+        "Image Splitter",
+        "/"
+      ],
+      [
+        "Long Image Splitter",
+        "/long-image-splitter/"
+      ],
+      [
+        "Image Size Checker",
+        "/image-size-checker/"
+      ]
+    ]
+  },
+  {
+    "route": "/gif-splitter/",
+    "lang": "en",
+    "title": "Free GIF Splitter – Extract Frames or Split Animation",
+    "h1": "GIF Splitter",
+    "description": "Preview an animated GIF, select frames or a time range, and export PNG frames or synchronized animated tiles locally.",
+    "primary": "gif splitter",
+    "example": "Use an original three-frame GIF with delays 100, 200 and 300 ms; extract frames and verify the tiles retain the timing and loop behavior.",
+    "headings": [
+      "Extract GIF frames",
+      "Select a time range",
+      "Split an animated GIF into tiles",
+      "Animation timing and export limits",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Can I extract only selected frames?",
+        "Yes, select a frame or time range and export the chosen frames."
+      ],
+      [
+        "Will animated tiles stay in sync?",
+        "The export preserves supported frame delays and loop settings; check disposal and transparency in preview."
+      ]
+    ],
+    "related": [
+      [
+        "Image Splitter",
+        "/"
+      ],
+      [
+        "Split Image into 4",
+        "/split-image-in-4/"
+      ],
+      [
+        "Image Size Checker",
+        "/image-size-checker/"
+      ]
+    ]
+  },
+  {
+    "route": "/merge-images/",
+    "lang": "en",
+    "title": "Merge Images Online – Join Photos Side by Side",
+    "h1": "Merge Images",
+    "description": "Combine images horizontally, vertically or in a grid. Reorder photos, adjust spacing and alignment, and export one merged image.",
+    "primary": "merge images",
+    "example": "Join two 600 × 400 images with a 20 px horizontal gap to produce a 1220 × 400 image.",
+    "headings": [
+      "Join images side by side",
+      "Arrange photos in a grid",
+      "Set spacing and background",
+      "Export one image",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Can I join two images without a gap?",
+        "Yes, set spacing to zero."
+      ],
+      [
+        "What if the images have different heights?",
+        "Choose an alignment and fit mode or set a common output height."
+      ]
+    ],
+    "related": [
+      [
+        "Split Screen Photo",
+        "/split-screen-photo/"
+      ],
+      [
+        "Overlay Images",
+        "/overlay-images/"
+      ],
+      [
+        "Image Resizer",
+        "/image-resizer/"
+      ]
+    ]
+  },
+  {
+    "route": "/image-size-checker/",
+    "lang": "en",
+    "title": "Image Size Checker – Find Pixel Dimensions and Ratio",
+    "h1": "Image Size Checker",
+    "description": "Check image width, height, aspect ratio, file size and available metadata locally. See orientation and transparency information when supported.",
+    "primary": "image size checker",
+    "example": "Inspect a 1200 × 800 sample and display its 3:2 ratio; show DPI only if metadata exists.",
+    "headings": [
+      "Check pixel dimensions and file size",
+      "Understand aspect ratio",
+      "DPI metadata and physical size",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Can I calculate physical size from pixels alone?",
+        "No, a physical size requires a known or chosen DPI."
+      ],
+      [
+        "Does file size equal image dimensions?",
+        "No, file size is bytes while dimensions are width and height in pixels."
+      ]
+    ],
+    "related": [
+      [
+        "Image Resizer",
+        "/image-resizer/"
+      ],
+      [
+        "Image Aspect Ratio Changer",
+        "/aspect-ratio-changer/"
+      ],
+      [
+        "Image Splitter for Printing",
+        "/split-image-for-printing/"
+      ]
+    ]
+  },
+  {
+    "route": "/recolor-image/",
+    "lang": "en",
+    "title": "Recolor Image Online – Change Colors and Hue",
+    "h1": "Recolor Image",
+    "description": "Replace a selected color or adjust hue and saturation with live previews. Control color tolerance and preserve transparent areas.",
+    "primary": "recolor images",
+    "example": "Replace a blue region of an original illustration with orange while preserving transparent pixels.",
+    "headings": [
+      "Replace a selected color",
+      "Adjust hue and saturation",
+      "Use tolerance and preview",
+      "Export recolored images",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Can I change just one color?",
+        "Yes, choose a source color and tolerance."
+      ],
+      [
+        "Does it preserve transparency?",
+        "Transparent PNG output preserves alpha where supported."
+      ]
+    ],
+    "related": [
+      [
+        "Invert Image Colors",
+        "/invert-image-colors/"
+      ],
+      [
+        "Green Screen Remover",
+        "/green-screen-remover/"
+      ],
+      [
+        "Image Brightener",
+        "/brighten-image/"
+      ]
+    ]
+  },
+  {
+    "route": "/invert-image-colors/",
+    "lang": "en",
+    "title": "Invert Image Colors – Free Photo Negative Tool",
+    "h1": "Invert Image Colors",
+    "description": "Invert RGB colors in an image and compare the result with the original. Export the negative while retaining supported transparency.",
+    "primary": "invert image",
+    "example": "For an opaque RGB pixel (10, 100, 240), the inverted value is (245, 155, 15).",
+    "headings": [
+      "Invert RGB values",
+      "Compare original and negative",
+      "Transparency and output formats",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Does inverting colors change alpha?",
+        "No, the alpha channel is retained in supported transparent output."
+      ],
+      [
+        "Can I reverse the effect?",
+        "Applying RGB inversion twice restores the channel values for lossless data."
+      ]
+    ],
+    "related": [
+      [
+        "Recolor Image",
+        "/recolor-image/"
+      ],
+      [
+        "Image Brightener",
+        "/brighten-image/"
+      ]
+    ]
+  },
+  {
+    "route": "/green-screen-remover/",
+    "lang": "en",
+    "title": "Green Screen Remover – Local Chroma Key Tool",
+    "h1": "Green Screen Remover",
+    "description": "Remove a chosen green or other solid background color with chroma-key controls. Adjust tolerance and edge feathering and export transparent PNG.",
+    "primary": "green screen remover",
+    "example": "Remove a solid green background from an original graphic; inspect edge pixels on a checkerboard.",
+    "headings": [
+      "Select background color",
+      "Set tolerance and feathering",
+      "Check edges and transparency",
+      "When chroma key works",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Will this remove any background automatically?",
+        "No, it uses color-based keying, not semantic AI segmentation."
+      ],
+      [
+        "Can I choose a different key color?",
+        "Yes, choose the target background color."
+      ]
+    ],
+    "related": [
+      [
+        "Recolor Image",
+        "/recolor-image/"
+      ],
+      [
+        "Overlay Images",
+        "/overlay-images/"
+      ]
+    ]
+  },
+  {
+    "route": "/square-image/",
+    "lang": "en",
+    "title": "Make an Image Square – Crop or Pad to 1:1",
+    "h1": "Square Image Maker",
+    "description": "Make a photo square by cropping or adding padding. Adjust the focal point and background, preview and export without forced stretching.",
+    "primary": "make an image square",
+    "example": "Pad a 1200 × 800 photo to 1200 × 1200, adding 200 px above and below.",
+    "headings": [
+      "Crop to a square",
+      "Add padding without cropping",
+      "Choose focal point and output size",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Can I make an image square without cropping?",
+        "Yes, use fit with padding."
+      ],
+      [
+        "Does it stretch the photo?",
+        "No, the default modes preserve aspect ratio."
+      ]
+    ],
+    "related": [
+      [
+        "Image Aspect Ratio Changer",
+        "/aspect-ratio-changer/"
+      ],
+      [
+        "Crop Image",
+        "/crop-image/"
+      ],
+      [
+        "Instagram Grid Maker",
+        "/instagram-grid-maker/"
+      ]
+    ]
+  },
+  {
+    "route": "/aspect-ratio-changer/",
+    "lang": "en",
+    "title": "Image Aspect Ratio Changer – Crop or Fit Photos",
+    "h1": "Image Aspect Ratio Changer",
+    "description": "Change an image to a preset or custom aspect ratio using crop or padding. Preview the fit and set your output size.",
+    "primary": "image aspect ratio changer",
+    "example": "Fit a 1600 × 900 photo into a 1000 × 1000 canvas with padding, or fill by cropping.",
+    "headings": [
+      "Choose a preset or custom ratio",
+      "Fit vs fill",
+      "Set crop focus and output dimensions",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Is changing aspect ratio the same as resizing?",
+        "No, ratio changes the shape of the canvas; resizing can keep the same ratio."
+      ],
+      [
+        "Can I preserve the whole photo?",
+        "Yes, select fit rather than fill."
+      ]
+    ],
+    "related": [
+      [
+        "Square Image Maker",
+        "/square-image/"
+      ],
+      [
+        "Image Resizer",
+        "/image-resizer/"
+      ],
+      [
+        "Instagram Carousel Splitter",
+        "/instagram-carousel-splitter/"
+      ]
+    ]
+  },
+  {
+    "route": "/discord-banner-size/",
+    "lang": "en",
+    "title": "Discord Banner Size – Crop and Resize Your Banner",
+    "h1": "Discord Banner Size & Cropper",
+    "description": "Prepare a Discord server or profile banner with configurable dimensions. Preview the crop, adjust focal point and download the resized image.",
+    "primary": "discord banner size",
+    "example": "Use a user-entered 960 × 540 custom canvas to crop an original landscape; label this example as custom, not an official preset.",
+    "headings": [
+      "Choose server or profile banner",
+      "Verify current dimensions and ratio",
+      "Crop or pad the banner",
+      "Export and platform limits",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Are server and profile banners identical?",
+        "No, select the relevant type and verify its current requirements."
+      ],
+      [
+        "Can I enter my own dimensions?",
+        "Yes, all platform presets allow custom dimensions."
+      ]
+    ],
+    "related": [
+      [
+        "Crop Image",
+        "/crop-image/"
+      ],
+      [
+        "Image Resizer",
+        "/image-resizer/"
+      ],
+      [
+        "Image Aspect Ratio Changer",
+        "/aspect-ratio-changer/"
+      ]
+    ]
+  },
+  {
+    "route": "/crop-image/",
+    "lang": "en",
+    "title": "Crop Image Online – Free Photo Cropper",
+    "h1": "Crop Image",
+    "description": "Crop an image with a free or locked aspect ratio. Move the crop box, set exact boundaries and export the selected area locally.",
+    "primary": "crop image",
+    "example": "Crop a 1000 × 800 photo to a 400 × 300 rectangle at a chosen origin.",
+    "headings": [
+      "Choose a crop area",
+      "Lock a ratio or enter exact pixels",
+      "Preview and export",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Can I crop without changing scale?",
+        "Yes, export the selected original-pixel region."
+      ],
+      [
+        "Can I lock a crop ratio?",
+        "Yes, select a preset or custom ratio."
+      ]
+    ],
+    "related": [
+      [
+        "Image Splitter",
+        "/"
+      ],
+      [
+        "Square Image Maker",
+        "/square-image/"
+      ],
+      [
+        "Perspective Crop",
+        "/perspective-crop/"
+      ]
+    ]
+  },
+  {
+    "route": "/image-resizer/",
+    "lang": "en",
+    "title": "Resize Image Online – Free Pixel and Percentage Resizer",
+    "h1": "Image Resizer",
+    "description": "Resize images by pixels or percentage, preserve aspect ratio and preview output dimensions. Process multiple files locally.",
+    "primary": "resize image",
+    "example": "Reduce an 1800 × 1200 photo to 50%, producing 900 × 600 pixels.",
+    "headings": [
+      "Resize by pixel dimensions",
+      "Resize by percentage",
+      "Maintain aspect ratio",
+      "Batch export and interpolation",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Does resizing add real detail?",
+        "No, interpolation changes dimensions without recovering missing detail."
+      ],
+      [
+        "Can I resize many photos?",
+        "Yes, batch processing is available within device limits."
+      ]
+    ],
+    "related": [
+      [
+        "Image Size Checker",
+        "/image-size-checker/"
+      ],
+      [
+        "Crop Image",
+        "/crop-image/"
+      ],
+      [
+        "Image Aspect Ratio Changer",
+        "/aspect-ratio-changer/"
+      ]
+    ]
+  },
+  {
+    "route": "/perspective-crop/",
+    "lang": "en",
+    "title": "Perspective Crop Online – Straighten Skewed Photos",
+    "h1": "Perspective Crop",
+    "description": "Correct a skewed rectangular subject using four adjustable corners and a perspective transform. Preview and export the corrected image.",
+    "primary": "perspective cropping",
+    "example": "Correct an original photo of a tilted rectangular card by mapping its corners to a rectangle.",
+    "headings": [
+      "Select four corners",
+      "Correct perspective",
+      "Choose output dimensions",
+      "Invalid corner arrangements",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Can I correct a tilted document photo?",
+        "Yes, select the four corners of its planar surface."
+      ],
+      [
+        "Can the tool restore hidden areas?",
+        "No, it transforms existing pixels only."
+      ]
+    ],
+    "related": [
+      [
+        "Crop Image",
+        "/crop-image/"
+      ],
+      [
+        "Image Resizer",
+        "/image-resizer/"
+      ]
+    ]
+  },
+  {
+    "route": "/brighten-image/",
+    "lang": "en",
+    "title": "Brighten Picture Online – Free Image Brightener",
+    "h1": "Image Brightener",
+    "description": "Brighten dark photos with brightness, exposure, shadows and contrast controls. Compare before and after, check clipping and export locally.",
+    "primary": "brighten picture",
+    "example": "Brighten an original low-light photo and compare shadow visibility while checking highlights for clipping.",
+    "headings": [
+      "Brighten a dark photo",
+      "Adjust exposure, shadows and highlights",
+      "Compare and check clipping",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Can I brighten only the dark areas?",
+        "Use the shadows control for tonal adjustment; it is not a semantic mask."
+      ],
+      [
+        "Can I recover fully clipped details?",
+        "No, details absent from the source cannot be recovered."
+      ]
+    ],
+    "related": [
+      [
+        "Recolor Image",
+        "/recolor-image/"
+      ],
+      [
+        "Invert Image Colors",
+        "/invert-image-colors/"
+      ]
+    ]
+  },
+  {
+    "route": "/overlay-images/",
+    "lang": "en",
+    "title": "Overlay Images Online – Layer Two Photos or More",
+    "h1": "Overlay Images",
+    "description": "Overlay photos and optional text layers, adjust position, scale, rotation and opacity, and export the composition locally.",
+    "primary": "overlay 2 photos",
+    "example": "Place a transparent illustration over a background at 50% opacity and change layer order.",
+    "headings": [
+      "Add and reorder layers",
+      "Position and blend images",
+      "Add optional text",
+      "Export the composition",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Can I overlay two photos with transparency?",
+        "Yes, adjust layer opacity and use transparent PNG if needed."
+      ],
+      [
+        "Can I add text?",
+        "Yes, optional text layers are available; this is not an OCR tool."
+      ]
+    ],
+    "related": [
+      [
+        "Merge Images",
+        "/merge-images/"
+      ],
+      [
+        "Split Screen Photo",
+        "/split-screen-photo/"
+      ],
+      [
+        "TikTok Banner Maker",
+        "/tiktok-banner-maker/"
+      ]
+    ]
+  },
+  {
+    "route": "/split-screen-photo/",
+    "lang": "en",
+    "title": "Split Screen Photo – Free Side-by-Side Comparison",
+    "h1": "Split Screen Photo",
+    "description": "Create a two-photo comparison with a horizontal or vertical split, adjustable divider, separate crop positions and optional labels.",
+    "primary": "split screen pics",
+    "example": "Compare two versions of an original illustration using a centered divider and Before/After labels.",
+    "headings": [
+      "Choose a two-photo layout",
+      "Adjust the divider and crop",
+      "Add comparison labels",
+      "Export one comparison image",
+      "Frequently asked questions"
+    ],
+    "faq": [
+      [
+        "Does this split one image into two files?",
+        "No, it combines two inputs into one comparison; use the half splitter for two files."
+      ],
+      [
+        "Can I adjust each photo independently?",
+        "Yes, change each crop and focal point."
+      ]
+    ],
+    "related": [
+      [
+        "Split Image in Half",
+        "/split-image-in-2/"
+      ],
+      [
+        "Merge Images",
+        "/merge-images/"
+      ],
+      [
+        "Overlay Images",
+        "/overlay-images/"
+      ]
+    ]
+  },
+  {
+    "route": "/es/",
+    "lang": "es",
+    "title": "Dividir imagen online gratis – Cortar en partes",
+    "h1": "Dividir imagen",
+    "description": "Divide una imagen en partes iguales o personalizadas. Ajusta las líneas de corte, previsualiza y descarga las piezas o un ZIP en tu navegador.",
+    "primary": "dividir imagen",
+    "example": "Divide una imagen de 1200 × 900 píxeles en nueve piezas de 400 × 300.",
+    "headings": [
+      "Cómo dividir una imagen",
+      "Cuadrícula y cortes personalizados",
+      "Descargar piezas y archivos ZIP",
+      "Preguntas frecuentes"
+    ],
+    "faq": [
+      [
+        "¿Puedo dividir una imagen en partes desiguales?",
+        "Sí, ajusta las líneas o introduce las coordenadas."
+      ],
+      [
+        "¿Se suben mis imágenes?",
+        "El procesamiento principal se realiza en tu navegador."
+      ]
+    ],
+    "related": [
+      [
+        "Dividir imagen en 4 partes iguales",
+        "/es/split-image-in-4/"
+      ],
+      [
+        "Dividir imagen para imprimir",
+        "/es/split-image-for-printing/"
+      ],
+      [
+        "Unir imágenes",
+        "/es/merge-images/"
+      ]
+    ]
+  },
+  {
+    "route": "/es/split-image-in-4/",
+    "lang": "es",
+    "title": "Dividir imagen en 4 partes iguales online",
+    "h1": "Dividir imagen en 4 partes iguales",
+    "description": "Corta una imagen en cuatro partes con una cuadrícula 2 × 2 o cuatro franjas. Previsualiza y descarga las piezas numeradas.",
+    "primary": "dividir imagen en 4 partes iguales",
+    "example": "Divide una imagen de 800 × 600 en cuatro piezas de 400 × 300.",
+    "headings": [
+      "Cómo dividir en cuatro partes",
+      "Elegir cuadrícula o franjas",
+      "Descargar y ordenar las piezas",
+      "Preguntas frecuentes"
+    ],
+    "faq": [
+      [
+        "¿Puedo crear cuatro franjas verticales?",
+        "Sí, selecciona una fila y cuatro columnas."
+      ],
+      [
+        "¿Cómo se ordenan las piezas?",
+        "Se numeran por filas, de izquierda a derecha."
+      ]
+    ],
+    "related": [
+      [
+        "Dividir imagen",
+        "/es/"
+      ],
+      [
+        "Dividir imagen para imprimir",
+        "/es/split-image-for-printing/"
+      ]
+    ]
+  },
+  {
+    "route": "/es/split-image-for-printing/",
+    "lang": "es",
+    "title": "Dividir imagen para imprimir en varias hojas PDF",
+    "h1": "Dividir imagen para imprimir",
+    "description": "Convierte una imagen grande en un póster de varias hojas. Configura papel, tamaño, márgenes y solapamiento; exporta un PDF listo para revisar e imprimir.",
+    "primary": "dividir imagen para imprimir",
+    "example": "Prepara un póster de 400 × 560 mm en A4 con márgenes y solapamiento de 5 mm: seis hojas.",
+    "headings": [
+      "Cómo imprimir una imagen en varias hojas",
+      "Configurar papel y tamaño del póster",
+      "Márgenes, solapamiento y resolución",
+      "Descargar PDF e imprimir al 100 %",
+      "Preguntas frecuentes"
+    ],
+    "faq": [
+      [
+        "¿Puedo imprimir una imagen en cuatro hojas?",
+        "Sí, elige el número de hojas o un tamaño compatible y revisa la vista previa."
+      ],
+      [
+        "¿Cómo mantengo el tamaño real?",
+        "Imprime al 100 % y comprueba las marcas de calibración."
+      ]
+    ],
+    "related": [
+      [
+        "Dividir imagen",
+        "/es/"
+      ],
+      [
+        "Dividir imagen en 4 partes iguales",
+        "/es/split-image-in-4/"
+      ],
+      [
+        "Cambiar tamaño de imagen",
+        "/es/image-resizer/"
+      ]
+    ]
+  },
+  {
+    "route": "/es/merge-images/",
+    "lang": "es",
+    "title": "Unir imágenes online gratis – Combinar fotos",
+    "h1": "Unir imágenes",
+    "description": "Une fotos en horizontal, vertical o cuadrícula. Ordena las imágenes, ajusta el espacio y descarga una sola composición.",
+    "primary": "unir imagenes",
+    "example": "Une dos imágenes de 600 × 400 con una separación de 20 píxeles; resultado 1220 × 400.",
+    "headings": [
+      "Cómo unir fotos",
+      "Combinar en horizontal o vertical",
+      "Ajustar separación y fondo",
+      "Descargar la imagen",
+      "Preguntas frecuentes"
+    ],
+    "faq": [
+      [
+        "¿Puedo unir dos fotos sin separación?",
+        "Sí, fija el espacio en cero."
+      ],
+      [
+        "¿Qué pasa si tienen tamaños distintos?",
+        "Elige alineación y ajuste o una altura común."
+      ]
+    ],
+    "related": [
+      [
+        "Dividir imagen",
+        "/es/"
+      ],
+      [
+        "Recortar imagen",
+        "/es/crop-image/"
+      ],
+      [
+        "Cambiar tamaño de imagen",
+        "/es/image-resizer/"
+      ]
+    ]
+  },
+  {
+    "route": "/es/crop-image/",
+    "lang": "es",
+    "title": "Recortar imagen online gratis – Ajustar encuadre",
+    "h1": "Recortar imagen",
+    "description": "Recorta una imagen con proporción libre o fija. Ajusta el área en píxeles, previsualiza y descarga el recorte en tu navegador.",
+    "primary": "recortar imagen online",
+    "example": "Recorta un área de 400 × 300 de una foto de 1000 × 800 píxeles.",
+    "headings": [
+      "Cómo recortar una imagen",
+      "Bloquear la proporción",
+      "Ajustar y exportar",
+      "Preguntas frecuentes"
+    ],
+    "faq": [
+      [
+        "¿Puedo recortar sin cambiar la escala?",
+        "Sí, exporta el área seleccionada con sus píxeles originales."
+      ],
+      [
+        "¿Puedo mantener una proporción fija?",
+        "Sí, elige una proporción o introduce la tuya."
+      ]
+    ],
+    "related": [
+      [
+        "Dividir imagen",
+        "/es/"
+      ],
+      [
+        "Cambiar relación de aspecto de una imagen",
+        "/es/aspect-ratio-changer/"
+      ],
+      [
+        "Cambiar tamaño de imagen",
+        "/es/image-resizer/"
+      ]
+    ]
+  },
+  {
+    "route": "/es/image-resizer/",
+    "lang": "es",
+    "title": "Cambiar tamaño de imagen online – Redimensionar fotos",
+    "h1": "Cambiar tamaño de imagen",
+    "description": "Cambia el ancho y alto en píxeles o por porcentaje. Conserva la proporción, revisa las dimensiones y descarga las imágenes redimensionadas.",
+    "primary": "cambiar de tamaño una imagen",
+    "example": "Reduce una foto de 1800 × 1200 al 50 % para obtener 900 × 600 píxeles.",
+    "headings": [
+      "Cómo cambiar tamaño y resolución en píxeles",
+      "Redimensionar por porcentaje",
+      "Mantener proporción",
+      "Exportar varias imágenes",
+      "Preguntas frecuentes"
+    ],
+    "faq": [
+      [
+        "¿Redimensionar recupera detalles perdidos?",
+        "No, el remuestreo no recupera información ausente."
+      ],
+      [
+        "¿Puedo conservar la proporción?",
+        "Sí, activa el bloqueo de proporción."
+      ]
+    ],
+    "related": [
+      [
+        "Recortar imagen",
+        "/es/crop-image/"
+      ],
+      [
+        "Cambiar relación de aspecto de una imagen",
+        "/es/aspect-ratio-changer/"
+      ],
+      [
+        "Unir imágenes",
+        "/es/merge-images/"
+      ]
+    ]
+  },
+  {
+    "route": "/es/aspect-ratio-changer/",
+    "lang": "es",
+    "title": "Cambiar relación de aspecto de una imagen online",
+    "h1": "Cambiar relación de aspecto de una imagen",
+    "description": "Ajusta una foto a una proporción predefinida o personalizada mediante recorte o relleno, sin estirarla por defecto.",
+    "primary": "cambiar relacion de aspecto imagen",
+    "example": "Ajusta una foto de 1600 × 900 a un lienzo cuadrado con relleno o recorte.",
+    "headings": [
+      "Elegir relación de aspecto",
+      "Recortar o añadir relleno",
+      "Ajustar el encuadre y exportar",
+      "Preguntas frecuentes"
+    ],
+    "faq": [
+      [
+        "¿Puedo cambiar la proporción sin perder partes?",
+        "Sí, usa el modo de ajuste con relleno."
+      ],
+      [
+        "¿Es igual que redimensionar?",
+        "No, cambiar la proporción modifica la forma del lienzo."
+      ]
+    ],
+    "related": [
+      [
+        "Recortar imagen",
+        "/es/crop-image/"
+      ],
+      [
+        "Cambiar tamaño de imagen",
+        "/es/image-resizer/"
+      ],
+      [
+        "Dividir imagen",
+        "/es/"
+      ]
+    ]
+  }
+]
