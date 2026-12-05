@@ -41,3 +41,11 @@ test('social profile and carousel previews show ordered panels',async({page})=>{
  await ed.getByRole('button',{name:'Profile mockup'}).click();await expect(ed.locator('.profile-grid img')).toHaveCount(9);await expect(ed.locator('.profile-grid figcaption').first()).toHaveText('9');
  await ed.getByRole('button',{name:'Carousel preview'}).click();await expect(ed.locator('.carousel-preview figcaption')).toHaveText('1/9');await ed.locator('.carousel-preview button').last().click();await expect(ed.locator('.carousel-preview figcaption')).toHaveText('2/9');
 });
+
+test('worker tile encoding preserves odd pixel dimensions',async({page})=>{
+ await page.goto('/');const ed=page.frameLocator('iframe');
+ await ed.getByRole('button',{name:'Try an original sample'}).click();await expect(ed.getByText('1200 × 900 px · 9 pieces')).toBeVisible();
+ await ed.getByLabel('Columns',{exact:true}).fill('7');await expect(ed.getByText('1200 × 900 px · 21 pieces')).toBeVisible();
+ await ed.getByTestId('generate').click();await expect(ed.getByText('21 files ready to save')).toBeVisible({timeout:30000});
+ const ev=page.waitForEvent('download');await ed.getByRole('button',{name:'Download sample_01_001.png'}).click();const png=readFileSync(await (await ev).path());expect(png.readUInt32BE(16)).toBe(171);expect(png.readUInt32BE(20)).toBe(300);
+});

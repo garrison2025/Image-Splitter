@@ -1,6 +1,6 @@
 import {clamp,checkPixels,homography} from './geometry.mjs';
 import {imageHeader} from './image-header.mjs';
-export const canvas=(w,h)=>{checkPixels(w,h);const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+export const canvas=(w,h)=>{checkPixels(w,h,typeof matchMedia!=='undefined'&&matchMedia('(max-width: 700px)').matches);const c=document.createElement('canvas');c.width=w;c.height=h;return c};
 export const ctx=c=>c.getContext('2d',{willReadFrequently:true});
 export function release(c){if(c instanceof HTMLCanvasElement){c.width=1;c.height=1}else c?.close?.()}
 export async function decode(file,mobile){
