@@ -2,6 +2,9 @@
 import {test,expect} from '@playwright/test';
 import {readFileSync} from 'node:fs';
 import {PDFDocument} from 'pdf-lib';
+import {createRequire} from 'node:module';
+import {gifLoop} from '../../editor/src/advanced.mjs';
+const require=createRequire(import.meta.url);const {parseGIF,decompressFrames}=require('gifuct-js');const {GIFEncoder}=require('gifenc');
 const routes=JSON.parse(readFileSync(new URL('../../src/data/routes.json',import.meta.url),'utf8'));
 test('all 32 routes render real editor and unique title',async({page,request})=>{
  const titles=new Set<string>();for(const r of routes){const response=await request.get(r.route);expect(response.ok()).toBeTruthy();const html=await response.text();expect(html).toContain('noindex');await page.goto(r.route);await expect(page.locator('h1')).toHaveText(r.h1);await expect(page).toHaveTitle(r.title);await expect(page.locator('iframe')).toHaveCount(1);titles.add(r.title)}expect(titles.size).toBe(32);
@@ -53,4 +56,18 @@ test('worker tile encoding preserves odd pixel dimensions',async({page})=>{
 test('poster assembly preview shows sheets, and crop chain replays original',async({page})=>{
  await page.goto('/split-image-for-printing/');let ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Try an original sample'}).click();await expect(ed.locator('.paper-map button')).toHaveCount(4);await ed.getByRole('button',{name:'R2 C2'}).click();await expect(ed.locator('.print-preview small')).toContainText('4/4');
  await page.goto('/crop-image/');ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Try an original sample'}).click();await expect(ed.getByText('1200 × 900 px',{exact:true})).toBeVisible();await ed.getByLabel('Width (0 = all)',{exact:true}).fill('600');await ed.getByLabel('Height (0 = all)',{exact:true}).fill('300');await expect(ed.getByText('600 × 300 px',{exact:true})).toBeVisible();await ed.getByRole('button',{name:'Apply & continue to splitter'}).click();await expect(ed.getByText('600 × 300 px · 9 pieces')).toBeVisible();await ed.getByTestId('generate').click();await expect(ed.getByText('9 files ready to save')).toBeVisible();const ev=page.waitForEvent('download');await ed.getByRole('button',{name:'Download sample_01_001.png'}).click();const png=readFileSync(await (await ev).path());expect(png.readUInt32BE(16)).toBe(200);expect(png.readUInt32BE(20)).toBe(100);
+});
+
+test('actual animated GIF upload, frame extraction and split preserve dimensions and timing',async({page})=>{
+ const enc=GIFEncoder();const palette=[[0,0,0],[255,0,0],[0,255,0],[0,0,255]];
+ for(let f=0;f<3;f++){const a=new Uint8Array(12*8);for(let y=2;y<6;y++)for(let x=1+f;x<8+f;x++)a[y*12+x]=f+1;enc.writeFrame(a,12,8,{palette,delay:[100,200,150][f],repeat:3,transparent:true,transparentIndex:0,dispose:2})}enc.finish();
+ await page.goto('/gif-splitter/');const ed=page.frameLocator('iframe');await ed.locator('input[type=file][accept="image/gif"]').setInputFiles({name:'animated.gif',mimeType:'image/gif',buffer:Buffer.from(enc.bytes())});await expect(ed.getByText('3 frames · 450 ms')).toBeVisible({timeout:20000});
+ await ed.getByTestId('generate').click();await expect(ed.getByRole('button',{name:'Download frame_001.png'})).toBeVisible();
+ const ev1=page.waitForEvent('download');await ed.getByRole('button',{name:'Download frame_001.png'}).click();const png=readFileSync(await (await ev1).path());expect(png.readUInt32BE(16)).toBe(12);expect(png.readUInt32BE(20)).toBe(8);
+ await ed.getByLabel('Output',{exact:true}).selectOption('tiles');await ed.getByLabel('Columns',{exact:true}).fill('2');await ed.getByTestId('generate').click();await expect(ed.getByRole('button',{name:'Download animation_01.gif'})).toBeVisible({timeout:20000});
+ const ev2=page.waitForEvent('download');await ed.getByRole('button',{name:'Download animation_01.gif'}).click();const out=readFileSync(await (await ev2).path());const raw=out.buffer.slice(out.byteOffset,out.byteOffset+out.byteLength);const parsed=parseGIF(raw);const frames=decompressFrames(parsed,true);expect(parsed.lsd.width).toBe(6);expect(parsed.lsd.height).toBe(8);expect(frames.map(f=>f.delay)).toEqual([100,200,150]);expect(gifLoop(out)).toBe(3);expect(frames[0].patch[3]).toBe(0);
+});
+test('sprite output trims transparency and records actual offsets',async({page})=>{
+ await page.goto('/');const ed=page.frameLocator('iframe');const bytes=await page.evaluate(()=>{const c=document.createElement('canvas');c.width=16;c.height=8;const g=c.getContext('2d');g.fillStyle='#f00';g.fillRect(2,1,3,4);return c.toDataURL().split(',')[1]});
+ await ed.locator('input[type=file][accept*="image/png"]').setInputFiles({name:'sprite.png',mimeType:'image/png',buffer:Buffer.from(bytes,'base64')});await expect(ed.getByText('16 × 8 px · 9 pieces')).toBeVisible();await ed.getByLabel('Mode',{exact:true}).selectOption('sprite');await ed.getByLabel('Tile width',{exact:true}).fill('8');await ed.getByLabel('Tile height',{exact:true}).fill('8');await ed.getByLabel('Skip empty transparent cells').check();await ed.getByLabel('Trim transparent borders').check();await ed.getByTestId('generate').click();await expect(ed.getByRole('button',{name:'Download sprite_01_001.png'})).toBeVisible();const ev=page.waitForEvent('download');await ed.getByRole('button',{name:'Download sprite_01_001.png'}).click();const png=readFileSync(await (await ev).path());expect(png.readUInt32BE(16)).toBe(3);expect(png.readUInt32BE(20)).toBe(4);const ev2=page.waitForEvent('download');await ed.getByRole('button',{name:'Download sprite-coordinates.json'}).click();const data=JSON.parse(readFileSync(await (await ev2).path(),'utf8'));expect(data.frames).toHaveLength(1);expect(data.frames[0].trim).toEqual({x:2,y:1,w:3,h:4});
 });
