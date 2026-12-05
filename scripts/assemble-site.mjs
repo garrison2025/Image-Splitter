@@ -1,0 +1,2 @@
+import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';
+const source='dist-editor',dest='dist/editor';assert(fs.existsSync(source+'/index.html'));fs.rmSync(dest,{recursive:true,force:true});fs.cpSync(source,dest,{recursive:true,filter:p=>!['_headers','_redirects','robots.txt'].includes(path.basename(p))});assert(fs.existsSync(dest+'/index.html'));console.log('Packaged editor at dist/editor/');

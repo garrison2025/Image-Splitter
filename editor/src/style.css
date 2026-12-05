@@ -10,3 +10,5 @@ button:active:not(:disabled){transform:none}.canvas-wrap canvas{max-height:none}
 
 /* Make embedded workspace chrome distinct from the public page. */
 .top{min-height:58px}.panel-title{padding:16px 14px}.empty-card h2{font-weight:780;letter-spacing:-.9px}.stage{background-size:20px 20px}.right-foot{line-height:1.5}
+
+@media(max-width:780px){.app{min-height:0}.layout{flex:0 0 auto}}

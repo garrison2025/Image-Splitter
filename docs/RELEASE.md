@@ -23,3 +23,6 @@ Added a parameterized crop/color chain replayed from original source, geometry o
 - Added GIF decoded-header/buffer/frame guards, background disposal handling, explicit transparent palette entries, built-in GIF sample, and real uploaded GIF/PNG sprite export fixtures checking output dimensions, frame delays, loop and alpha, and metadata offsets. Need CI confirmation; not a universal GIF fidelity guarantee.
 
 - CI b57172a9: both static builds, numerical tests and audit passed, 8/10 browser tests passed. GIF and sprite tests reached upload but timed out selecting controls because implicit select label includes option text. Explicit accessible names added; actual output assertions retained. Main is for noindex preview deployment only; production gates remain open.
+
+## Single Pages project revision (user requested)
+Main and editor now share one origin, with editor at /editor/ packaged into dist by the build. PUBLIC_EDITOR_ORIGIN removed. Same-origin iframe is not a security isolation boundary; strict first-party-only resource policy and no ads remain mandatory. Former cross-origin gate explicitly deferred to future advertising work; never claim it passes under same-origin architecture. No production index release or domain purchase. New integration CI pending.
