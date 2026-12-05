@@ -8,3 +8,6 @@
 - SEO_LIVE: noindex on both builds; no sitemap or production canonical/hreflang deployment, Search Console unconfigured.
 - ADS: no ad scripts, no publisher ID, CMP or consent configuration. Isolation must be verified across two origins before ads are ever enabled.
 - No domain purchase or GO recommendation. Research gate remains PENDING_NEW_ENTRANT_VALIDATION.
+
+## Subsequent preview changes
+Added a parameterized crop/color chain replayed from original source, geometry overrides per input, partial batch failures and retry input selection, synchronous original sample generation, related links and FAQ markup. These are implementation changes pending independent browser tests; batch preview/reorder override persistence, worker memory and full chain undo remain open. CI at dc7859ec: both builds and geometry tests passed; dependency audit zero vulnerabilities; grid ZIP passed; route assertion (HTML entity encoding), sample PDF and Spanish mobile failed. Re-run after fixes.

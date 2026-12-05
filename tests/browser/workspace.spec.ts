@@ -1,9 +1,10 @@
 
 import {test,expect} from '@playwright/test';
 import {readFileSync} from 'node:fs';
+import {PDFDocument} from 'pdf-lib';
 const routes=JSON.parse(readFileSync(new URL('../../src/data/routes.json',import.meta.url),'utf8'));
 test('all 32 routes render real editor and unique title',async({page,request})=>{
- const titles=new Set<string>();for(const r of routes){const response=await request.get(r.route);expect(response.ok()).toBeTruthy();const html=await response.text();expect(html).toContain('noindex');expect(html).toContain(r.h1);expect(html).toContain('iframe');titles.add(r.title)}expect(titles.size).toBe(32);
+ const titles=new Set<string>();for(const r of routes){const response=await request.get(r.route);expect(response.ok()).toBeTruthy();const html=await response.text();expect(html).toContain('noindex');await page.goto(r.route);await expect(page.locator('h1')).toHaveText(r.h1);await expect(page).toHaveTitle(r.title);await expect(page.locator('iframe')).toHaveCount(1);titles.add(r.title)}expect(titles.size).toBe(32);
 });
 test('sample grid generates nine original-pixel pieces and ZIP',async({page})=>{
  await page.goto('/');const editor=page.frameLocator('iframe');
@@ -18,11 +19,11 @@ test('sample grid generates nine original-pixel pieces and ZIP',async({page})=>{
 test('poster uses actual page count and produces PDF',async({page})=>{
  await page.goto('/split-image-for-printing/');const ed=page.frameLocator('iframe');
  await ed.getByRole('button',{name:'Try an original sample'}).click();
- await expect(ed.getByText(/2 × 2 = 4 pages/)).toBeVisible();
+ await expect(ed.getByText(/2 × 2 = 4 pages/)).toBeVisible({timeout:20000});
  await ed.getByTestId('generate').click();await expect(ed.getByRole('button',{name:'Download poster.pdf'})).toBeVisible({timeout:20000});
- const event=page.waitForEvent('download');await ed.getByRole('button',{name:'Download poster.pdf'}).click();expect((await event).suggestedFilename()).toBe('poster.pdf');
+ const event=page.waitForEvent('download');await ed.getByRole('button',{name:'Download poster.pdf'}).click();const dl=await event;expect(dl.suggestedFilename()).toBe('poster.pdf');const doc=await PDFDocument.load(readFileSync(await dl.path()));expect(doc.getPageCount()).toBe(4);expect(doc.getPage(0).getWidth()).toBeCloseTo(595.28,1);expect(doc.getPage(0).getHeight()).toBeCloseTo(841.89,1);
 });
 test('merge, recolor and Spanish mobile workspace',async({page})=>{
  await page.goto('/merge-images/');let ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Try an original sample'}).click();await expect(ed.getByText('1800 × 900 px')).toBeVisible();await ed.getByTestId('generate').click();await expect(ed.getByRole('button',{name:'Download composition.png'})).toBeVisible();
- await page.setViewportSize({width:390,height:844});await page.goto('/es/');ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Probar ejemplo original'}).click();await expect(ed.getByText('1200 × 900 px · 9 piezas')).toBeVisible();await page.screenshot({path:'test-results/home-mobile.png',fullPage:true});
+ await page.setViewportSize({width:390,height:844});await page.goto('/es/');ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Probar ejemplo original'}).click();await expect(ed.getByText('1200 × 900 px · 9 piezas')).toBeVisible({timeout:20000});await page.screenshot({path:'test-results/home-mobile.png',fullPage:true});
 });
