@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {grid,fixedTiles,polygonTiles,polygonArea,printPlan,fitPoster,mmToPt,homography,safeName,checkPixels} from '../editor/src/geometry.mjs';
+test('odd dimensions have exact coverage and no gaps',()=>{const tiles=grid(1001,601,3,2);assert.equal(tiles.reduce((s,t)=>s+t.w*t.h,0),1001*601);assert.equal(tiles[0].w,500);assert.equal(tiles[1].w,501);assert.equal(tiles.at(-1).x+tiles.at(-1).w,1001);assert.equal(tiles.at(-1).y+tiles.at(-1).h,601)});
+test('custom guides and invalid dimensions',()=>{assert.deepEqual(grid(1000,400,1,3,[100,850]).map(t=>t.w),[100,750,150]);assert.throws(()=>grid(1,1,2,2));assert.throws(()=>grid(10,10,1,3,[5,5]))});
+test('fixed tile remainder',()=>{assert.deepEqual(fixedTiles(800,3500,800,1000).map(x=>x.h),[1000,1000,1000,500]);assert.equal(fixedTiles(800,3500,800,1000,'discard').length,3);assert.equal(fixedTiles(800,3500,800,1000,'pad').at(-1).oh,1000)});
+test('diagonal area',()=>{const tiles=polygonTiles(1000,800,[[[0,0],[1000,800]]]);assert.equal(tiles.length,2);assert.equal(tiles.reduce((s,t)=>s+polygonArea(t.poly),0),800000)});
+test('V1.3 A4 fixture and boundaries',()=>{let p=printPlan(370,544,210,297,10,10);assert.equal(p.pages.length,4);assert.equal(printPlan(371,544,210,297,10,10).cols,3);assert(Math.abs(mmToPt(210)-595.27559055)<.0001);assert.throws(()=>printPlan(370,544,210,297,100,11));const f=fitPoster(2,2,370/544,210,297,10,10);assert.equal(f.w,370)});
+test('perspective maps exact corners',()=>{const q=[[0,0],[5,1],[4,6],[1,4]],f=homography(q);[[0,0],[1,0],[1,1],[0,1]].forEach((p,i)=>assert(f(...p).every((x,k)=>Math.abs(x-q[i][k])<1e-8)));assert.throws(()=>homography([[0,0],[1,1],[0,1],[1,0]]))});
+test('budget and filenames',()=>{assert.throws(()=>checkPixels(10000,10000));assert.throws(()=>checkPixels(4000,3000,true));assert.equal(safeName('../a/b.png'),'_a_b.png')});
