@@ -13,7 +13,7 @@ export function checkPageSEO(html,headers,routes,route,policy){
  const expected=alternates(routes,policy.approved,route).map(([lang,path])=>[lang,policy.origin+path]).sort((a,b)=>a[0].localeCompare(b[0]));
  assert.deepEqual(actual,expected,label+' reciprocal alternates');
  const ld=[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
- if(approved){assert.equal(ld.length,1,label+' JSON-LD count');const graph=JSON.parse(ld[0][1])['@graph'];assert(graph?.some(n=>n['@type']==='WebApplication'&&n.url===policy.origin+route),label+' application URL');assert(!html.includes('data-preview-only'),label+' preview copy')}else assert.equal(ld.length,0,label+' held structured data');
+ if(approved){assert.equal(ld.length,1,label+' JSON-LD count');const graph=JSON.parse(ld[0][1])['@graph'];assert(graph?.some(n=>n['@type']==='WebApplication'&&n.url===policy.origin+route),label+' application URL');if(route==='/')assert(graph.some(n=>n['@type']==='WebSite'&&n.url===policy.origin+'/'&&n.name==='Image Splitter Lab'),label+' WebSite name and URL');assert(!html.includes('data-preview-only'),label+' preview copy')}else assert.equal(ld.length,0,label+' held structured data');
 }
 export function checkRobotsAndSitemap(robots,map,policy,routes){
  const entries=robots.split(/\r?\n/).filter(s=>/^\s*Sitemap:/i.test(s)).map(s=>s.replace(/^\s*Sitemap:\s*/i,'').trim());

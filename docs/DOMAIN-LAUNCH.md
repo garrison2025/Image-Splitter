@@ -13,3 +13,6 @@ Canonical origin: https://imagesplitterlab.com. Existing Pages project: image-sp
 - Existing GitHub deployment workflow reports apex, WWW, preview, HTTP redirects and MX. The strict production check requires direct 301/308 to the precise canonical URL at root and a nested path with a query. MX alone is not a mailbox receipt test.
 - Configure production branch, then production-only SITE_ORIGIN and SEO_RELEASE=1 after genuine route approvals and quality checks. Set repository PRODUCTION_ORIGIN=https://imagesplitterlab.com only when production branch and host redirect configuration are ready. Preserve preview noindex. Use exact successful main SHA for the promotion workflow. Verify actual production responses before submitting sitemap.
 - Search Console ownership and mailbox receipt require appropriate account access. Advertising stays disabled.
+
+## 2026-12-06 acceptance update
+Exact b9593de deployed to both hosts, contact HTML and all 32 routes passed. Owner confirmed actual email receipt. Apex HTTP→HTTPS passed root and nested query. WWW DNS ENOTFOUND and Pages.dev returned 200, so both redirect gates are still open. All 32 content reviews are approved for index eligibility, not a SERP or commercial result. Production activation still requires dashboard authorization and the exact verified release. Do not send another test email.

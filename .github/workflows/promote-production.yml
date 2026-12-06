@@ -38,7 +38,7 @@ jobs:
           set -euo pipefail
           [[ "$EXPECTED_COMMIT" =~ ^[a-f0-9]{40}$ ]]
           [[ "$QUALITY_RUN_ID" =~ ^[0-9]+$ ]]
-          test -n "$SITE_ORIGIN"
+          test "$SITE_ORIGIN" = "$(node -p "require('./src/data/site.json').origin")"
           test "$(git rev-parse HEAD)" = "$EXPECTED_COMMIT"
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$EXPECTED_COMMIT"
           gh api "repos/$GITHUB_REPOSITORY/actions/runs/$QUALITY_RUN_ID" > /tmp/quality-run.json
@@ -61,7 +61,7 @@ jobs:
           npm run build
           npm run check:seo
           node scripts/check-assets.mjs
-          node -e 'const v=require("./src/data/verified-examples.json");if(Object.keys(v).length!==32)throw Error("Missing verified examples")'
+          node -e 'const v=require("./src/data/verified-examples.json"),r=require("./src/data/seo-review.json");if(Object.keys(v).length!==32||r.length!==32||r.some(x=>x.status!=="approved"))throw Error("Missing verified examples or route approvals")'
       - name: Promote without force to the configured Pages production branch
         run: |
           set -euo pipefail

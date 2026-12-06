@@ -2,9 +2,9 @@
   {
     "route": "/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -12,7 +12,12 @@
       "https://imageslicekit.com/",
       "https://www.myimagesplitter.com/tool/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -29,14 +34,21 @@
         "https://www.myimagesplitter.com/tool/"
       ],
       "finding": "Grid, custom cuts, odd-pixel handling and numbered ZIP are core; existing tested output covers these. Preset discoverability is a competitive factor."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Grid, custom cuts, odd-pixel handling and numbered ZIP are core; existing tested output covers these. Preset discoverability is a competitive factor.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/split-image-in-2/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -44,7 +56,12 @@
       "https://imageslicekit.com/",
       "https://www.myimagesplitter.com/tool/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -61,14 +78,21 @@
         "https://www.myimagesplitter.com/tool/"
       ],
       "finding": "Two equal halves, horizontal/vertical layout and preserving odd pixels match tested functionality."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Two equal halves, horizontal/vertical layout and preserving odd pixels match tested functionality.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/split-image-in-3/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -76,7 +100,12 @@
       "https://docsmall.com/en/split-image-into-3",
       "https://www.piknova.com/tools/image-splitter",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -93,14 +122,21 @@
         "https://www.piknova.com/tools/image-splitter"
       ],
       "finding": "Triptych orientation, equal cuts and numbered downloads match; dedicated one-click layouts are a convenience opportunity."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Triptych orientation, equal cuts and numbered downloads match; dedicated one-click layouts are a convenience opportunity.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/split-image-in-4/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -108,7 +144,12 @@
       "https://www.image-splitter.com/split-image-into-equal-parts/",
       "https://imageslicekit.com/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -125,14 +166,21 @@
         "https://imageslicekit.com/"
       ],
       "finding": "2×2 or four-strip workflows are present via row/column controls; competitor presets can be faster."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "2×2 or four-strip workflows are present via row/column controls; competitor presets can be faster.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/split-image-in-9/",
     "priority": "focused-review",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -141,7 +189,12 @@
       "https://pimg.me/split-image-into-9",
       "https://splitimage.cc/split-image-in-9/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -159,14 +212,21 @@
         "https://splitimage.cc/split-image-in-9/"
       ],
       "finding": "Dedicated 3×3 preselected workflow and numbered export recur. Our tested nine-tile original-pixel workflow matches; social grid cropping belongs to the dedicated Instagram tool."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Dedicated 3×3 preselected workflow and numbered export recur. Our tested nine-tile original-pixel workflow matches; social grid cropping belongs to the dedicated Instagram tool.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/long-image-splitter/",
     "priority": "focused-review",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -174,7 +234,12 @@
       "https://qilingtools.com/en/image/split",
       "https://tools.pixpix.com/split-image/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -191,14 +256,21 @@
         "https://tools.pixpix.com/split-image/"
       ],
       "finding": "Retrieved tools support equal parts or fixed-height slices. Our tested 800×3500 example uses 1000-pixel sections and preserves the remainder. Clarify width/height and remainder options."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Retrieved tools support equal parts or fixed-height slices. Our tested 800×3500 example uses 1000-pixel sections and preserves the remainder. Clarify width/height and remainder options.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/instagram-grid-maker/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -206,7 +278,12 @@
       "https://www.thousandtools.com/image-splitter/",
       "https://stunna-app.com/instagram-grid-maker",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -231,14 +308,21 @@
         "https://www.theverge.com/news/676549/instagram-3-4-aspect-ratio-photos-phones-square-rectangle"
       ],
       "scope": "Photo aspect ratio support; not guaranteed profile grid or mixed-media rendering"
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Custom dimensions, mockup and reversed numbering fit intent. 3:4 profile presets require current platform verification.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/instagram-carousel-splitter/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -246,7 +330,12 @@
       "https://mirrormypost.com/tools/instagram-carousel-splitter",
       "https://madegooddesigns.com/tools/image-splitter/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -271,14 +360,21 @@
         "https://www.theverge.com/news/676549/instagram-3-4-aspect-ratio-photos-phones-square-rectangle"
       ],
       "scope": "Photo aspect ratio support; not guaranteed profile grid or mixed-media rendering"
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Seamless panels and reading order match; convenient ratio presets are a gap.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/tiktok-banner-maker/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -286,7 +382,12 @@
       "https://imageslicekit.com/",
       "https://www.splitimg.com/es",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -303,14 +404,21 @@
         "https://www.splitimg.com/es"
       ],
       "finding": "Multi-tile profile concept is supported by first source; second source provides adjacent social grid context, not a direct TikTok specification. Intent ambiguity remains; do not claim official banner dimensions."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Multi-tile profile concept is supported by first source; second source provides adjacent social grid context, not a direct TikTok specification. Intent ambiguity remains; do not claim official banner dimensions.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/split-image-for-printing/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -318,7 +426,12 @@
       "https://posterazor.org/online/",
       "https://jernejletica.com/tools/print-poster-on-multiple-pages/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -335,14 +448,21 @@
         "https://jernejletica.com/tools/print-poster-on-multiple-pages/"
       ],
       "finding": "Physical size, paper, overlap, marks and PDF align. Physical printing remains untested."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Physical size, paper, overlap, marks and PDF align. Physical printing remains untested.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/gif-splitter/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -350,7 +470,12 @@
       "https://imageonline.io/split-gif/",
       "https://gifclear.com/gif-splitter",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -367,14 +492,21 @@
         "https://gifclear.com/gif-splitter"
       ],
       "finding": "Frame/time extraction and animated tiles align. Draggable animated cut guides are a potential gap."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Frame/time extraction and animated tiles align. Draggable animated cut guides are a potential gap.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/merge-images/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -382,7 +514,12 @@
       "https://www.uutools.net/en/image-tools/image-merger",
       "https://mergeimages.querygame.com/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -399,14 +536,21 @@
         "https://mergeimages.querygame.com/"
       ],
       "finding": "Core horizontal/vertical/grid merge aligns. Matching all images to one height or width is a gap; our workflow keeps original image sizes."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Core horizontal/vertical/grid merge aligns. Matching all images to one height or width is a gap; our workflow keeps original image sizes.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/image-size-checker/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -414,7 +558,12 @@
       "https://theresize.com/image-dimensions-checker/",
       "https://www.imgtools.in/image-dimensions-checker/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -431,14 +580,21 @@
         "https://www.imgtools.in/image-dimensions-checker/"
       ],
       "finding": "Dimensions, aspect ratio, MIME and bytes align; megapixels, batch table and metadata may differ."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Dimensions, aspect ratio, MIME and bytes align; megapixels, batch table and metadata may differ.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/recolor-image/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -446,7 +602,12 @@
       "https://image2layers.org/recolor-image",
       "https://formatter.org/replace-image-color",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -463,14 +624,21 @@
         "https://formatter.org/replace-image-color"
       ],
       "finding": "Hex color replacement and tolerance align. Eyedropper sampling and shading-preserving replacement are convenience/quality gaps."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Hex color replacement and tolerance align. Eyedropper sampling and shading-preserving replacement are convenience/quality gaps.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/invert-image-colors/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -478,7 +646,12 @@
       "https://ezgif.com/invert-colors",
       "https://alphaize.com/invert-image",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -495,14 +668,21 @@
         "https://alphaize.com/invert-image"
       ],
       "finding": "RGB inversion and PNG alpha preservation align; avoid claims of bit-exact restoration of hidden RGB or arbitrary metadata."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "RGB inversion and PNG alpha preservation align; avoid claims of bit-exact restoration of hidden RGB or arbitrary metadata.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/green-screen-remover/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -510,7 +690,12 @@
       "https://fileoraa.com/green-screen-remover/",
       "https://cinepixel.ai/image/remove-green-screen",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -527,14 +712,21 @@
         "https://cinepixel.ai/image/remove-green-screen"
       ],
       "finding": "Color key, tolerance, feather and alpha align; eyedropper and despill are gaps, not AI segmentation."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Color key, tolerance, feather and alpha align; eyedropper and despill are gaps, not AI segmentation.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/square-image/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -542,7 +734,12 @@
       "https://square-image.org/",
       "https://squareimage.dev/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -559,14 +756,21 @@
         "https://squareimage.dev/"
       ],
       "finding": "Square crop and solid padding align; transparent and blurred padding are competitive gaps."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Square crop and solid padding align; transparent and blurred padding are competitive gaps.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/aspect-ratio-changer/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -574,7 +778,12 @@
       "https://splitimage.im/aspect-ratio-changer/",
       "https://exifpixel.com/image-aspect-ratio-changer/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -591,14 +800,21 @@
         "https://exifpixel.com/image-aspect-ratio-changer/"
       ],
       "finding": "Crop/pad without distortion aligns; named ratio presets are a usability gap."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Crop/pad without distortion aligns; named ratio presets are a usability gap.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/discord-banner-size/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -606,7 +822,12 @@
       "https://fromflow.dev/tools/discord-banner-resizer/",
       "https://discordtools.de/en/avatar-tool",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -632,14 +853,21 @@
         "https://support.discord.com/hc/en-us/articles/4409388345495-Per-Server-Profiles"
       ],
       "scope": "Official documented dimensions, not live account upload verification"
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Specific banner presets and visual platform mockups are gaps. Competitor dimensions are inconsistent; verify official guidance before promising a preset.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/crop-image/",
     "priority": "focused-review",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -648,7 +876,12 @@
       "https://pixquartz.com/crop-image",
       "https://nconverter.com/image-tools/crop-image",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -666,14 +899,21 @@
         "https://nconverter.com/image-tools/crop-image"
       ],
       "finding": "Exact pixel cropping and ratio presets recur in retrieved results. Our exact-pixel crop works; free-form handles and lack of ratio presets are now explicitly disclosed. Broad SERP coverage and ranking evidence remain incomplete."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Exact pixel cropping and ratio presets recur in retrieved results. Our exact-pixel crop works; free-form handles and lack of ratio presets are now explicitly disclosed. Broad SERP coverage and ranking evidence remain incomplete.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/image-resizer/",
     "priority": "focused-review",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -682,7 +922,12 @@
       "https://www.tabutils.com/tools/image-resizer",
       "https://www.tooldash.dev/tool/image-resizer",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -700,14 +945,21 @@
         "https://www.tooldash.dev/tool/image-resizer"
       ],
       "finding": "Exact pixel, percentage and ratio lock are recurring features. Existing tested behavior aligns; preset shortcuts and batch competitive parity require further review."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Exact pixel, percentage and ratio lock are recurring features. Existing tested behavior aligns; preset shortcuts and batch competitive parity require further review.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/perspective-crop/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -715,7 +967,12 @@
       "https://perspectivegrids.com/tools/perspective-crop/",
       "https://imageonline.io/perspective-crop/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -732,14 +989,21 @@
         "https://imageonline.io/perspective-crop/"
       ],
       "finding": "Four-corner homography and rectangle export align. Do not claim automatic detection or lens correction."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Four-corner homography and rectangle export align. Do not claim automatic detection or lens correction.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/brighten-image/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -747,7 +1011,12 @@
       "https://underlock.app/tools/brighten-image/",
       "https://brighten.video/brighten-image",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -764,14 +1033,21 @@
         "https://brighten.video/brighten-image"
       ],
       "finding": "Brightness, shadows and exposure controls align. Automatic exposure is not implemented."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Brightness, shadows and exposure controls align. Automatic exposure is not implemented.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/overlay-images/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -779,7 +1055,12 @@
       "https://www.imageonlinetools.com/overlay-images",
       "https://www.adobe.com/products/photoshop/overlay-images.html",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -796,14 +1077,21 @@
         "https://www.adobe.com/products/photoshop/overlay-images.html"
       ],
       "finding": "Per-layer position, scale, opacity, rotation, ordering and blend align. No claim of equivalent full Photoshop capabilities."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Per-layer position, scale, opacity, rotation, ordering and blend align. No claim of equivalent full Photoshop capabilities.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/split-screen-photo/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -811,7 +1099,12 @@
       "https://www.cameratale.com/tools/before-after/",
       "https://www.makebeforeafter.com/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -828,14 +1121,21 @@
         "https://www.makebeforeafter.com/"
       ],
       "finding": "Static two-photo divider export aligns; interactive embeds and animated slider output are distinct tasks and not offered."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Static two-photo divider export aligns; interactive embeds and animated slider output are distinct tasks and not offered.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/es/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -843,7 +1143,12 @@
       "https://split-image.im/es/",
       "https://imageslicekit.com/es/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -860,14 +1165,21 @@
         "https://imageslicekit.com/es/"
       ],
       "finding": "Spanish search samples emphasize equal slices, grid options and local downloads. Tested general Spanish workflow aligns."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Spanish search samples emphasize equal slices, grid options and local downloads. Tested general Spanish workflow aligns.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/es/split-image-in-4/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -875,7 +1187,12 @@
       "https://docsmall.com/es/split-image-into-4",
       "https://www.splitimg.com/es/split-image-into-4",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -892,14 +1209,21 @@
         "https://www.splitimg.com/es/split-image-into-4"
       ],
       "finding": "Four quadrants or strips and ordered download align."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Four quadrants or strips and ordered download align.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/es/split-image-for-printing/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -907,7 +1231,12 @@
       "https://imagesizetools.com/es/a4-poster-splitter",
       "https://splitanimage.com/es/split-image-for-printing/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -924,14 +1253,21 @@
         "https://splitanimage.com/es/split-image-for-printing/"
       ],
       "finding": "Multi-sheet A4/Letter PDF and actual-size printing align. Hardware printer verification remains open."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Multi-sheet A4/Letter PDF and actual-size printing align. Hardware printer verification remains open.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/es/merge-images/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -939,7 +1275,12 @@
       "https://donustur.net/es/unir-imagenes",
       "https://necsal.es/unir-imagenes/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -956,14 +1297,21 @@
         "https://necsal.es/unir-imagenes/"
       ],
       "finding": "Horizontal, vertical and grid workflows align. Common height/width scaling is a gap."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Horizontal, vertical and grid workflows align. Common height/width scaling is a gap.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/es/crop-image/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -971,7 +1319,12 @@
       "https://hemendonustur.com/es/recortar-imagen",
       "https://utilidad.org/recortar-imagen/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -988,14 +1341,21 @@
         "https://utilidad.org/recortar-imagen/"
       ],
       "finding": "Exact pixel bounds align; fixed-ratio lock and presets are a gap."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Exact pixel bounds align; fixed-ratio lock and presets are a gap.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/es/image-resizer/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -1003,7 +1363,12 @@
       "https://hemendonustur.com/es/redimensionar-imagen",
       "https://imagenow.net/es/redimensionar-imagen",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -1020,14 +1385,21 @@
         "https://imagenow.net/es/redimensionar-imagen"
       ],
       "finding": "Pixel/percentage and preserving ratio align. Explicit width-or-height driver and preset ergonomics merit review."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Pixel/percentage and preserving ratio align. Explicit width-or-height driver and preset ergonomics merit review.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   },
   {
     "route": "/es/aspect-ratio-changer/",
     "priority": "standard",
-    "status": "pending",
-    "reviewedAt": null,
-    "reason": "Static content, source mapping and all-route functional regression evidence recorded; final target-market SERP, domain and production approval remain pending.",
+    "status": "approved",
+    "reviewedAt": "2026-12-06",
+    "reason": "Index-content approval after the user requested final launch: reviewed actual route title, description, workflow, FAQ, prior keyword scope and actual export example, backed by successful 175-test regression and exact-deployment HTTP verification. Approval is for truthful, independently useful content, not a Google ranking, traffic, ad income, or commercial-gate result. Host redirects and protected production deployment remain separate activation gates.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
@@ -1035,7 +1407,12 @@
       "https://splitimage.im/es/aspect-ratio-changer/",
       "https://www.myimagesplitter.com/es/cambiar-relacion-de-aspecto-imagen/",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47614349961",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634157258",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47634812679",
+      "src/data/routes.json",
+      "src/data/verified-examples.json",
+      "docs/keyword-semantic-review-v1.3.json"
     ],
     "editorialReview": {
       "date": "2026-12-06",
@@ -1052,6 +1429,13 @@
         "https://www.myimagesplitter.com/es/cambiar-relacion-de-aspecto-imagen/"
       ],
       "finding": "Crop and padding align; common ratio buttons and transparent padding are gaps."
+    },
+    "publicationReview": {
+      "date": "2026-12-06",
+      "scope": "Content/index eligibility only",
+      "result": "approved",
+      "knownLimits": "Crop and padding align; common ratio buttons and transparent padding are gaps.",
+      "unverified": "Exact US SERP positions, actual Google indexing, commercial income, physical print and real-device platform publishing are not established."
     }
   }
 ]
