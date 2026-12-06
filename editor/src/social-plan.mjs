@@ -11,3 +11,6 @@ export function socialPlacement(img,plan,s){const scale=s.fitMode==='fill'?Math.
 
 // Editable social text is centered and unrotated, exactly as rendered by renderSocialRegion.
 export function textCrossesTiles(box,tiles){if(!box||box.w<=0||box.h<=0)return false;const x=box.cx-box.w/2,y=box.cy-box.h/2;return tiles.filter(t=>x<t.x+t.w&&x+box.w>t.x&&y<t.y+t.h&&y+box.h>t.y).length>1}
+
+// Use equal integer slices of the source, capped by existing per-tile and aggregate budgets.
+export function sourceTileSize(img,s,mobile=false){const w=Math.floor(img.width/s.cols),h=Math.floor(img.height/s.rows);if(w<1||h<1)throw Error('Source too small for this grid');const scale=Math.min(1,3000/Math.max(w,h),Math.sqrt((mobile?8e6:20e6)/(w*h)),Math.sqrt(20e6/(w*h*s.rows*s.cols)));const outW=Math.max(1,Math.floor(w*scale)),outH=Math.max(1,Math.floor(h*scale));socialPlan({...s,outW,outH},mobile);return {outW,outH}}
