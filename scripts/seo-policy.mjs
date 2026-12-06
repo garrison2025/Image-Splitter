@@ -1,0 +1,40 @@
+// Fail-closed SEO publication policy.
+export function productionOrigin(value){
+ const u=new URL(value||'');if(u.protocol!=='https:'||u.username||u.password||u.port||u.pathname!=='/'||u.search||u.hash||/\.(pages\.dev|invalid|test|localhost)$/.test(u.hostname)||u.hostname==='localhost'||!u.hostname.includes('.')||u.hostname.startsWith('www.')||/^[\d.]+$/.test(u.hostname))throw Error('SEO release requires the final HTTPS custom domain, without a path');return u.origin;
+}
+export function buildPolicy(routes,review,env={}){
+ const release=env.SEO_RELEASE==='1',seen=new Set(),byRoute=new Map();
+ if(review.length!==routes.length)throw Error('Every product route needs a review record');
+ for(const item of review){
+  if(!routes.some(r=>r.route===item.route)||seen.has(item.route)||!['pending','hold','approved'].includes(item.status))throw Error('Invalid SEO review record '+item.route);
+  seen.add(item.route);if(item.status!=='pending'&&(!/^\d{4}-\d{2}-\d{2}$/.test(item.reviewedAt||'')||!item.reason?.trim()||!Array.isArray(item.evidence)||!item.evidence.length))throw Error('Review evidence required: '+item.route);byRoute.set(item.route,item);
+ }
+ if(!release)return {release:false,origin:null,approved:[]};
+ const origin=productionOrigin(env.SITE_ORIGIN);const approved=routes.filter(r=>byRoute.get(r.route).status==='approved').map(r=>r.route);
+ if(!approved.length)throw Error('SEO release blocked: zero reviewed and approved routes');
+ return {release,origin,approved};
+}
+export function alternates(routes,approved,route){
+ const r=routes.find(x=>x.route===route);if(!r||!approved.includes(route))return [];
+ const other=r.lang==='es'?route.replace(/^\/es/,''):'/es'+route;const counterpart=routes.find(x=>x.route===other&&x.lang!==r.lang);
+ if(!counterpart||!approved.includes(other))return [];
+ const en=r.lang==='en'?route:other,es=r.lang==='es'?route:other;return [['en',en],['es',es],['x-default',en]];
+}
+export function robotsHeaders(template,routes,policy){
+ if(!policy.release)return template;
+ const h=template.replace(/^  X-Robots-Tag: noindex, follow[ \t]*\r?\n/m,'');
+ const blocked=[...routes.filter(r=>!policy.approved.includes(r.route)).map(r=>r.route),'/about/','/contact/','/privacy/','/terms/','/cookies/','/404','/404.html','/editor/','/editor/*'];
+ return h.trimEnd()+'\n\n'+blocked.map(p=>p+'\n  X-Robots-Tag: noindex, follow').join('\n\n')+'\n';
+}
+export const xml=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+export function sitemap(routes,policy){
+ if(!policy.release)return null;
+ return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'+routes.filter(r=>policy.approved.includes(r.route)).map(r=>'  <url><loc>'+xml(policy.origin+r.route)+'</loc>'+alternates(routes,policy.approved,r.route).map(([lang,p])=>'<xhtml:link rel="alternate" hreflang="'+lang+'" href="'+xml(policy.origin+p)+'"/>').join('')+'</url>').join('\n')+'\n</urlset>\n';
+}
+export function metadata(routes,r,policy){
+ if(!policy.release||!policy.approved.includes(r.route))return '';
+ const url=policy.origin+r.route,home=r.lang==='es'?'/es/':'/';
+ const graph=[{'@type':'WebApplication','@id':url+'#app',name:r.h1,url,description:r.description,inLanguage:r.lang,applicationCategory:'MultimediaApplication',operatingSystem:'Any',browserRequirements:'JavaScript and a supported modern browser',isAccessibleForFree:true,offers:{'@type':'Offer',price:'0',priceCurrency:'USD'}}];
+ if(r.route!==home)graph.push({'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:r.lang==='es'?'Herramientas':'All tools',item:policy.origin+home},{'@type':'ListItem',position:2,name:r.h1,item:url}]});
+ return '<link rel="canonical" href="'+xml(url)+'"/><meta property="og:url" content="'+xml(url)+'"/><meta name="twitter:title" content="'+xml(r.title)+'"/><meta name="twitter:description" content="'+xml(r.description)+'"/>'+alternates(routes,policy.approved,r.route).map(([lang,p])=>'<link rel="alternate" hreflang="'+lang+'" href="'+xml(policy.origin+p)+'"/>').join('')+'<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g,'\\u003c')+'</script>';
+}

@@ -1,0 +1,258 @@
+[
+  {
+    "route": "/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/split-image-in-2/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/split-image-in-3/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/split-image-in-4/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/split-image-in-9/",
+    "priority": "focused-review",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/long-image-splitter/",
+    "priority": "focused-review",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/instagram-grid-maker/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/instagram-carousel-splitter/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/tiktok-banner-maker/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/split-image-for-printing/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/gif-splitter/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/merge-images/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/image-size-checker/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/recolor-image/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/invert-image-colors/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/green-screen-remover/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/square-image/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/aspect-ratio-changer/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/discord-banner-size/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/crop-image/",
+    "priority": "focused-review",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/image-resizer/",
+    "priority": "focused-review",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/perspective-crop/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/brighten-image/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/overlay-images/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/split-screen-photo/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/es/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/es/split-image-in-4/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/es/split-image-for-printing/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/es/merge-images/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/es/crop-image/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/es/image-resizer/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  },
+  {
+    "route": "/es/aspect-ratio-changer/",
+    "priority": "standard",
+    "status": "pending",
+    "reviewedAt": null,
+    "reason": "Awaiting independent task, real example, content and SERP review",
+    "evidence": []
+  }
+]

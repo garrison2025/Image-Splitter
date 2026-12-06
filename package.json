@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && npm run build:editor && node scripts/assemble-site.mjs && node scripts/build-brand.mjs",
+    "build": "astro build && npm run build:editor && node scripts/assemble-site.mjs && node scripts/build-brand.mjs && node scripts/apply-seo.mjs",
     "build:editor": "vite build --config editor/vite.config.ts",
     "test": "node --test tests/*.test.mjs",
     "check:seo": "node scripts/check-seo.mjs",
