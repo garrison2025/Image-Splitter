@@ -144,3 +144,9 @@ test('large image color preview stays bounded and exports original dimensions',a
 test('native image decoder fallback works without createImageBitmap',async({page})=>{
  await page.addInitScript(()=>{Object.defineProperty(window,'createImageBitmap',{value:undefined,configurable:true})});await page.goto('/');const ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Try an original sample'}).click();await expect(ed.getByText('1200 × 900 px · 9 pieces')).toBeVisible();await ed.getByTestId('generate').click();await expect(ed.getByText('9 files ready to save')).toBeVisible({timeout:20000});
 });
+
+test('output groups stay readable and ZIP action is reachable',async({page})=>{
+ await page.setViewportSize({width:1280,height:900});await page.goto('/');const ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Try an original sample'}).click();await expect(ed.getByText('1200 × 900 px · 9 pieces')).toBeVisible();await ed.getByTestId('generate').click();await expect(ed.getByText('9 files ready to save')).toBeVisible();
+ const list=ed.getByTestId('tile-list');expect(await list.evaluate(e=>e.clientHeight)).toBeGreaterThanOrEqual(120);const dl=ed.locator('.download-section');await expect(dl).toBeVisible();await dl.getByRole('button',{name:'Prepare ZIP'}).click();await expect(ed.getByRole('button',{name:'Download images.zip'})).toBeVisible();
+ await page.screenshot({path:'test-results/output-panel-desktop.png',fullPage:true});await page.setViewportSize({width:390,height:844});await ed.locator('.mobile-panels').getByRole('button',{name:/Output/}).click();await expect(dl).toBeVisible();await page.screenshot({path:'test-results/output-panel-mobile.png',fullPage:true});
+});
