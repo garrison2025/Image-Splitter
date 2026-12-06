@@ -6,5 +6,9 @@
   "poster-assembly": [
     "Montar las piezas impresas",
     "Sigue las etiquetas de fila y columna y alinea las zonas superpuestas. Los márgenes de la impresora pueden afectar la colocación; prueba una hoja antes de imprimir el póster completo."
+  ],
+  "poster-calculation": [
+    "Calcular cuántas hojas necesitas",
+    "Sean W y H las dimensiones del póster. Resta los márgenes izquierdo y derecho al ancho del papel para obtener el ancho imprimible A; resta los márgenes superior e inferior a la altura para obtener B. Los solapamientos horizontal Ox y vertical Oy deben ser menores que A y B. Columnas = max(1, ceil((W − Ox) / (A − Ox))); filas = max(1, ceil((H − Oy) / (B − Oy))). Multiplica columnas por filas. Un póster de 400 × 560 mm en A4 vertical, con márgenes de 5 mm y solapamiento de 5 mm, requiere 3 × 2 hojas. Compara la orientación alternativa y mide una hoja impresa al 100 %."
   ]
 }

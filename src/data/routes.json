@@ -564,7 +564,9 @@
       "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
     },
     "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
-    "extraSections": []
+    "extraSections": [
+      "poster-calculation"
+    ]
   },
   {
     "route": "/gif-splitter/",
@@ -806,7 +808,7 @@
       ],
       [
         "Can I reverse the effect?",
-        "Applying RGB inversion twice restores the channel values for lossless data."
+        "At the RGB channel level, inversion twice restores the original values. Browser decoding, color conversion, hidden RGB in transparent pixels or lossy encoding can change file data; do not treat this as a bit-for-bit restore."
       ]
     ],
     "related": [
@@ -1524,7 +1526,9 @@
       "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
     },
     "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
-    "extraSections": []
+    "extraSections": [
+      "poster-calculation"
+    ]
   },
   {
     "route": "/es/merge-images/",

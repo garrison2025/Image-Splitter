@@ -182,5 +182,9 @@
   "nine-tile-example": [
     "Create nine original-pixel tiles",
     "Choose 3 × 3. Integer boundaries are floor(i × width / 3) and floor(j × height / 3), so odd dimensions may differ by one pixel without losing edge pixels. Export PNG pieces numbered in row order; reassemble them at their original offsets. This tool does not resize to social-media dimensions."
+  ],
+  "poster-calculation": [
+    "Calculate the number of printed sheets",
+    "Let W and H be the intended poster dimensions. For paper width Pw and height Ph, subtract the left/right and top/bottom margins to obtain printable width A and height B. Subtract the horizontal and vertical overlaps Ox and Oy to obtain the repeat distances. Columns = max(1, ceil((W − Ox) / (A − Ox))); rows = max(1, ceil((H − Oy) / (B − Oy))). Multiply columns by rows. Overlap must be smaller than the corresponding printable dimension. With A4 portrait paper, 5 mm margins and 5 mm overlap, a 400 × 560 mm poster needs 3 columns × 2 rows. Compare the other paper orientation before printing, and measure a test sheet at 100% scale."
   ]
 }
