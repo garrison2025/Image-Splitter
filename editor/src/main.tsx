@@ -189,7 +189,7 @@ function App(){
      const appendEncoded=(name,b)=>{check();total+=b.blob.size;if(total>64*1024*1024||items.length>=(mobile?200:500))throw Error('Output budget reached');items.push({name,blob:b.blob,w:b.w,h:b.h})};
      const suffix=snap.format==='jpeg'?'jpg':snap.format;
      if(g==='print'){const base=await chainForExport(im);try{const plan=planFor(base,snap);const pdf=await posterPDF(base,plan,snap.marks,(n,max)=>{check();setStatus(n+' / '+max+' '+tr('pages','hojas'));setOutputProgress({done:n,total:max,label:tr('Pages','Hojas')})});items.push({name:'poster.pdf',blob:pdf})}finally{if(base!==im)release(base)}}
-     else if(g==='gif'){const arr=await gifExport(frames,snap,check);for(const x of arr)items.push(x)}
+     else if(g==='gif'){const arr=await gifExport(frames,snap,check,encoder,(done,total)=>{if(token===job.current)setOutputProgress({done,total,label:tr('GIF frames','Fotogramas GIF')})});for(const x of arr)items.push(x)}
      else if(g==='compose'){const c=compose(images,snap,mode);try{await push('composition.'+suffix,c)}finally{release(c)}}
      else if(g==='inspect'){const {inspectImage}=await import('./inspect-image.mjs');const data=inspection||await inspectImage(files[0],im);check();items.push({name:'image-info.json',blob:new Blob([JSON.stringify(data,null,2)],{type:'application/json'})})}
      else{

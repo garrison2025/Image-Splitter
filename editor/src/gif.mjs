@@ -1,5 +1,5 @@
 import {parseGIF,decompressFrame} from 'gifuct-js';
-import {GIFEncoder,quantize,applyPalette} from 'gifenc';
+import {createGifWriter} from './gif-writer.mjs';
 import {canvas,ctx,encode,release,region} from './raster.mjs';
 import {grid,checkPixels} from './geometry.mjs';
 import {imageHeader} from './image-header.mjs';
@@ -26,21 +26,25 @@ export async function gifFrames(file){
     previous={disposalType:f.disposalType,dims:f.dims,transparent};
   }return result}catch(e){result.forEach(f=>release(f.canvas));throw e}finally{release(c)}
 }
-export async function gifExport(frames,s,check=()=>{}){
+export async function gifExport(frames,s,check=()=>{},worker=null,onProgress=()=>{}){
   const selected=selectFrames(frames,s);let bytes=0;const add=(items,item)=>{bytes+=item.blob.size;if(bytes>64*1024*1024)throw Error('GIF output exceeds 64 MiB');items.push(item)};const repeat=s.gifLoopMode==='custom'?s.gifRepeat:frames[0]?.loop??-1;
   if(!selected.length)throw Error('Select a valid frame range');
   const items=[];
   if(s.gifMode==='frames'){
-    for(const f of selected){check();add(items,{name:'frame_'+String(f.index+1).padStart(3,'0')+'.png',blob:await encode(f.canvas)})}
+    for(const [i,f] of selected.entries()){check();const blob=await encode(f.canvas);check();add(items,{name:'frame_'+String(f.index+1).padStart(3,'0')+'.png',blob});onProgress(i+1,selected.length)}
     return items;
   }
   const tiles=grid(selected[0].canvas.width,selected[0].canvas.height,s.rows,s.cols);
   if(tiles.length>25)throw Error('Limit animated output to 25 tiles');
+  let completed=0;const total=tiles.length*selected.length;
   for(const [index,t] of tiles.entries()){
-    const enc=GIFEncoder();for(const f of selected){check();const c=region(f.canvas,t),rgba=ctx(c).getImageData(0,0,c.width,c.height).data;try{
-      const hasAlpha=rgba.some((v,i)=>i%4===3&&v<128);const palette=quantize(rgba,hasAlpha?255:256,{format:'rgba4444',oneBitAlpha:true});if(hasAlpha&&!palette.some(p=>p[3]===0))palette.push([0,0,0,0]);const indices=applyPalette(rgba,palette,'rgba4444');const transparentIndex=palette.findIndex(p=>p[3]===0);if(transparentIndex>=0)for(let i=0;i<indices.length;i++)if(rgba[i*4+3]<128)indices[i]=transparentIndex;
-      enc.writeFrame(indices,c.width,c.height,{palette,delay:Math.max(10,Math.round(f.delay/(s.gifSpeed||100)*100/10)*10),repeat,transparent:transparentIndex>=0,transparentIndex:Math.max(0,transparentIndex),dispose:2});}finally{release(c)}await new Promise(r=>setTimeout(r,0))}
-    enc.finish();add(items,{name:'animation_'+String(index+1).padStart(2,'0')+'.gif',blob:new Blob([enc.bytes()],{type:'image/gif'})});
+    check();const useWorker=!!worker?.active,writer=useWorker?null:createGifWriter();if(useWorker)await worker.gifStart();
+    for(const f of selected){check();const delay=Math.max(10,Math.round(f.delay/(s.gifSpeed||100)*100/10)*10);
+      if(useWorker)await worker.gifFrame(f.canvas,t,delay,repeat);
+      else{const c=region(f.canvas,t);try{writer.add(ctx(c).getImageData(0,0,c.width,c.height).data,c.width,c.height,delay,repeat)}finally{release(c)}await new Promise(r=>setTimeout(r,0))}
+      check();onProgress(++completed,total);
+    }
+    const blob=useWorker?await worker.gifFinish():writer.finish();check();add(items,{name:'animation_'+String(index+1).padStart(2,'0')+'.gif',blob});
   }
   return items;
 }
