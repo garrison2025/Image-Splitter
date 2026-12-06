@@ -1,3 +1,4 @@
+import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {buildPolicy} from './seo-policy.mjs';
@@ -24,7 +25,7 @@ for(const path of ['/', '/es/', '/split-image-for-printing/', '/editor/']){
 for(const path of ['/brand/slice-v2.svg','/brand/favicon-32-v2.png','/favicon.ico','/site.webmanifest']){const res=await get(path);assert((await res.arrayBuffer()).byteLength>0,path+' empty');results.push({path,status:res.status})}
 const robots=await (await get('/robots.txt')).text();const sitemapResponse=await fetch(new URL('/sitemap.xml',origin),{redirect:'manual',signal:AbortSignal.timeout(15000)});let map=null;if(production){assert.equal(sitemapResponse.status,200,'Production sitemap status');map=await sitemapResponse.text()}else assert.equal(sitemapResponse.status,404,'Preview sitemap must return 404');
 checkRobotsAndSitemap(robots,map,policy,routes);
-for(const r of routes){const page=await get(r.route),html=await page.text();checkIdentity(html,r.route);checkHeaders(page.headers,r.route);checkPageSEO(html,page.headers,routes,r.route,policy)}
+const verifiedExamples=JSON.parse(fs.readFileSync('src/data/verified-examples.json','utf8'));for(const r of routes){const page=await get(r.route),html=await page.text();checkIdentity(html,r.route);checkHeaders(page.headers,r.route);checkPageSEO(html,page.headers,routes,r.route,policy);const id=r.route.replace(/^\/|\/$/g,'').replaceAll('/','-')||'home',v=verifiedExamples[id];if(v){assert(html.includes(v.file),r.route+' example missing');const res=await get(v.file);assert.equal(createHash('sha256').update(Buffer.from(await res.arrayBuffer())).digest('hex'),v.sha256,r.route+' deployed example hash mismatch')}}
 for(const path of ['/about/','/contact/','/privacy/','/terms/','/cookies/']){const res=await get(path);checkHeaders(res.headers,path);assert.match(res.headers.get('x-robots-tag')||'',/noindex/);assert.match(await res.text(),/noindex/)}
 {
  for(const [from,to] of [['/image-splitter/','/'],['/split-image/','/'],['/split-image-to-pdf/','/split-image-for-printing/'],['/es/split-image-to-pdf/','/es/split-image-for-printing/'],['/tiktok-banner-splitter/','/tiktok-banner-maker/']]){const res=await fetch(new URL(from,origin),{redirect:'manual',signal:AbortSignal.timeout(15000)});assert.equal(res.status,301,from+' alias status');assert.equal(new URL(res.headers.get('location'),origin).href,new URL(to,origin).href,from+' alias target')}
