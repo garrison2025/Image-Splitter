@@ -1,15 +1,15 @@
 {
   "grid-pixel-custom-cut": [
     "Choose the cut geometry",
-    "Use equal rows and columns for a grid; switch to fixed pixels for consistent tile sizes. Enter integer guide positions or drag a guide for unequal rectangular slices. Diagonal pieces use PNG to preserve transparent corners."
+    "Use rows and columns to divide a picture into equal parts, or fixed pixels for consistent tile widths and heights. To split an existing wide banner into vertical panels, choose one row and your column count; this slices an existing banner rather than generating a new design. Enter integer guide positions or drag, snap and lock a guide for unequal rectangular pieces. Diagonal and angled pieces use PNG to preserve transparent corners. Use Select on canvas to toggle or box-select pieces, then choose Original or Reassembled to compare the selected rectangular regions before encoding."
   ],
   "export-formats": [
     "Choose the output format",
-    "PNG preserves transparency and avoids lossy compression. JPEG uses a solid background, and WebP availability depends on the browser. Select pieces before generating files; prepare a ZIP to collect multiple outputs."
+    "Open a local PNG, JPEG or other supported image and split it in your browser without an account. PNG preserves transparency and avoids lossy compression; JPEG uses a solid background and WebP availability depends on the browser. Select pieces before generating files, or prepare a ZIP for multiple outputs. Very large images and batches are limited by device memory. No upload is required for core processing."
   ],
   "how-to-split": [
     "Split and review your picture",
-    "Open a local image, set rows and columns, and inspect the dashed cut lines. The numbered output list shows the exact tile dimensions. Generate and download the selected pieces."
+    "Open a local image, set rows and columns, and inspect the dashed cut lines. For a split picture with two separate panels, use one row and two columns, or two rows and one column. The numbered output list shows the exact tile dimensions. Select the pieces you need and generate and download the files. To combine two different photos instead, use the related split-screen or merge tool."
   ],
   "half-split": [
     "Two equal parts",
@@ -37,11 +37,11 @@
   ],
   "posting-order": [
     "Plan the posting sequence",
-    "Reverse the numbering for profile layouts when appropriate. Confirm how your own account displays posts before publishing. No account connection or automatic posting is required."
+    "Import one photo, set the row and column count, choose tile dimensions and fit, and preview the numbered layout. Reverse numbering when needed for a newest-first profile layout. Generate the files and use the simulated posting order before publishing manually. Confirm how your own account displays posts; no account connection or automatic posting is provided."
   ],
   "profile-grid-layout": [
     "Preview the profile grid",
-    "Simulate new posts arriving newest-first with adjustable existing-post placeholders. Select original, square or 3:4 thumbnail crops. This is an illustration, not a live platform or pinned-post simulation."
+    "Simulate new posts arriving newest-first with adjustable existing-post placeholders. For a banner-like three-post layout choose 1 × 3; for a two-part photo choose one row and two columns. Select original, square or 3:4 thumbnail crops. This is a profile-grid illustration, not an official Instagram banner creator, live account connection or pinned-post simulation."
   ],
   "panorama-preview": [
     "Divide a panorama",
@@ -49,7 +49,7 @@
   ],
   "carousel-preview": [
     "Keep carousel panels continuous",
-    "Use the full canvas to review seams, set crop or padding, and export in reading order. The output is a set of images, not a published carousel."
+    "Use the full canvas to review seams, set crop or padding, and export panels in reading order. Open Carousel preview to step through slides or swipe on a touch screen. The editor flags editable text crossing tile edges and source enlargement; it does not detect text already embedded in an uploaded photo. The output is a set of images, not a published carousel."
   ],
   "banner-scope": [
     "Create an image banner",
@@ -61,11 +61,11 @@
   ],
   "paper-and-pages": [
     "Calculate sheets and size",
-    "Set the paper size, physical poster dimensions, margin and overlap. The editor calculates the sheet grid from printable area and step size."
+    "Choose A4, Letter, another available preset or custom paper dimensions. Set a physical poster size or page-grid target, then adjust uniform or independent four-side margins and horizontal and vertical overlap. For two sheets try a 1 × 2 or 2 × 1 page grid; for four sheets try 2 × 2. The actual sheet count depends on the source ratio and printable area. Confirm the calculated page count and orientation candidates before generating the PDF."
   ],
   "poster-printing": [
     "Prepare the printable PDF",
-    "Compare page count and effective DPI, enable crop marks when needed, and generate the PDF. Print at actual size, not fit to page."
+    "Compare both paper orientations, actual page count, unused printable area and effective source DPI. A target DPI can reduce embedded raster sampling but cannot restore missing detail. Enable crop marks where margins permit, export the multi-page PDF, and print at actual size (100%), not fit to page. Check a test sheet against the physical scale before printing the whole poster."
   ],
   "poster-assembly": [
     "Assemble the printed tiles",
@@ -73,7 +73,7 @@
   ],
   "gif-timeline": [
     "Select GIF frames",
-    "Import an animated GIF and inspect a frame using the frame control. Select the first and last frame to extract a range rather than treating the GIF as a static image."
+    "Import an animated GIF and inspect its frames using the frame control. Select a range by first/last frame or start/end time, instead of treating the GIF as a static image. Animated tile export also supports speed and loop controls, subject to decoded frame and device limits."
   ],
   "animated-export": [
     "Export frames or animated tiles",
@@ -125,7 +125,7 @@
   ],
   "crop-selection": [
     "Set the crop rectangle",
-    "Choose Free or a fixed aspect ratio, then enter exact coordinates and dimensions or drag the selection. The output uses the bounded original-pixel rectangle."
+    "Choose a free or fixed rectangular aspect ratio, then enter exact coordinates and dimensions or drag the selection. The output uses the bounded original-pixel rectangle. To use the crop in a different composition, download the cropped file and open it in Overlay Images. This is rectangular photo cutting, not an automatic subject cutout or arbitrary shape cut-and-paste tool."
   ],
   "resize-dimensions": [
     "Resize in pixels or percent",
@@ -133,7 +133,7 @@
   ],
   "perspective-corners": [
     "Correct a quadrilateral",
-    "Enter four ordered source corners as percentages, from top-left clockwise. Convex corners are required; the editor rejects degenerate or self-intersecting shapes."
+    "Set four ordered source corners from top-left clockwise, by dragging the handles or entering percentages. Choose the output dimensions for the corrected rectangle. This can straighten a photographed rectangular document or surface; it is not an automatic horizon detection tool. Convex corners are required; degenerate and self-intersecting shapes are rejected."
   ],
   "brightness-controls": [
     "Adjust light and contrast",
@@ -141,11 +141,11 @@
   ],
   "text-layer": [
     "Add a text overlay",
-    "Enter optional text to render it on the local composition. Inspect the output before downloading; no remote fonts are needed."
+    "Add one or more editable text layers to the local composition. Adjust text color, size, outline, opacity and rotation, then position text on the canvas or with precise controls. Choose the layer order to place text above or below an image layer. Inspect the result before downloading; no remote fonts are required."
   ],
   "overlay-layers": [
     "Position image overlays",
-    "Select a base and additional images, then adjust opacity, scale, rotation and position. Source file order determines the overlay sequence."
+    "Select a base image and additional images. Adjust opacity, scale, rotation, position, blend mode and visibility; lock image layers when needed. Reorder images and text together in the layer stack above the fixed base. Keep the original canvas size or choose a custom canvas. Export the composition after checking the preview."
   ],
   "split-screen-layout": [
     "Compare two pictures",
@@ -153,7 +153,7 @@
   ],
   "dividir-cuadricula": [
     "Dividir en una cuadrícula",
-    "Selecciona filas y columnas, mueve las guías o introduce sus posiciones en píxeles. Revisa las piezas y sus dimensiones antes de exportar."
+    "Selecciona filas y columnas, mueve o bloquea las guías o introduce posiciones en píxeles. Pulsa sobre una pieza o arrastra un rectángulo para seleccionar varias. Compara la imagen original con las piezas rectangulares recompuestas antes de codificar. Revisa sus dimensiones y descarga las piezas elegidas o un ZIP. No necesitas instalar una aplicación ni subir tus imágenes."
   ],
   "dividir-cuatro": [
     "Cuatro partes",
@@ -161,7 +161,7 @@
   ],
   "imprimir-poster": [
     "Preparar un póster",
-    "Introduce el tamaño del papel y del póster, margen y solapamiento. Comprueba el número de hojas y los DPI antes de exportar el PDF."
+    "Introduce el tamaño del papel y del póster o una cuadrícula de hojas. Ajusta los cuatro márgenes y el solapamiento horizontal y vertical por separado si lo necesitas. Compara la orientación, el número de hojas y los DPI originales; el DPI objetivo solo reduce el muestreo. Exporta el PDF e imprime al 100 %, sin ajustar a página."
   ],
   "unir-imagenes": [
     "Elegir la disposición",

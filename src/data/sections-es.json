@@ -1,7 +1,7 @@
 {
   "paper-and-pages": [
     "Calcular hojas y tamaño",
-    "Configura el tamaño del papel, las dimensiones físicas del póster, el margen y el solapamiento. El editor calcula la cuadrícula de hojas según el área imprimible y el avance."
+    "Elige A4, Letter u otro tamaño disponible, o introduce las medidas del papel. Para dos hojas prueba una cuadrícula 1 × 2 o 2 × 1; para cuatro hojas prueba 2 × 2. El número real depende de la proporción y del área imprimible. Ajusta los márgenes y el solapamiento, compara las orientaciones y confirma las hojas antes de generar el PDF."
   ],
   "poster-assembly": [
     "Montar las piezas impresas",

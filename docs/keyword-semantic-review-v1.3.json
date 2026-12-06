@@ -1,0 +1,3266 @@
+{
+  "date": "2026-12-06",
+  "source": "V1.3 chapter 19 and repository keyword map; scope review, not a new Semrush export or QA pass",
+  "rows": [
+    {
+      "keyword": "banner splitter",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-BANNER",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Existing wide image slicing, not banner design.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "banner cutter",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-BANNER",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Existing wide image slicing, not banner design.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "jpeg separator",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-FORMAT",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Actual output encoding, alpha and JPEG background.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "banner divider",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-BANNER",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Existing wide image slicing, not banner design.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split banner",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-BANNER",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Existing wide image slicing, not banner design.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how do you make a split picture",
+      "route": "/",
+      "section": "how-to-split",
+      "test": "QA-SPLIT-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Import, choose cuts, select, export; split-screen intent is distinct.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to divide pictures",
+      "route": "/",
+      "section": "how-to-split",
+      "test": "QA-SPLIT-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Import, choose cuts, select, export; split-screen intent is distinct.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to make a split picture",
+      "route": "/",
+      "section": "how-to-split",
+      "test": "QA-SPLIT-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Import, choose cuts, select, export; split-screen intent is distinct.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "banner split",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-BANNER",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Existing wide image slicing, not banner design.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "grid generator image",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-GRID",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Integer grid boundaries, original-pixel coverage.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split photos",
+      "route": "/",
+      "section": "how-to-split",
+      "test": "QA-SPLIT-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Import, choose cuts, select, export; split-screen intent is distinct.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split pictures",
+      "route": "/",
+      "section": "how-to-split",
+      "test": "QA-SPLIT-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Import, choose cuts, select, export; split-screen intent is distinct.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "banner cutter online",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-BANNER",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Existing wide image slicing, not banner design.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "banner separator",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-BANNER",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Existing wide image slicing, not banner design.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "crop image grid",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-GRID",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Integer grid boundaries, original-pixel coverage.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image splitter",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "splitter picture",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image split",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "photo splitter",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "splitting image",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "online split image",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-LOCAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Free local processing and ZIP, device limits.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image online",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-LOCAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Free local processing and ZIP, device limits.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split photo",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image splitter online",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-LOCAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Free local processing and ZIP, device limits.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split picture",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "splitter image",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image divider",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split images",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split pic",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image slicer",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "pic splitter",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "picture splitter",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "free online image splitter",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-LOCAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Free local processing and ZIP, device limits.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split photos",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "online image splitter tool",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-LOCAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Free local processing and ZIP, device limits.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "photo divider",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "free image splitter",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-LOCAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Free local processing and ZIP, device limits.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "slice picture",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split photo online",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-LOCAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Free local processing and ZIP, device limits.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "splitting images",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "turn a photo into a grid",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-GRID",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Integer grid boundaries, original-pixel coverage.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image divide",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image splitting website",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "online image splitter",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-LOCAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Free local processing and ZIP, device limits.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "photo split",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "picture divider",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "picture split",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "divide images",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "divider photo",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "grid cutter",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-GRID",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Integer grid boundaries, original-pixel coverage.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image division",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image separator",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split a picture",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image into equal parts",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-GRID",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Integer grid boundaries, original-pixel coverage.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split picture online",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-LOCAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Free local processing and ZIP, device limits.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split pictures",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cut image into equal parts",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-GRID",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Integer grid boundaries, original-pixel coverage.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "divide image",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "divide image into equal parts",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-GRID",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Integer grid boundaries, original-pixel coverage.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split images online",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-LOCAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Free local processing and ZIP, device limits.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "photo slicer",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "slice photos",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split png",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-FORMAT",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Actual output encoding, alpha and JPEG background.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cut image in equal parts",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-GRID",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Integer grid boundaries, original-pixel coverage.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image split online",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-LOCAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Free local processing and ZIP, device limits.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "png split",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-FORMAT",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Actual output encoding, alpha and JPEG background.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "slice image",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split pic online",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-LOCAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Free local processing and ZIP, device limits.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "divide photo into equal parts",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-GRID",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Integer grid boundaries, original-pixel coverage.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "divide picture",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image grid split",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-GRID",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Integer grid boundaries, original-pixel coverage.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image slice",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split a photo",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image in equal parts",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-GRID",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Integer grid boundaries, original-pixel coverage.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split pictures online",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-LOCAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Free local processing and ZIP, device limits.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cut image into multiple parts",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "divider picture",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "slice images",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local grid or custom cutting and selected output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image online free",
+      "route": "/",
+      "section": "export-formats",
+      "test": "QA-SPLIT-LOCAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Free local processing and ZIP, device limits.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "vertical split image",
+      "route": "/",
+      "section": "grid-pixel-custom-cut",
+      "test": "QA-SPLIT-VERTICAL",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "One row and multiple columns for vertical cut lines.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to cut an image in half",
+      "route": "/split-image-in-2/",
+      "section": "half-split",
+      "test": "QA-HALF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Two horizontal or vertical pieces, odd pixels retained.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image in half",
+      "route": "/split-image-in-2/",
+      "section": "half-split",
+      "test": "QA-HALF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Two horizontal or vertical pieces, odd pixels retained.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cut image in half",
+      "route": "/split-image-in-2/",
+      "section": "half-split",
+      "test": "QA-HALF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Two horizontal or vertical pieces, odd pixels retained.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split photo in half",
+      "route": "/split-image-in-2/",
+      "section": "half-split",
+      "test": "QA-HALF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Two horizontal or vertical pieces, odd pixels retained.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "divide image into 2",
+      "route": "/split-image-in-2/",
+      "section": "half-split",
+      "test": "QA-HALF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Two horizontal or vertical pieces, odd pixels retained.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split an image in half",
+      "route": "/split-image-in-2/",
+      "section": "half-split",
+      "test": "QA-HALF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Two horizontal or vertical pieces, odd pixels retained.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split picture in half",
+      "route": "/split-image-in-2/",
+      "section": "half-split",
+      "test": "QA-HALF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Two horizontal or vertical pieces, odd pixels retained.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cut picture in half",
+      "route": "/split-image-in-2/",
+      "section": "half-split",
+      "test": "QA-HALF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Two horizontal or vertical pieces, odd pixels retained.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cut a photo in half",
+      "route": "/split-image-in-2/",
+      "section": "half-split",
+      "test": "QA-HALF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Two horizontal or vertical pieces, odd pixels retained.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cut photo in half",
+      "route": "/split-image-in-2/",
+      "section": "half-split",
+      "test": "QA-HALF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Two horizontal or vertical pieces, odd pixels retained.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image split into 2",
+      "route": "/split-image-in-2/",
+      "section": "half-split",
+      "test": "QA-HALF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Two horizontal or vertical pieces, odd pixels retained.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image splitter in 2",
+      "route": "/split-image-in-2/",
+      "section": "half-split",
+      "test": "QA-HALF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Two horizontal or vertical pieces, odd pixels retained.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image in 2 parts",
+      "route": "/split-image-in-2/",
+      "section": "half-split",
+      "test": "QA-HALF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Two horizontal or vertical pieces, odd pixels retained.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split png in half",
+      "route": "/split-image-in-2/",
+      "section": "half-split",
+      "test": "QA-HALF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Two horizontal or vertical pieces, odd pixels retained.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image splitter in 3",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image into 3",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "three separate division from a photograph",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split picture into 3",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split photo in 3",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split photo into 3",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "3 image splitter",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split a photo into 3",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image splitter into 3",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "picture cutter into 3",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "picture divider into 3",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image in 3 parts",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image splitter 3",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image splitter 3 parts",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "picture splitter into 3",
+      "route": "/split-image-in-3/",
+      "section": "three-way-split",
+      "test": "QA-THREE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Three panels, direction and guide control.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image into 4",
+      "route": "/split-image-in-4/",
+      "section": "four-way-split",
+      "test": "QA-FOUR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Four quadrants or strips.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image in 4",
+      "route": "/split-image-in-4/",
+      "section": "four-way-split",
+      "test": "QA-FOUR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Four quadrants or strips.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "divide a picture into 4",
+      "route": "/split-image-in-4/",
+      "section": "four-way-split",
+      "test": "QA-FOUR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Four quadrants or strips.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "picture cut into 4",
+      "route": "/split-image-in-4/",
+      "section": "four-way-split",
+      "test": "QA-FOUR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Four quadrants or strips.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image in 4 parts",
+      "route": "/split-image-in-4/",
+      "section": "four-way-split",
+      "test": "QA-FOUR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Four quadrants or strips.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image divider in 4 parts",
+      "route": "/split-image-in-4/",
+      "section": "four-way-split",
+      "test": "QA-FOUR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Four quadrants or strips.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "picture divider into 4",
+      "route": "/split-image-in-4/",
+      "section": "four-way-split",
+      "test": "QA-FOUR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Four quadrants or strips.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "long image splitter",
+      "route": "/long-image-splitter/",
+      "section": "long-image-sections",
+      "test": "QA-LONG-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Fixed pixels, last partial tile choices.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "9 cut for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "nine-post-grid",
+      "test": "QA-IGGRID-NINE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Nine social tiles, preview and ordering.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "9cut for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "nine-post-grid",
+      "test": "QA-IGGRID-NINE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Nine social tiles, preview and ordering.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "9 pictures instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "nine-post-grid",
+      "test": "QA-IGGRID-NINE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Nine social tiles, preview and ordering.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram 9 pictures",
+      "route": "/instagram-grid-maker/",
+      "section": "nine-post-grid",
+      "test": "QA-IGGRID-NINE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Nine social tiles, preview and ordering.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram grid size",
+      "route": "/instagram-grid-maker/",
+      "section": "grid-sizes",
+      "test": "QA-IGGRID-SIZE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Documented image ratios, profile mockup not a guarantee.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram grid dimensions",
+      "route": "/instagram-grid-maker/",
+      "section": "grid-sizes",
+      "test": "QA-IGGRID-SIZE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Documented image ratios, profile mockup not a guarantee.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to divide instagram photos",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to divide pictures for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split a photo for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split a photo on instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split photos for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split instagram photos",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "ig grid dimensions",
+      "route": "/instagram-grid-maker/",
+      "section": "grid-sizes",
+      "test": "QA-IGGRID-SIZE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Documented image ratios, profile mockup not a guarantee.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split photos on instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how do you split pictures on instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to divide pictures on instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to do split photos on instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split a picture for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split a picture on instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split pictures for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split pictures in instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split pictures on instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to do split pictures on instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to do a split picture on instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split a photo in half for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split picture for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram grid maker",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image splitter for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "grid maker for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "insta grid maker",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram split photo",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram banner maker",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-BANNER",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multi-post banner, not official profile banner.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram image splitter",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram photo splitter",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "ig grid maker",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image splitter instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split photo for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split pic for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "splitting a photo for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "posting-order",
+      "test": "QA-IGGRID-GUIDE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Photo splitting and manual publishing, including two-part layout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "photo splitter for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram banner splitter",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-BANNER",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multi-post banner, not official profile banner.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram photo grid",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "ig cut",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram cut",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "photo splitter instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "pic splitter for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram pic cutter",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram pic splitter",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image splitter & grid maker for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram photo cutter",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram picture cutter",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram picture splitter",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "divider instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "pic splitter instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "picture grid for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram post splitter",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram split image",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "ig split",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram cut photos",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram split",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split photo for instagram free",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram picture cut",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split images for instagram",
+      "route": "/instagram-grid-maker/",
+      "section": "profile-grid-layout",
+      "test": "QA-IGGRID-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Profile mockup and independent image output; not actual posting.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split landscape photo into two for instagram",
+      "route": "/instagram-carousel-splitter/",
+      "section": "panorama-preview",
+      "test": "QA-CAROUSEL-PANORAMA",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Horizontal equally sized panorama panels.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "instagram carousel splitter",
+      "route": "/instagram-carousel-splitter/",
+      "section": "carousel-preview",
+      "test": "QA-CAROUSEL-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Continuous slide export and seam preview.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "carousel splitter",
+      "route": "/instagram-carousel-splitter/",
+      "section": "carousel-preview",
+      "test": "QA-CAROUSEL-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Continuous slide export and seam preview.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "carousel cutter",
+      "route": "/instagram-carousel-splitter/",
+      "section": "carousel-preview",
+      "test": "QA-CAROUSEL-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Continuous slide export and seam preview.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "carousel image splitter",
+      "route": "/instagram-carousel-splitter/",
+      "section": "carousel-preview",
+      "test": "QA-CAROUSEL-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Continuous slide export and seam preview.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "free carousel splitter",
+      "route": "/instagram-carousel-splitter/",
+      "section": "carousel-preview",
+      "test": "QA-CAROUSEL-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Continuous slide export and seam preview.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "panoramic picture instagram",
+      "route": "/instagram-carousel-splitter/",
+      "section": "panorama-preview",
+      "test": "QA-CAROUSEL-PANORAMA",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Horizontal equally sized panorama panels.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "tik tok banner",
+      "route": "/tiktok-banner-maker/",
+      "section": "banner-scope",
+      "test": "QA-TIKTOK-SCOPE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Local graphic or grid, not official cover service.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "tiktok banner maker",
+      "route": "/tiktok-banner-maker/",
+      "section": "banner-creation",
+      "test": "QA-TIKTOK-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Original templates, image and text, numbered tiles.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "tiktok banner splitter",
+      "route": "/tiktok-banner-maker/",
+      "section": "banner-creation",
+      "test": "QA-TIKTOK-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Original templates, image and text, numbered tiles.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "banner maker for tiktok",
+      "route": "/tiktok-banner-maker/",
+      "section": "banner-creation",
+      "test": "QA-TIKTOK-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Original templates, image and text, numbered tiles.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "tiktok banner cutter",
+      "route": "/tiktok-banner-maker/",
+      "section": "banner-creation",
+      "test": "QA-TIKTOK-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Original templates, image and text, numbered tiles.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "tiktok banner maker splitter",
+      "route": "/tiktok-banner-maker/",
+      "section": "banner-creation",
+      "test": "QA-TIKTOK-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Original templates, image and text, numbered tiles.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "banner tiktok maker",
+      "route": "/tiktok-banner-maker/",
+      "section": "banner-creation",
+      "test": "QA-TIKTOK-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Original templates, image and text, numbered tiles.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image for tiktok",
+      "route": "/tiktok-banner-maker/",
+      "section": "banner-creation",
+      "test": "QA-TIKTOK-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Original templates, image and text, numbered tiles.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to turn pictures into a4 print",
+      "route": "/split-image-for-printing/",
+      "section": "paper-and-pages",
+      "test": "QA-PRINT-PAGES",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Paper/page grid, actual PDF media boxes; physical printer untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "how to split an image to print on multiple pages",
+      "route": "/split-image-for-printing/",
+      "section": "paper-and-pages",
+      "test": "QA-PRINT-PAGES",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Paper/page grid, actual PDF media boxes; physical printer untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image splitter for printing",
+      "route": "/split-image-for-printing/",
+      "section": "poster-printing",
+      "test": "QA-PRINT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Physical size, DPI, margin/overlap and PDF.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image for printing",
+      "route": "/split-image-for-printing/",
+      "section": "poster-printing",
+      "test": "QA-PRINT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Physical size, DPI, margin/overlap and PDF.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split poster",
+      "route": "/split-image-for-printing/",
+      "section": "poster-assembly",
+      "test": "QA-PRINT-ASSEMBLY",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Assembly map and marks; physical assembly untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "divide poster",
+      "route": "/split-image-for-printing/",
+      "section": "poster-assembly",
+      "test": "QA-PRINT-ASSEMBLY",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Assembly map and marks; physical assembly untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image to print",
+      "route": "/split-image-for-printing/",
+      "section": "poster-printing",
+      "test": "QA-PRINT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Physical size, DPI, margin/overlap and PDF.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "poster split",
+      "route": "/split-image-for-printing/",
+      "section": "poster-assembly",
+      "test": "QA-PRINT-ASSEMBLY",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Assembly map and marks; physical assembly untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image for poster printing",
+      "route": "/split-image-for-printing/",
+      "section": "poster-assembly",
+      "test": "QA-PRINT-ASSEMBLY",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Assembly map and marks; physical assembly untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image into multiple pages for printing",
+      "route": "/split-image-for-printing/",
+      "section": "paper-and-pages",
+      "test": "QA-PRINT-PAGES",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Paper/page grid, actual PDF media boxes; physical printer untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split large image into multiple pages",
+      "route": "/split-image-for-printing/",
+      "section": "paper-and-pages",
+      "test": "QA-PRINT-PAGES",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Paper/page grid, actual PDF media boxes; physical printer untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "a4 splitter",
+      "route": "/split-image-for-printing/",
+      "section": "paper-and-pages",
+      "test": "QA-PRINT-PAGES",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Paper/page grid, actual PDF media boxes; physical printer untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image splitter for poster",
+      "route": "/split-image-for-printing/",
+      "section": "poster-assembly",
+      "test": "QA-PRINT-ASSEMBLY",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Assembly map and marks; physical assembly untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split image into multiple pages",
+      "route": "/split-image-for-printing/",
+      "section": "paper-and-pages",
+      "test": "QA-PRINT-PAGES",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Paper/page grid, actual PDF media boxes; physical printer untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "gif splitter",
+      "route": "/gif-splitter/",
+      "section": "gif-timeline",
+      "test": "QA-GIF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Frame range and PNG extraction.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split a gif",
+      "route": "/gif-splitter/",
+      "section": "gif-timeline",
+      "test": "QA-GIF-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Frame range and PNG extraction.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split animated gif",
+      "route": "/gif-splitter/",
+      "section": "animated-export",
+      "test": "QA-GIF-ANIM",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Animated tiles, quantization, timing.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "merge images",
+      "route": "/merge-images/",
+      "section": "merge-layout",
+      "test": "QA-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multiple images, arrangement and output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "combine images",
+      "route": "/merge-images/",
+      "section": "merge-layout",
+      "test": "QA-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multiple images, arrangement and output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "merge 2 images",
+      "route": "/merge-images/",
+      "section": "side-by-side",
+      "test": "QA-MERGE-PAIR",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Horizontal two-image merge.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image merger",
+      "route": "/merge-images/",
+      "section": "merge-layout",
+      "test": "QA-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multiple images, arrangement and output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "merge image",
+      "route": "/merge-images/",
+      "section": "merge-layout",
+      "test": "QA-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multiple images, arrangement and output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "combine images into one",
+      "route": "/merge-images/",
+      "section": "merge-layout",
+      "test": "QA-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multiple images, arrangement and output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image merge",
+      "route": "/merge-images/",
+      "section": "merge-layout",
+      "test": "QA-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multiple images, arrangement and output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "merge 2 photos",
+      "route": "/merge-images/",
+      "section": "side-by-side",
+      "test": "QA-MERGE-PAIR",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Horizontal two-image merge.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "merge pics",
+      "route": "/merge-images/",
+      "section": "merge-layout",
+      "test": "QA-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multiple images, arrangement and output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "merge photo",
+      "route": "/merge-images/",
+      "section": "merge-layout",
+      "test": "QA-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multiple images, arrangement and output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "photo merger",
+      "route": "/merge-images/",
+      "section": "merge-layout",
+      "test": "QA-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multiple images, arrangement and output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "photo combine",
+      "route": "/merge-images/",
+      "section": "merge-layout",
+      "test": "QA-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multiple images, arrangement and output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "merge photos online",
+      "route": "/merge-images/",
+      "section": "merge-layout",
+      "test": "QA-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multiple images, arrangement and output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "join images side by side",
+      "route": "/merge-images/",
+      "section": "side-by-side",
+      "test": "QA-MERGE-PAIR",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Horizontal two-image merge.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "make 2 pictures into 1",
+      "route": "/merge-images/",
+      "section": "side-by-side",
+      "test": "QA-MERGE-PAIR",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Horizontal two-image merge.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "photo merge online",
+      "route": "/merge-images/",
+      "section": "merge-layout",
+      "test": "QA-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multiple images, arrangement and output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "online photo merging tool",
+      "route": "/merge-images/",
+      "section": "merge-layout",
+      "test": "QA-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Multiple images, arrangement and output.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "what size is this image",
+      "route": "/image-size-checker/",
+      "section": "image-dimensions",
+      "test": "QA-SIZE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Decoded dimensions and supported metadata, no invented DPI.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image size checker",
+      "route": "/image-size-checker/",
+      "section": "image-dimensions",
+      "test": "QA-SIZE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Decoded dimensions and supported metadata, no invented DPI.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image color changer",
+      "route": "/recolor-image/",
+      "section": "color-replacement",
+      "test": "QA-COLOR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Color replacement; not semantic recoloring.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "hue changer",
+      "route": "/recolor-image/",
+      "section": "hue-adjustment",
+      "test": "QA-COLOR-HUE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Hue and saturation.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image hue shifter",
+      "route": "/recolor-image/",
+      "section": "hue-adjustment",
+      "test": "QA-COLOR-HUE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Hue and saturation.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "recolor images",
+      "route": "/recolor-image/",
+      "section": "color-replacement",
+      "test": "QA-COLOR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Color replacement; not semantic recoloring.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "recolor pictures",
+      "route": "/recolor-image/",
+      "section": "color-replacement",
+      "test": "QA-COLOR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Color replacement; not semantic recoloring.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "change colour on image",
+      "route": "/recolor-image/",
+      "section": "color-replacement",
+      "test": "QA-COLOR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Color replacement; not semantic recoloring.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "recolor image online",
+      "route": "/recolor-image/",
+      "section": "color-replacement",
+      "test": "QA-COLOR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Color replacement; not semantic recoloring.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "free image recolor",
+      "route": "/recolor-image/",
+      "section": "color-replacement",
+      "test": "QA-COLOR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Color replacement; not semantic recoloring.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "hue shifter online",
+      "route": "/recolor-image/",
+      "section": "hue-adjustment",
+      "test": "QA-COLOR-HUE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Hue and saturation.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image recolor online",
+      "route": "/recolor-image/",
+      "section": "color-replacement",
+      "test": "QA-COLOR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Color replacement; not semantic recoloring.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "invert image",
+      "route": "/invert-image-colors/",
+      "section": "invert-preview",
+      "test": "QA-INVERT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "RGB inversion preserving alpha.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "flip colors of image",
+      "route": "/invert-image-colors/",
+      "section": "invert-preview",
+      "test": "QA-INVERT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "RGB inversion preserving alpha.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "invert colors of photo",
+      "route": "/invert-image-colors/",
+      "section": "invert-preview",
+      "test": "QA-INVERT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "RGB inversion preserving alpha.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "green screen remover",
+      "route": "/green-screen-remover/",
+      "section": "chroma-key",
+      "test": "QA-KEY-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Color-based keying, not AI subject segmentation.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image into square",
+      "route": "/square-image/",
+      "section": "square-fit-fill",
+      "test": "QA-SQUARE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Square crop or padding.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "make an image square",
+      "route": "/square-image/",
+      "section": "square-fit-fill",
+      "test": "QA-SQUARE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Square crop or padding.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "photo in square frame",
+      "route": "/square-image/",
+      "section": "square-fit-fill",
+      "test": "QA-SQUARE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Square crop or padding.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "square image maker",
+      "route": "/square-image/",
+      "section": "square-fit-fill",
+      "test": "QA-SQUARE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Square crop or padding.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image aspect ratio changer",
+      "route": "/aspect-ratio-changer/",
+      "section": "aspect-ratio",
+      "test": "QA-RATIO-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Aspect ratio and crop/pad.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "discord banner size",
+      "route": "/discord-banner-size/",
+      "section": "banner-dimensions",
+      "test": "QA-DISCORD-SIZE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Distinct published banner sizes; actual upload untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "discord banner dimensions",
+      "route": "/discord-banner-size/",
+      "section": "banner-dimensions",
+      "test": "QA-DISCORD-SIZE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Distinct published banner sizes; actual upload untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "discord server banner size",
+      "route": "/discord-banner-size/",
+      "section": "banner-dimensions",
+      "test": "QA-DISCORD-SIZE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Distinct published banner sizes; actual upload untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "discord banner cropper",
+      "route": "/discord-banner-size/",
+      "section": "discord-banner-preset",
+      "test": "QA-DISCORD-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Banner dimensions and focal crop.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "discord banner aspect ratio",
+      "route": "/discord-banner-size/",
+      "section": "banner-dimensions",
+      "test": "QA-DISCORD-SIZE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Distinct published banner sizes; actual upload untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "discord banners size",
+      "route": "/discord-banner-size/",
+      "section": "banner-dimensions",
+      "test": "QA-DISCORD-SIZE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Distinct published banner sizes; actual upload untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "what size are discord banners",
+      "route": "/discord-banner-size/",
+      "section": "banner-dimensions",
+      "test": "QA-DISCORD-SIZE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Distinct published banner sizes; actual upload untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image cutter",
+      "route": "/crop-image/",
+      "section": "crop-selection",
+      "test": "QA-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Rectangular crop; no semantic cutout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "pics cutter",
+      "route": "/crop-image/",
+      "section": "crop-selection",
+      "test": "QA-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Rectangular crop; no semantic cutout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "photo cutter",
+      "route": "/crop-image/",
+      "section": "crop-selection",
+      "test": "QA-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Rectangular crop; no semantic cutout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "picture cutter",
+      "route": "/crop-image/",
+      "section": "crop-selection",
+      "test": "QA-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Rectangular crop; no semantic cutout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cut pic",
+      "route": "/crop-image/",
+      "section": "crop-selection",
+      "test": "QA-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Rectangular crop; no semantic cutout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cut photo",
+      "route": "/crop-image/",
+      "section": "crop-selection",
+      "test": "QA-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Rectangular crop; no semantic cutout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cut images",
+      "route": "/crop-image/",
+      "section": "crop-selection",
+      "test": "QA-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Rectangular crop; no semantic cutout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "pic cutter",
+      "route": "/crop-image/",
+      "section": "crop-selection",
+      "test": "QA-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Rectangular crop; no semantic cutout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cutting an image",
+      "route": "/crop-image/",
+      "section": "crop-selection",
+      "test": "QA-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Rectangular crop; no semantic cutout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "picture cutter tool",
+      "route": "/crop-image/",
+      "section": "crop-selection",
+      "test": "QA-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Rectangular crop; no semantic cutout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cut pics",
+      "route": "/crop-image/",
+      "section": "crop-selection",
+      "test": "QA-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Rectangular crop; no semantic cutout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "pic cutter and paste",
+      "route": "/crop-image/",
+      "section": "crop-selection",
+      "test": "QA-CROP-CORE",
+      "semanticReview": "qualified",
+      "scope": "PARTIAL: rectangular crop and export/reimport only; no direct arbitrary cut-and-paste.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cut a photo",
+      "route": "/crop-image/",
+      "section": "crop-selection",
+      "test": "QA-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Rectangular crop; no semantic cutout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cutter photo",
+      "route": "/crop-image/",
+      "section": "crop-selection",
+      "test": "QA-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Rectangular crop; no semantic cutout.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "resize of picture",
+      "route": "/image-resizer/",
+      "section": "resize-dimensions",
+      "test": "QA-RESIZE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Pixel dimensions or percentage resize.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "re size image",
+      "route": "/image-resizer/",
+      "section": "resize-dimensions",
+      "test": "QA-RESIZE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Pixel dimensions or percentage resize.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "perspective cropper",
+      "route": "/perspective-crop/",
+      "section": "perspective-corners",
+      "test": "QA-PERSPECTIVE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Four-point rectangular correction.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "perspective cropping",
+      "route": "/perspective-crop/",
+      "section": "perspective-corners",
+      "test": "QA-PERSPECTIVE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Four-point rectangular correction.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "straighten photo online free",
+      "route": "/perspective-crop/",
+      "section": "perspective-corners",
+      "test": "QA-PERSPECTIVE-STRAIGHTEN",
+      "semanticReview": "qualified",
+      "scope": "PARTIAL: perspective straightening only, not automatic horizon straightening.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "brighten picture",
+      "route": "/brighten-image/",
+      "section": "brightness-controls",
+      "test": "QA-BRIGHT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Brightness controls and comparison.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "lighten dark photos online free",
+      "route": "/brighten-image/",
+      "section": "brightness-controls",
+      "test": "QA-BRIGHT-EXPOSURE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Exposure/shadows and clipping; no recovery guarantee.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "make an image brighter",
+      "route": "/brighten-image/",
+      "section": "brightness-controls",
+      "test": "QA-BRIGHT-EXPOSURE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Exposure/shadows and clipping; no recovery guarantee.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image brightness enhancer",
+      "route": "/brighten-image/",
+      "section": "brightness-controls",
+      "test": "QA-BRIGHT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Brightness controls and comparison.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "add text to picture",
+      "route": "/overlay-images/",
+      "section": "text-layer",
+      "test": "QA-OVERLAY-TEXT",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Editable text layers, local export.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "image over image",
+      "route": "/overlay-images/",
+      "section": "overlay-layers",
+      "test": "QA-OVERLAY-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Image layers and composition.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "overlay 2 photos",
+      "route": "/overlay-images/",
+      "section": "overlay-layers",
+      "test": "QA-OVERLAY-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Image layers and composition.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split screen photos",
+      "route": "/split-screen-photo/",
+      "section": "split-screen-layout",
+      "test": "QA-COMPARE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Independent two-image crop and divider.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split screen pics",
+      "route": "/split-screen-photo/",
+      "section": "split-screen-layout",
+      "test": "QA-COMPARE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Independent two-image crop and divider.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split screen pictures",
+      "route": "/split-screen-photo/",
+      "section": "split-screen-layout",
+      "test": "QA-COMPARE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Independent two-image crop and divider.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "split screen photo",
+      "route": "/split-screen-photo/",
+      "section": "split-screen-layout",
+      "test": "QA-COMPARE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Independent two-image crop and divider.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "dividir imagen",
+      "route": "/es/",
+      "section": "dividir-cuadricula",
+      "test": "QA-ES-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish split controls, browser tool not installed app.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "dividir imagenes",
+      "route": "/es/",
+      "section": "dividir-cuadricula",
+      "test": "QA-ES-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish split controls, browser tool not installed app.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "partir imagenes",
+      "route": "/es/",
+      "section": "dividir-cuadricula",
+      "test": "QA-ES-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish split controls, browser tool not installed app.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "divisor de imagenes",
+      "route": "/es/",
+      "section": "dividir-cuadricula",
+      "test": "QA-ES-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish split controls, browser tool not installed app.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "division imagen",
+      "route": "/es/",
+      "section": "dividir-cuadricula",
+      "test": "QA-ES-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish split controls, browser tool not installed app.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "dividir imagen en partes iguales",
+      "route": "/es/",
+      "section": "dividir-cuadricula",
+      "test": "QA-ES-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish split controls, browser tool not installed app.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "app para dividir imagenes",
+      "route": "/es/",
+      "section": "dividir-cuadricula",
+      "test": "QA-ES-SPLIT-CORE",
+      "semanticReview": "qualified",
+      "scope": "QUALIFIED: browser app, no native install.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "recortar imagenes en partes iguales",
+      "route": "/es/",
+      "section": "dividir-cuadricula",
+      "test": "QA-ES-SPLIT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish split controls, browser tool not installed app.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "dividir imagen en 4 partes iguales",
+      "route": "/es/split-image-in-4/",
+      "section": "dividir-cuatro",
+      "test": "QA-ES-FOUR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish four-piece export.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "como dividir una imagen en 4 partes iguales",
+      "route": "/es/split-image-in-4/",
+      "section": "dividir-cuatro",
+      "test": "QA-ES-FOUR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish four-piece export.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "foto en 4",
+      "route": "/es/split-image-in-4/",
+      "section": "dividir-cuatro",
+      "test": "QA-ES-FOUR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish four-piece export.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "imagen en 4",
+      "route": "/es/split-image-in-4/",
+      "section": "dividir-cuatro",
+      "test": "QA-ES-FOUR-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish four-piece export.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "como imprimir una imagen en 4 hojas",
+      "route": "/es/split-image-for-printing/",
+      "section": "paper-and-pages",
+      "test": "QA-ES-PRINT-PAGES",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish page-count workflow; physical printer untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "dividir imagen para imprimir",
+      "route": "/es/split-image-for-printing/",
+      "section": "imprimir-poster",
+      "test": "QA-ES-PRINT-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish poster controls and PDF.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "dividir una imagen en varias partes para imprimir pdf",
+      "route": "/es/split-image-for-printing/",
+      "section": "paper-and-pages",
+      "test": "QA-ES-PRINT-PAGES",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish page-count workflow; physical printer untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "como imprimir una imagen en varias hojas",
+      "route": "/es/split-image-for-printing/",
+      "section": "paper-and-pages",
+      "test": "QA-ES-PRINT-PAGES",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish page-count workflow; physical printer untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "como imprimir una imagen en 2 hojas",
+      "route": "/es/split-image-for-printing/",
+      "section": "paper-and-pages",
+      "test": "QA-ES-PRINT-PAGES",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish page-count workflow; physical printer untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "imagen a poster",
+      "route": "/es/split-image-for-printing/",
+      "section": "poster-assembly",
+      "test": "QA-ES-PRINT-ASSEMBLY",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish assembly instructions; physical assembly untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "imprimir imagen en varias hojas",
+      "route": "/es/split-image-for-printing/",
+      "section": "paper-and-pages",
+      "test": "QA-ES-PRINT-PAGES",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish page-count workflow; physical printer untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "imprimir una imagen en varias hojas online gratis",
+      "route": "/es/split-image-for-printing/",
+      "section": "paper-and-pages",
+      "test": "QA-ES-PRINT-PAGES",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish page-count workflow; physical printer untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cómo imprimir una imagen en 2 hojas",
+      "route": "/es/split-image-for-printing/",
+      "section": "paper-and-pages",
+      "test": "QA-ES-PRINT-PAGES",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish page-count workflow; physical printer untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "imprimir imagenes tamaño poster",
+      "route": "/es/split-image-for-printing/",
+      "section": "poster-assembly",
+      "test": "QA-ES-PRINT-ASSEMBLY",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish assembly instructions; physical assembly untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "imprimir una imagen en varias hojas",
+      "route": "/es/split-image-for-printing/",
+      "section": "paper-and-pages",
+      "test": "QA-ES-PRINT-PAGES",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish page-count workflow; physical printer untested.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "unir imagenes",
+      "route": "/es/merge-images/",
+      "section": "unir-imagenes",
+      "test": "QA-ES-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish image merge.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "combinar imagenes",
+      "route": "/es/merge-images/",
+      "section": "unir-imagenes",
+      "test": "QA-ES-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish image merge.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "unir fotos",
+      "route": "/es/merge-images/",
+      "section": "unir-imagenes",
+      "test": "QA-ES-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish image merge.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "unir imagenes en una sola",
+      "route": "/es/merge-images/",
+      "section": "unir-imagenes",
+      "test": "QA-ES-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish image merge.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "unir fotografias",
+      "route": "/es/merge-images/",
+      "section": "unir-imagenes",
+      "test": "QA-ES-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish image merge.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "como unir fotos en una sola imagen",
+      "route": "/es/merge-images/",
+      "section": "unir-imagenes",
+      "test": "QA-ES-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish image merge.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "unir dos imagenes",
+      "route": "/es/merge-images/",
+      "section": "unir-imagenes",
+      "test": "QA-ES-MERGE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish image merge.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "recortar imagen online",
+      "route": "/es/crop-image/",
+      "section": "recortar-imagen",
+      "test": "QA-ES-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish rectangular crop.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "recortar imagen",
+      "route": "/es/crop-image/",
+      "section": "recortar-imagen",
+      "test": "QA-ES-CROP-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish rectangular crop.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cambiar resolucion de imagen",
+      "route": "/es/image-resizer/",
+      "section": "cambiar-tamano",
+      "test": "QA-ES-RESIZE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish image dimensions, not restored detail.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cambiar tamaño de imagen",
+      "route": "/es/image-resizer/",
+      "section": "cambiar-tamano",
+      "test": "QA-ES-RESIZE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish image dimensions, not restored detail.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cambiar tamaño de imagen online gratis",
+      "route": "/es/image-resizer/",
+      "section": "cambiar-tamano",
+      "test": "QA-ES-RESIZE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish image dimensions, not restored detail.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cambiar de tamaño una imagen",
+      "route": "/es/image-resizer/",
+      "section": "cambiar-tamano",
+      "test": "QA-ES-RESIZE-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish image dimensions, not restored detail.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    },
+    {
+      "keyword": "cambiar relacion de aspecto imagen",
+      "route": "/es/aspect-ratio-changer/",
+      "section": "cambiar-proporcion",
+      "test": "QA-ES-RATIO-CORE",
+      "semanticReview": "aligned-with-declared-scope",
+      "scope": "Spanish aspect ratio crop/pad.",
+      "testStatus": "REQUIRES_CURRENT_RELEASE_EVIDENCE",
+      "serpStatus": "NOT_LOCATION_VERIFIED"
+    }
+  ]
+}
