@@ -43,9 +43,20 @@ jobs:
             if [ "$attempt" -lt 10 ]; then sleep 15; fi
           done
           exit 1
+      - name: Monthly production check (only after origin and production branch are configured)
+        if: github.event_name == 'workflow_run' && github.event.workflow_run.event == 'schedule' && vars.PRODUCTION_ORIGIN != ''
+        env:
+          SITE_ORIGIN: ${{ vars.PRODUCTION_ORIGIN }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin refs/heads/production
+          git checkout --detach FETCH_HEAD
+          node scripts/check-deployed.mjs "$SITE_ORIGIN" "$(git rev-parse HEAD)" --production 2>&1 | tee test-results/production-http.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: deployed-http-evidence
-          path: test-results/deployed-http.txt
+          path: |
+            test-results/deployed-http.txt
+            test-results/production-http.txt
           retention-days: 7

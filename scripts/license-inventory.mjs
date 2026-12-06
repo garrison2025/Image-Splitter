@@ -1,0 +1,17 @@
+// Lockfile inventory + exact installed notice texts for the editor's declared runtime closure.
+import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';
+const lock=JSON.parse(fs.readFileSync('package-lock.json','utf8')),pkg=JSON.parse(fs.readFileSync('package.json','utf8')),entries=lock.packages;
+const roots=Object.keys(pkg.dependencies).filter(n=>n!=='astro'),seen=new Set();
+function resolveDependency(from,name){let at=from;for(;;){const key=(at?at+'/':'')+'node_modules/'+name;if(entries[key])return key;if(!at)throw Error('Unresolved runtime package '+name+' from '+from);const i=at.lastIndexOf('/node_modules/');at=i<0?'':at.slice(0,i)}}
+function visit(key){if(seen.has(key))return;const v=entries[key];assert(v,key+' missing from lockfile');seen.add(key);for(const n of Object.keys(v.dependencies||{}))visit(resolveDependency(key,n));for(const n of Object.keys(v.optionalDependencies||{})){try{visit(resolveDependency(key,n))}catch(e){if(!v.optionalDependencies[n])throw e}}}
+for(const n of roots)visit(resolveDependency('',n));
+const allowed=new Set(['MIT','ISC','Apache-2.0','BSD-2-Clause','BSD-3-Clause','0BSD','CC0-1.0','BlueOak-1.0.0','Unlicense','Zlib','(MIT AND Zlib)']);
+const records=[...seen].sort().map(key=>{const v=entries[key],installed=JSON.parse(fs.readFileSync(path.join(key,'package.json'),'utf8'));assert.equal(installed.version,v.version,key+' version mismatch');const names=fs.readdirSync(key,{withFileTypes:true}).filter(d=>d.isFile()&&/^(?:license|licence|copying|notice|copyright)(?:[._-].*)?$/i.test(d.name)).map(d=>d.name).sort();const notices=names.map(name=>({name,text:fs.readFileSync(path.join(key,name),'utf8')}));return {key,name:installed.name,version:v.version,license:v.license||null,notices,requiresReview:!allowed.has(v.license)||notices.length===0}});
+const all=Object.entries(entries).filter(([key])=>key).map(([key,v])=>({key,version:v.version,license:v.license??null,dev:!!v.dev,declaredRuntimeClosure:seen.has(key)}));
+const issues=records.filter(r=>r.requiresReview);
+const report={scope:'Declared editor dependency closure; includes potentially tree-shaken modules. Not an exhaustive binary-bundle or legal compliance opinion. Astro and native build tools are recorded separately.',runtime:records.map(({notices,...r})=>({...r,noticeFiles:notices.map(n=>n.name)})),all,issues:issues.map(r=>r.key)};
+fs.mkdirSync('test-results',{recursive:true});fs.writeFileSync('test-results/license-inventory.json',JSON.stringify(report,null,2)+'\n');
+const notices=['SliceStudio — third-party software notices','Editor dependency closure from the exact installed lockfile. Some listed packages may not be included in final browser chunks.','See individual licenses; this list does not grant rights to user-uploaded material.','',...records.flatMap(r=>['='.repeat(72),r.name+' '+r.version+' — '+(r.license||'unverified'),...r.notices.flatMap(n=>[n.name,n.text]),...(r.requiresReview?['REVIEW REQUIRED: missing notice or unreviewed license expression.']:[]),''])].join('\n');
+fs.mkdirSync('dist',{recursive:true});fs.writeFileSync('dist/third-party-notices.txt',notices+'\n');
+console.log('Lockfile inventory:',all.length,'entries; editor closure:',records.length,'packages; review required:',issues.length);
+if(issues.length){console.warn('License review required:',issues.map(r=>r.key).join(', '));if(process.env.SEO_RELEASE==='1')throw Error('Production blocked by unresolved runtime license notices')}
