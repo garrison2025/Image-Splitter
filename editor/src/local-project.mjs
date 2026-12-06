@@ -2,7 +2,7 @@ import {zipFiles} from './export.mjs';
 import {imageHeader} from './image-header.mjs';
 import {checkPixels} from './geometry.mjs';
 export const projectLimit=mobile=>(mobile?24:64)*1024*1024;
-const types=['image/png','image/jpeg','image/webp','image/gif'];
+const types=['image/png','image/jpeg','image/webp','image/gif','image/bmp','image/x-ms-bmp'];
 const manifestName='project.json',maxManifest=1024*1024;
 const sourcePath=i=>'sources/'+String(i+1).padStart(2,'0')+'.bin';
 const safeFilename=name=>typeof name==='string'&&name.length>0&&name.length<=255&&name!=='.'&&name!=='..'&&!/[\/\\\x00-\x1f\x7f]/.test(name);

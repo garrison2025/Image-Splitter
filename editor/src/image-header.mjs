@@ -1,7 +1,9 @@
+import {bmpHeader} from './bmp.mjs';
 export function imageHeader(b,type){
  const fail=()=>{throw Error('Unsupported, damaged or oversized image header')};
  const v=new DataView(b.buffer,b.byteOffset,b.byteLength),tag=(i,n)=>String.fromCharCode(...b.slice(i,i+n));
  const result=(width,height)=>{if(!Number.isInteger(width)||!Number.isInteger(height)||width<=0||height<=0)fail();return{width,height}};
+ if(['image/bmp','image/x-ms-bmp'].includes(type)){const p=bmpHeader(b);return result(p.width,p.height)}
  if(type==='image/png'){if(b.length<24||tag(1,3)!=='PNG'||b[0]!==137||tag(12,4)!=='IHDR')fail();return result(v.getUint32(16),v.getUint32(20))}
  if(type==='image/gif'){if(b.length<10||!['GIF87a','GIF89a'].includes(tag(0,6)))fail();return result(v.getUint16(6,true),v.getUint16(8,true))}
  if(type==='image/jpeg'){

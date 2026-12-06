@@ -5,7 +5,7 @@
   ],
   "export-formats": [
     "Choose the output format",
-    "Open a local PNG, JPEG or other supported image and split it in your browser without an account. PNG preserves transparency and avoids lossy compression; JPEG uses a solid background and WebP availability depends on the browser. Select pieces before generating files, or prepare a ZIP for multiple outputs. Very large images and batches are limited by device memory. No upload is required for core processing."
+    "Open a local PNG, JPEG or other supported image and split it in your browser without an account. PNG preserves transparency and avoids lossy compression; JPEG uses a solid background and WebP availability depends on the browser. Select pieces before generating files, or prepare a ZIP for multiple outputs. Very large images and batches are limited by device memory. No upload is required for core processing. Uncompressed 24-bit and 32-bit Windows BMP input is supported; output remains PNG, JPEG or WebP. Compressed/paletted BMP and AVIF are not supported. BMP's unused fourth byte is treated as opaque."
   ],
   "how-to-split": [
     "Split and review your picture",
