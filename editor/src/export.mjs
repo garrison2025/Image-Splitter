@@ -17,9 +17,13 @@ export async function posterPDF(img,plan,marks=true,onProgress=()=>{}){
     let data;try{data=await encode(c,'jpeg',.94)}finally{release(c)}embeddedBytes+=data.size;if(embeddedBytes>60*1024*1024)throw Error('PDF image data exceeds 60 MiB; reduce poster size');const asset=await pdf.embedJpg(await data.arrayBuffer());
     const m=plan.margins||{left:plan.margin,right:plan.margin,top:plan.margin,bottom:plan.margin},left=mmToPt(m.left),top=mmToPt(plan.ph-m.top),bottom=top-mmToPt(t.h);
     page.drawImage(asset,{x:left,y:bottom,width:mmToPt(t.w),height:mmToPt(t.h)});
-    if(marks&&Math.min(m.left,m.right,m.top,m.bottom)>=4){const length=mmToPt(2);for(const [xx,yy,dx,dy] of [[left,bottom,-1,-1],[left+mmToPt(t.w),bottom,1,-1],[left,top,-1,1],[left+mmToPt(t.w),top,1,1]]){page.drawLine({start:{x:xx+dx,y:yy},end:{x:xx+dx*length,y:yy},thickness:.4});page.drawLine({start:{x:xx,y:yy+dy},end:{x:xx,y:yy+dy*length},thickness:.4})}page.drawText('R'+t.row+' C'+t.col+' / '+plan.rows+'x'+plan.cols,{x:left,y:mmToPt(1.5),size:7,font,color:rgb(.2,.2,.2)})}
+    if(marks&&Math.min(m.left,m.right,m.top,m.bottom)>=4){const length=mmToPt(2);for(const [xx,yy,dx,dy] of [[left,bottom,-1,-1],[left+mmToPt(t.w),bottom,1,-1],[left,top,-1,1],[left+mmToPt(t.w),top,1,1]]){page.drawLine({start:{x:xx+dx,y:yy},end:{x:xx+dx*length,y:yy},thickness:.4});page.drawLine({start:{x:xx,y:yy+dy},end:{x:xx,y:yy+dy*length},thickness:.4})}}
+    if(plan.pageLabels!==false&&m.bottom>=4&&plan.pw-m.left-m.right>=35)page.drawText('R'+t.row+' C'+t.col+' / '+plan.rows+'x'+plan.cols,{x:left,y:mmToPt(1.5),size:7,font,color:rgb(.2,.2,.2)})
     if(marks&&m.bottom>=8&&plan.pw-m.left-m.right>=70){const x=mmToPt(m.left),y=mmToPt(5);page.drawLine({start:{x,y},end:{x:x+mmToPt(50),y},thickness:.5});for(const xx of [x,x+mmToPt(50)])page.drawLine({start:{x:xx,y:y-2},end:{x:xx,y:y+2},thickness:.5});page.drawText('50 mm calibration',{x:x+mmToPt(52),y:y-2,size:6,font});}
     onProgress(pdf.getPageCount(),plan.pages.length);
   }return new Blob([await pdf.save()],{type:'application/pdf'});
 }
 export function baseName(file,index=0){return safeName(file?.name?.replace(/\.[^.]+$/,'')||'sample')+'_'+String(index+1).padStart(2,'0')}
+
+export function validNameTemplate(template){if(typeof template!=='string'||template.length>100||(template.match(/\{n\}/g)||[]).length!==1)return false;return /^[A-Za-z0-9_-]*$/.test(template.replace(/\{(?:source|n|row|col)\}/g,''))}
+export function tileFilename(template,stem,n,tile,ext){if(!validNameTemplate(template))throw Error('Invalid filename template');const values={source:String(stem).replace(/[^a-zA-Z0-9._-]+/g,'_').replace(/^\.+/,'').slice(0,100)||'image',n:String(n).padStart(3,'0'),row:String(tile.row||1).padStart(2,'0'),col:String(tile.col||1).padStart(2,'0')};return template.replace(/\{(source|n|row|col)\}/g,(_,k)=>values[k])+'.'+ext}
