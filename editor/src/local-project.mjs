@@ -1,5 +1,5 @@
 import {zipFiles} from './export.mjs';
-import {imageHeader} from './image-header.mjs';
+import {imageHeader,resolveImageType,assertStaticPng} from './image-header.mjs';
 import {checkPixels} from './geometry.mjs';
 export const projectLimit=mobile=>(mobile?24:64)*1024*1024;
 const types=['image/png','image/jpeg','image/webp','image/gif','image/bmp','image/x-ms-bmp'];
@@ -10,7 +10,7 @@ const table=Uint32Array.from({length:256},(_,i)=>{let c=i;for(let j=0;j<8;j++)c=
 export function crc32(data){let c=0xffffffff;for(const b of data)c=(c>>>8)^table[(c^b)&255];return(c^0xffffffff)>>>0}
 export async function saveProject(files,state,mobile=false){
  if(!files.length||files.length>20)throw Error('Choose 1–20 original images');
- let bytes=0;const sources=files.map((f,i)=>{if(!types.includes(f.type)||!safeFilename(f.name)||f.size<1||f.size>50*1024*1024)throw Error('Invalid original file');bytes+=f.size;return{path:sourcePath(i),name:f.name,type:f.type,size:f.size}});
+ let bytes=0;const sources=[];for(const [i,f] of files.entries()){if(!safeFilename(f.name)||f.size<1||f.size>50*1024*1024)throw Error('Invalid original file');const head=new Uint8Array(await f.slice(0,1024*1024).arrayBuffer()),type=resolveImageType(head,f.type);const d=imageHeader(head,type);checkPixels(d.width,d.height,mobile);if(type==='image/png')await assertStaticPng(f,head);bytes+=f.size;sources.push({path:sourcePath(i),name:f.name,type,size:f.size})}
  const manifest={schemaVersion:1,kind:'slicestudio-project',...state,sources};
  const blob=new Blob([JSON.stringify(manifest)],{type:'application/json'});
  if(blob.size>maxManifest||bytes+blob.size+4096>projectLimit(mobile))throw Error('Project exceeds local archive budget');
