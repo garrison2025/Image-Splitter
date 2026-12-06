@@ -26,9 +26,9 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p test-results
-          for attempt in 1 2 3 4 5; do
+          for attempt in 1 2 3 4 5 6 7 8 9 10; do
             if node scripts/check-deployed.mjs https://image-splitter-a39.pages.dev/ "$EXPECTED_COMMIT" 2>&1 | tee -a test-results/deployed-http.txt; then exit 0; fi
-            if [ "$attempt" -lt 5 ]; then sleep 15; fi
+            if [ "$attempt" -lt 10 ]; then sleep 15; fi
           done
           exit 1
       - uses: actions/upload-artifact@v4

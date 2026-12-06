@@ -4,8 +4,7 @@ import {canvas,ctx,encode,release,region} from './raster.mjs';
 import {grid,checkPixels} from './geometry.mjs';
 import {imageHeader} from './image-header.mjs';
 import {gifLoop,selectFrames} from './advanced.mjs';
-// Validate raw image descriptors before LZW decoding, then decode one patch at a time.
-export function validateGifFrames(parsed){const w=parsed.lsd.width,h=parsed.lsd.height,frames=parsed.frames.filter(x=>x.image);if(!frames.length||frames.length>400||w*h*frames.length*4>32*1024*1024)throw Error('GIF exceeds decoded frame budget');for(const f of frames){const {left,top,width,height}=f.image.descriptor;if(![left,top,width,height].every(Number.isInteger)||left<0||top<0||width<1||height<1||left+width>w||top+height>h)throw Error('GIF frame exceeds logical canvas');if(![...((f.image.descriptor.lct?.exists?f.image.lct:parsed.gct)||[])].length)throw Error('GIF frame lacks a color table')}return frames}
+import {validateGifFrames} from './gif-preflight.mjs';
 export async function gifFrames(file){
   if(file.size>15*1024*1024)throw Error('GIF exceeds 15 MiB');
   const raw=await file.arrayBuffer(),bytes=new Uint8Array(raw),size=imageHeader(bytes,'image/gif');checkPixels(size.width,size.height,typeof matchMedia!=='undefined'&&matchMedia('(max-width: 700px)').matches);const loop=gifLoop(bytes),parsed=parseGIF(raw),w=parsed.lsd.width,h=parsed.lsd.height;
