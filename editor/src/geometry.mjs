@@ -42,19 +42,30 @@ export function polygonTiles(w,h,lines){
   }
   return polys.map((poly,i)=>{const x=Math.max(0,Math.floor(Math.min(...poly.map(p=>p[0])))),y=Math.max(0,Math.floor(Math.min(...poly.map(p=>p[1]))));return{x,y,w:Math.min(w,Math.ceil(Math.max(...poly.map(p=>p[0]))))-x,h:Math.min(h,Math.ceil(Math.max(...poly.map(p=>p[1]))))-y,poly,row:1,col:i+1}});
 }
+function paperGeometry(pw,ph,margin,overlap){
+ const m=typeof margin==='number'?{left:margin,right:margin,top:margin,bottom:margin}:margin;
+ const o=typeof overlap==='number'?{x:overlap,y:overlap}:overlap;
+ if(!m||!o||![pw,ph,m.left,m.right,m.top,m.bottom,o.x,o.y].every(Number.isFinite)||Math.min(pw,ph)<=0||[m.left,m.right,m.top,m.bottom,o.x,o.y].some(n=>n<0))throw Error('Invalid paper dimensions, margins or overlap');
+ const a=pw-m.left-m.right,b=ph-m.top-m.bottom,dx=a-o.x,dy=b-o.y;
+ if(dx<=0||dy<=0)throw Error('Invalid poster dimensions, margins or overlap');return {m,o,a,b,dx,dy}
+}
 export function printPlan(w,h,pw,ph,margin,overlap){
-  const a=pw-2*margin,b=ph-2*margin,dx=a-overlap,dy=b-overlap;
-  if(![w,h,pw,ph,margin,overlap].every(Number.isFinite)||Math.min(w,h,pw,ph)<=0||margin<0||overlap<0||dx<=0||dy<=0)throw Error('Invalid poster dimensions, margins or overlap');
-  const cols=Math.max(1,Math.ceil((w-overlap)/dx-1e-9)),rows=Math.max(1,Math.ceil((h-overlap)/dy-1e-9));
-  if(rows*cols>100)throw Error('Poster exceeds 100 pages');
-  const pages=[];for(let r=0;r<rows;r++)for(let c=0;c<cols;c++)pages.push({x:c*dx,y:r*dy,w:Math.min(a,w-c*dx),h:Math.min(b,h-r*dy),row:r+1,col:c+1});
-  return {cols,rows,pages,pw,ph,w,h,margin,overlap,a,b};
+ if(![w,h].every(Number.isFinite)||Math.min(w,h)<=0)throw Error('Invalid poster dimensions');
+ const {m,o,a,b,dx,dy}=paperGeometry(pw,ph,margin,overlap);
+ const cols=Math.max(1,Math.ceil((w-o.x)/dx-1e-9)),rows=Math.max(1,Math.ceil((h-o.y)/dy-1e-9));
+ if(rows*cols>100)throw Error('Poster exceeds 100 pages');
+ const pages=[];for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){const x=c*dx,y=r*dy,ww=Math.min(a,w-x),hh=Math.min(b,h-y);if(ww>0&&hh>0)pages.push({x,y,w:ww,h:hh,row:r+1,col:c+1})}
+ return {cols,rows,pages,pw,ph,w,h,margin:m.left,overlap:o.x,margins:m,overlaps:o,a,b};
 }
 export function fitPoster(cols,rows,ratio,pw,ph,margin,overlap){
-  if(![cols,rows].every(pos)||cols*rows>100||ratio<=0||!Number.isFinite(ratio))throw Error('Invalid page count');
-  const w=cols*(pw-2*margin)-(cols-1)*overlap,h=rows*(ph-2*margin)-(rows-1)*overlap;
-  if(w<=0||h<=0||overlap>=Math.min(pw-2*margin,ph-2*margin))throw Error('Invalid margins');
-  return {w:Math.min(w,h*ratio),h:Math.min(h,w/ratio)};
+ if(![cols,rows].every(pos)||cols*rows>100||ratio<=0||!Number.isFinite(ratio))throw Error('Invalid page count');
+ const {a,b,o}=paperGeometry(pw,ph,margin,overlap),w=cols*a-(cols-1)*o.x,h=rows*b-(rows-1)*o.y;
+ return {w:Math.min(w,h*ratio),h:Math.min(h,w/ratio)};
+}
+export function printRasterSize(sourceW,sourceH,mmW,mmH,dpi=0){
+ if(![sourceW,sourceH,mmW,mmH].every(n=>Number.isFinite(n)&&n>0)||!Number.isFinite(dpi)||dpi<0||dpi>600)throw Error('Invalid print sampling');
+ const w=Math.max(1,Math.ceil(sourceW)),h=Math.max(1,Math.ceil(sourceH));
+ return {width:dpi?Math.max(1,Math.min(w,Math.round(mmW*dpi/25.4))):w,height:dpi?Math.max(1,Math.min(h,Math.round(mmH*dpi/25.4))):h}
 }
 export const mmToPt=mm=>mm*72/25.4;
 export function homography(quad){
