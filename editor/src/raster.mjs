@@ -1,9 +1,9 @@
 import {mergeSizes} from './editing-options.mjs';
 import {clamp,checkPixels,homography} from './geometry.mjs';
 import {imageHeader} from './image-header.mjs';
-export const canvas=(w,h)=>{checkPixels(w,h,typeof matchMedia!=='undefined'&&matchMedia('(max-width: 700px)').matches);const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+export const canvas=(w,h)=>{checkPixels(w,h,typeof matchMedia!=='undefined'&&matchMedia('(max-width: 700px)').matches);const c=typeof document==='undefined'?new OffscreenCanvas(w,h):document.createElement('canvas');c.width=w;c.height=h;return c};
 export const ctx=c=>c.getContext('2d',{willReadFrequently:true});
-export function release(c){if(c instanceof HTMLCanvasElement){c.width=1;c.height=1}else c?.close?.()}
+export function release(c){if(!c)return;if((typeof HTMLCanvasElement!=='undefined'&&c instanceof HTMLCanvasElement)||(typeof OffscreenCanvas!=='undefined'&&c instanceof OffscreenCanvas)){c.width=1;c.height=1}else c.close?.()}
 export async function decode(file,mobile){
   if(!file||file.size>50*1024*1024)throw Error('File is missing or exceeds 50 MiB');
   if(!['image/jpeg','image/png','image/webp','image/gif'].includes(file.type))throw Error('Choose PNG, JPEG, WebP or GIF');
@@ -106,5 +106,8 @@ export function sample(){
 }
 export async function encode(c,format='png',quality=.92,bg='#ffffff'){
   let image=c;if(format==='jpeg'){image=canvas(c.width,c.height);const g=ctx(image);g.fillStyle=bg;g.fillRect(0,0,image.width,image.height);g.drawImage(c,0,0)}
-  try{const type='image/'+format,b=await new Promise(resolve=>image.toBlob(resolve,type,quality));if(!b||b.type!==type)throw Error('Requested encoding is unavailable');return b}finally{if(image!==c)release(image)}
+  try{const type='image/'+format,b=typeof image.convertToBlob==='function'?await image.convertToBlob({type,quality}):await new Promise(resolve=>image.toBlob(resolve,type,quality));if(!b||b.type!==type)throw Error('Requested encoding is unavailable');return b}finally{if(image!==c)release(image)}
 }
+
+// Same font, anchor, rotation and max width as the exported text layer.
+export function textBounds(g,c,t){const size=t.textSize||Math.max(14,Math.round(c.width/18));g.save();try{g.font='bold '+size+'px system-ui';const width=Math.min(c.width*.9,g.measureText(t.text||'').width);return {cx:c.width*t.textX/100,cy:c.height*t.textY/100,w:Math.max(8,width+4),h:Math.max(8,size*1.2+4),theta:t.textRotation*Math.PI/180}}finally{g.restore()}}

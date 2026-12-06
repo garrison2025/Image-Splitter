@@ -10,11 +10,11 @@ export async function zipFiles(items,notes=''){
 export async function posterPDF(img,plan,marks=true,onProgress=()=>{}){
   const {PDFDocument,rgb,StandardFonts}=await import('pdf-lib');
   const pdf=await PDFDocument.create();const font=await pdf.embedFont(StandardFonts.Helvetica);
-  for(const t of plan.pages){
+  let embeddedBytes=0;for(const t of plan.pages){
     const page=pdf.addPage([mmToPt(plan.pw),mmToPt(plan.ph)]);
     const x=t.x/plan.w*img.width,y=t.y/plan.h*img.height,w=t.w/plan.w*img.width,h=t.h/plan.h*img.height;
     const c=canvas(Math.max(1,Math.ceil(w)),Math.max(1,Math.ceil(h)));ctx(c).drawImage(img,x,y,w,h,0,0,c.width,c.height);
-    let data;try{data=await encode(c,'jpeg',.94)}finally{release(c)}const asset=await pdf.embedJpg(await data.arrayBuffer());
+    let data;try{data=await encode(c,'jpeg',.94)}finally{release(c)}embeddedBytes+=data.size;if(embeddedBytes>60*1024*1024)throw Error('PDF image data exceeds 60 MiB; reduce poster size');const asset=await pdf.embedJpg(await data.arrayBuffer());
     const left=mmToPt(plan.margin),top=mmToPt(plan.ph-plan.margin),bottom=top-mmToPt(t.h);
     page.drawImage(asset,{x:left,y:bottom,width:mmToPt(t.w),height:mmToPt(t.h)});
     if(marks&&plan.margin>=4){const length=mmToPt(2);for(const [xx,yy,dx,dy] of [[left,bottom,-1,-1],[left+mmToPt(t.w),bottom,1,-1],[left,top,-1,1],[left+mmToPt(t.w),top,1,1]]){page.drawLine({start:{x:xx+dx,y:yy},end:{x:xx+dx*length,y:yy},thickness:.4});page.drawLine({start:{x:xx,y:yy+dy},end:{x:xx,y:yy+dy*length},thickness:.4})}page.drawText('R'+t.row+' C'+t.col+' / '+plan.rows+'x'+plan.cols,{x:left,y:mmToPt(1.5),size:7,font,color:rgb(.2,.2,.2)})}
