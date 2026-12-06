@@ -513,7 +513,7 @@
       ],
       [
         "What if the images have different heights?",
-        "Choose alignment and background color. Cells use the maximum dimensions in each row and column."
+        "Keep original sizes or match all widths or heights without stretching the photos."
       ]
     ],
     "related": [
@@ -531,7 +531,7 @@
       ]
     ],
     "workflow": [
-      "Import multiple photos, choose horizontal, vertical or grid layout, and adjust spacing and alignment.",
+      "Import photos, choose a layout and keep original sizes or match width or height.",
       "Reorder the source files and review the combined canvas before exporting one image."
     ]
   },
@@ -618,7 +618,7 @@
       ]
     ],
     "workflow": [
-      "Choose the source color and replacement, then set tolerance and feathering to control affected pixels.",
+      "Choose a source color or sample the original image directly, then adjust replacement, tolerance and feathering.",
       "Compare the preview with the original and export PNG when transparency matters."
     ]
   },
@@ -697,7 +697,7 @@
       ]
     ],
     "workflow": [
-      "Select the background color, adjust tolerance and feathering, and inspect transparent edges.",
+      "Choose or sample the background color, adjust tolerance and feathering, then optionally reduce residual green spill.",
       "Export PNG to retain alpha. This is color keying, not automatic subject recognition."
     ]
   },
@@ -718,7 +718,7 @@
     "faq": [
       [
         "Can I make an image square without cropping?",
-        "Yes, use fit with padding."
+        "Yes, choose Pad and use a solid color, transparent or blurred background. Use PNG for transparent padding."
       ],
       [
         "Does it stretch the photo?",
@@ -783,7 +783,7 @@
       ]
     ],
     "workflow": [
-      "Enter the target width and height to define the new canvas ratio.",
+      "Choose a common ratio button or enter custom target width and height.",
       "Choose Crop to fill the canvas or Pad to retain the entire picture without stretching."
     ]
   },
@@ -836,7 +836,7 @@
     "lang": "en",
     "title": "Crop Image Online – Free Photo Cropper",
     "h1": "Crop Image",
-    "description": "Crop an image using an adjustable rectangle or exact pixel coordinates. Preview the selected area and export the original-pixel crop locally.",
+    "description": "Crop images with a free rectangle, fixed aspect ratios or exact pixel coordinates. Preview and export original-pixel crops locally.",
     "primary": "crop image",
     "example": "Crop a 1000 × 800 photo to a 400 × 300 rectangle at a chosen origin.",
     "headings": [
@@ -851,8 +851,8 @@
         "Yes, export the selected original-pixel region."
       ],
       [
-        "How do I keep a fixed crop ratio?",
-        "Enter width and height in your desired ratio. The corner handles resize freely."
+        "Can I lock the crop ratio?",
+        "Yes, select a ratio in the crop aspect ratio menu. Numeric dimensions and dragging preserve it within the available pixels."
       ]
     ],
     "related": [
@@ -871,7 +871,7 @@
     ],
     "workflow": [
       "Drag a rectangle or its corner handles; enter X, Y, width and height for exact original-pixel boundaries.",
-      "Select Preview result to inspect the crop, then export. The handles are free-form; for a specific ratio enter matching dimensions."
+      "Choose Free or a fixed aspect ratio, preview the result and export."
     ]
   },
   {
@@ -1233,7 +1233,7 @@
       ],
       [
         "¿Qué pasa si tienen tamaños distintos?",
-        "Elige alineación y color de fondo. Las celdas usan el tamaño máximo de cada fila y columna."
+        "Conserva los tamaños originales o iguala el ancho o la altura sin deformar las fotos."
       ]
     ],
     "related": [
@@ -1251,7 +1251,7 @@
       ]
     ],
     "workflow": [
-      "Importa varias fotos y selecciona un diseño horizontal, vertical o de cuadrícula.",
+      "Importa varias fotos, elige un diseño y conserva los tamaños originales o iguala ancho o altura.",
       "Ordena los archivos, ajusta separación y alineación y genera una sola imagen."
     ]
   },
@@ -1260,7 +1260,7 @@
     "lang": "es",
     "title": "Recortar imagen online gratis – Ajustar encuadre",
     "h1": "Recortar imagen",
-    "description": "Recorta una imagen con un rectángulo ajustable o coordenadas exactas en píxeles. Previsualiza el área y descarga el recorte en tu navegador.",
+    "description": "Recorta una imagen con un rectángulo ajustable, proporciones fijas o coordenadas exactas en píxeles.",
     "primary": "recortar imagen online",
     "example": "Recorta un área de 400 × 300 de una foto de 1000 × 800 píxeles.",
     "headings": [
@@ -1275,8 +1275,8 @@
         "Sí, exporta el área seleccionada con sus píxeles originales."
       ],
       [
-        "¿Cómo mantengo una proporción fija?",
-        "Introduce un ancho y alto con la proporción deseada. Las esquinas se ajustan libremente."
+        "¿Puedo fijar la proporción?",
+        "Sí, elige una proporción en el selector de recorte. Las dimensiones y el arrastre mantienen la relación dentro de los límites."
       ]
     ],
     "related": [
@@ -1295,7 +1295,7 @@
     ],
     "workflow": [
       "Arrastra el rectángulo o sus esquinas; introduce X, Y, ancho y alto para un recorte exacto.",
-      "Previsualiza y exporta. Para una proporción concreta, introduce dimensiones compatibles; las esquinas se ajustan libremente."
+      "Elige una proporción fija o libre; previsualiza y exporta el recorte."
     ]
   },
   {
@@ -1381,7 +1381,7 @@
       ]
     ],
     "workflow": [
-      "Introduce el ancho y alto de destino para definir la relación de aspecto.",
+      "Elige una proporción común o introduce el ancho y alto de destino.",
       "Elige recortar para llenar el lienzo o rellenar para conservar toda la imagen sin estirarla."
     ]
   }

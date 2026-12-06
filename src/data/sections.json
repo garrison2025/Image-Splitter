@@ -81,7 +81,7 @@
   ],
   "merge-layout": [
     "Arrange multiple pictures",
-    "Choose horizontal, vertical or grid layout, reorder the source files, and set gap, background and alignment before exporting."
+    "Choose horizontal, vertical or grid layout, reorder files and keep original sizes or match all widths or heights proportionally. Set spacing, background and alignment."
   ],
   "side-by-side": [
     "Join images side by side",
@@ -113,7 +113,7 @@
   ],
   "aspect-ratio": [
     "Set a custom aspect ratio",
-    "Enter output width and height, then choose crop or padding to preserve source proportions. The canvas shape changes without mandatory stretching."
+    "Use a common ratio button or enter custom output width and height, then choose crop or padding. Transparent padding requires an alpha-capable format."
   ],
   "banner-dimensions": [
     "Configure banner dimensions",
@@ -125,7 +125,7 @@
   ],
   "crop-selection": [
     "Set the crop rectangle",
-    "Enter the upper-left X and Y coordinates and the crop width and height. The output uses the bounded source rectangle."
+    "Choose Free or a fixed aspect ratio, then enter exact coordinates and dimensions or drag the selection. The output uses the bounded original-pixel rectangle."
   ],
   "resize-dimensions": [
     "Resize in pixels or percent",

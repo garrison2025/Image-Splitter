@@ -1,3 +1,4 @@
+import {mergeSizes} from './editing-options.mjs';
 import {clamp,checkPixels,homography} from './geometry.mjs';
 import {imageHeader} from './image-header.mjs';
 export const canvas=(w,h)=>{checkPixels(w,h,typeof matchMedia!=='undefined'&&matchMedia('(max-width: 700px)').matches);const c=document.createElement('canvas');c.width=w;c.height=h;return c};
@@ -16,8 +17,8 @@ export function region(img,t){
   if(t.poly){g.beginPath();t.poly.forEach(([x,y],i)=>i?g.lineTo(x-t.x,y-t.y):g.moveTo(x-t.x,y-t.y));g.closePath();g.clip()}
   g.drawImage(img,t.x,t.y,t.w,t.h,0,0,t.w,t.h);return c;
 }
-export function fit(img,w,h,mode='fit',bg='transparent',fx=.5,fy=.5){
-  const c=canvas(w,h),g=ctx(c);if(bg!=='transparent'){g.fillStyle=bg;g.fillRect(0,0,w,h)}
+export function fit(img,w,h,mode='fit',bg='transparent',fx=.5,fy=.5,padStyle='solid'){
+  const c=canvas(w,h),g=ctx(c);if(bg!=='transparent'&&(mode!=='fit'||padStyle!=='transparent')){g.fillStyle=bg;g.fillRect(0,0,w,h)}if(mode==='fit'&&padStyle==='blur'){const scale=Math.max(w/img.width,h/img.height),bw=img.width*scale,bh=img.height*scale;g.save();g.filter='blur('+Math.max(8,Math.round(Math.min(w,h)/35))+'px)';g.drawImage(img,(w-bw)/2,(h-bh)/2,bw,bh);g.restore()}
   const scale=mode==='fill'?Math.max(w/img.width,h/img.height):Math.min(w/img.width,h/img.height);
   g.drawImage(img,(w-img.width*scale)*fx,(h-img.height*scale)*fy,img.width*scale,img.height*scale);return c;
 }
@@ -34,7 +35,7 @@ export function editColor(img,s,mode){
     if(mode==='green-screen-remover'||mode==='recolor-image'){
       const d=Math.hypot(r-target[0],g0-target[1],b-target[2]);
       const k=1-clamp((d-s.tolerance)/feather,0,1);
-      if(mode==='green-screen-remover'){a*=1-k;alpha||=a<255}
+      if(mode==='green-screen-remover'){a*=1-k;alpha||=a<255;if(target[1]>target[0]&&target[1]>target[2]&&s.despill>0){g0-=Math.max(0,g0-Math.max(r,b))*(s.despill/100)*(1-k)}}
       else {r=r*(1-k)+replacement[0]*k;g0=g0*(1-k)+replacement[1]*k;b=b*(1-k)+replacement[2]*k}
     }
     if(mode==='brighten-image'||mode==='recolor-image'){
@@ -79,11 +80,11 @@ export function compose(images,s,mode){
     release(a);release(b);return c;
   }
   const cols=s.layout==='vertical'?1:s.layout==='grid'?Math.min(s.cols,images.length):images.length,rows=Math.ceil(images.length/cols);
-  const widths=Array.from({length:cols},(_,c)=>Math.max(...images.filter((_,i)=>i%cols===c).map(im=>im.width)));
-  const heights=Array.from({length:rows},(_,r)=>Math.max(...images.slice(r*cols,(r+1)*cols).map(im=>im.height)));
+  const sizes=mergeSizes(images,s.mergeNormalize,s.mergeTarget);const widths=Array.from({length:cols},(_,c)=>Math.max(...sizes.filter((_,i)=>i%cols===c).map(im=>im[0])));
+  const heights=Array.from({length:rows},(_,r)=>Math.max(...sizes.slice(r*cols,(r+1)*cols).map(im=>im[1])));
   const c=canvas(widths.reduce((a,b)=>a+b,0)+gap*(cols-1),heights.reduce((a,b)=>a+b,0)+gap*(rows-1)),g=ctx(c);
   g.fillStyle=s.background;g.fillRect(0,0,c.width,c.height);
-  images.forEach((im,i)=>{const col=i%cols,row=Math.floor(i/cols),x=widths.slice(0,col).reduce((a,b)=>a+b,0)+gap*col,y=heights.slice(0,row).reduce((a,b)=>a+b,0)+gap*row;g.drawImage(im,x+(widths[col]-im.width)*s.align/100,y+(heights[row]-im.height)*s.align/100)});return c;
+  images.forEach((im,i)=>{const col=i%cols,row=Math.floor(i/cols),x=widths.slice(0,col).reduce((a,b)=>a+b,0)+gap*col,y=heights.slice(0,row).reduce((a,b)=>a+b,0)+gap*row;const [w,h]=sizes[i];g.drawImage(im,x+(widths[col]-w)*s.align/100,y+(heights[row]-h)*s.align/100,w,h)});return c;
 }
 export function textLayer(g,c,text){if(!text)return;g.font='bold '+Math.max(14,Math.round(c.width/18))+'px system-ui';g.textAlign='center';g.textBaseline='middle';g.lineWidth=3;g.strokeStyle='#141b31';g.fillStyle='#fff';g.strokeText(text.slice(0,100),c.width/2,c.height/2,c.width*.9);g.fillText(text.slice(0,100),c.width/2,c.height/2,c.width*.9)}
 export function sample(){
