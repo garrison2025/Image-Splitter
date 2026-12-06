@@ -47,7 +47,7 @@
       ]
     ],
     "workflow": [
-      "Set rows and columns or choose a fixed-pixel cut. For unequal pieces, drag the guides or enter coordinates.",
+      "Set rows and columns or choose fixed-pixel cuts. Drag guides with optional 10-pixel snapping, or enter exact pixels or percentages and lock each guide.",
       "Review the numbered pieces, select the ones you need, then generate PNG, JPEG or WebP files or prepare a ZIP."
     ]
   },
@@ -1089,7 +1089,7 @@
       ]
     ],
     "workflow": [
-      "Open two photos, choose a horizontal or vertical layout, and set output dimensions and divider.",
+      "Open two photos, choose a horizontal or vertical layout, set dimensions and drag the divider on the canvas or use the slider.",
       "Adjust each focal point and optional labels, then export one comparison image."
     ]
   },
@@ -1132,7 +1132,7 @@
       ]
     ],
     "workflow": [
-      "Elige filas y columnas o un corte por píxeles. Mueve las líneas para crear piezas desiguales.",
+      "Elige filas y columnas o cortes por píxeles. Mueve las guías, ajusta píxeles o porcentajes y bloquea las líneas individuales.",
       "Revisa las piezas numeradas, selecciona las necesarias y genera archivos o un ZIP."
     ]
   },
