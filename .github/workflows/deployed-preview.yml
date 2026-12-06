@@ -49,6 +49,12 @@ jobs:
           set -o pipefail
           mkdir -p test-results
           node scripts/check-hostnames.mjs | tee test-results/hostname-dns.txt
+      - name: Report search and AI crawler HTTP accessibility
+        if: always()
+        run: |
+          set -o pipefail
+          mkdir -p test-results
+          node scripts/check-crawlers.mjs | tee test-results/crawler-access.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -56,4 +62,5 @@ jobs:
           path: |
             test-results/deployed-http.txt
             test-results/hostname-dns.txt
+            test-results/crawler-access.txt
           retention-days: 7

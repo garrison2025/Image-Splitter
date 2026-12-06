@@ -23,3 +23,5 @@ Main auto-deploys directly from GitHub; CI is a post-commit check, not a pre-dep
 ## Privacy and licensing
 
 Image processing stays on-device. Main and editor share an origin; no third-party ads or scripts are approved. See docs/AD-SECURITY.md. Strict first-party script CSP, local transfer limits and runtime dependency notice checks remain enforced. No unapproved external script, ad, API or database added. Contact page protects the public email link from edge transforms. Do not publish raw keyword exports. Notice inventory is generated with each build; not a legal opinion. Search Console verification is account-side. No repeated mailbox receipt tests.
+
+Duplicate public hostnames receive hostname-specific noindex headers until their proper 301 redirects are configured. This is a fallback, not a redirect. Contact response headers share one path block. The existing deployment follow-up records search/AI crawler user-agent HTTP probes; these are not genuine provider IP requests or evidence of indexing.

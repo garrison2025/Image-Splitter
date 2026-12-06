@@ -13,3 +13,5 @@ Use existing project image-splitter-a39 and https://imagesplitterlab.com. Produc
 ## Verify
 
 Existing GitHub workflow checks the exact live apex build, all 32 routes, Canonical, Sitemap, hreflang, CSP, and redirects. The redirect diagnostic reports pending rules rather than claiming success. Run node scripts/check-hostnames.mjs --require-redirects for a strict host-only acceptance. Owner confirmed actual contact email receipt; no more tests. Google Search Console ownership and sitemap submission require account access. Ads remain disabled.
+
+The main production build now adds host-scoped noindex for the exact Pages.dev and WWW hostnames, while apex pages stay indexable. This protects against duplication pending real 301 rules; it does not replace the redirects. Existing monthly verification reports status and robots header. Search and AI crawler user-agent checks report actual HTTP response and robots text, not verified bot-IP access.

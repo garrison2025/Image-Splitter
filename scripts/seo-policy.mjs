@@ -27,7 +27,10 @@ export function robotsHeaders(template,routes,policy){
  if(!policy.release)return template;
  const h=template.replace(/^  X-Robots-Tag: noindex, follow[ \t]*\r?\n/m,'');
  const blocked=[...routes.filter(r=>!policy.approved.includes(r.route)).map(r=>r.route),'/about/','/contact/','/privacy/','/terms/','/cookies/','/404','/404.html','/editor/','/editor/*'];
- return h.trimEnd()+'\n\n'+blocked.map(p=>p+'\n  X-Robots-Tag: noindex, follow').join('\n\n')+'\n';
+ // Pages expects one rule per path. Merge additional headers into existing blocks.
+ const blocks=new Map();for(const block of h.trim().split(/\r?\n\s*\r?\n/)){const [path,...lines]=block.split(/\r?\n/);if(blocks.has(path))throw Error('Duplicate header path: '+path);blocks.set(path,lines)}
+ for(const p of [...blocked,site.previewOrigin+'/*','https://www.'+new URL(site.origin).hostname+'/*']){const lines=blocks.get(p)||[];if(!lines.some(s=>/^\s+X-Robots-Tag:/i.test(s)))lines.push('  X-Robots-Tag: noindex, follow');blocks.set(p,lines)}
+ return [...blocks].map(([p,lines])=>[p,...lines].join('\n')).join('\n\n')+'\n';
 }
 export const xml=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
 export function sitemap(routes,policy){
