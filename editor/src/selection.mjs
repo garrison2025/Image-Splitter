@@ -1,0 +1,6 @@
+import {clamp,homography} from './geometry.mjs';
+export function cropRect(w,h,s){const x=clamp(Math.round(s.cropX),0,w-1),y=clamp(Math.round(s.cropY),0,h-1);return{x,y,w:s.cropW?clamp(Math.round(s.cropW),1,w-x):w-x,h:s.cropH?clamp(Math.round(s.cropH),1,h-y):h-y}}
+export function cropFromPoints(a,b,w,h){const x=clamp(Math.floor(Math.min(a[0],b[0])),0,w-1),y=clamp(Math.floor(Math.min(a[1],b[1])),0,h-1),right=clamp(Math.ceil(Math.max(a[0],b[0])),x+1,w),bottom=clamp(Math.ceil(Math.max(a[1],b[1])),y+1,h);return{cropX:x,cropY:y,cropW:right-x,cropH:bottom-y}}
+export function pointsFromQuad(q,w,h){const a=q.split(';').map(p=>p.split(',').map(Number)).map(([x,y])=>[x*w/100,y*h/100]);if(a.length!==4||a.some(([x,y])=>!Number.isFinite(x)||!Number.isFinite(y)||x<0||y<0||x>w||y>h))throw Error('Four valid corners required');homography(a);return a}
+export function moveQuad(points,index,p,w,h){const a=points.map(v=>[...v]);a[index]=[clamp(p[0],0,w),clamp(p[1],0,h)];try{homography(a);return a.map(([x,y])=>[Math.round(x/w*100000)/1000,Math.round(y/h*100000)/1000].join(',')).join(';')}catch{return null}}
+export function pointerImagePoint(clientX,clientY,r,w,h){const scale=Math.min(r.width/w,r.height/h),dw=w*scale,dh=h*scale;return[clamp((clientX-r.left-(r.width-dw)/2)/scale,0,w),clamp((clientY-r.top-(r.height-dh)/2)/scale,0,h)]}
