@@ -44,3 +44,5 @@ Main and editor now share one origin, with editor at /editor/ packaged into dist
 - CI a24b8c88 / 47588057693 passed. Direct overlay layer positioning, rotated hit-testing, selection outline (preview only), thumbnail list, keyboard nudge, reorder controls, main-site theme toggle/sync, and Escape fallback implemented. Added numerical and Chromium tests; real touch-device and visual QA still required.
 
 - Preserved full numeric position precision for one-pixel keyboard nudges (rounded only the displayed number), cleaned gesture state on lost pointer capture, and added large-source precision regression coverage.
+
+- CI 0aaecb75 / 47589634289: 19/20 browser tests passed, including direct layer dragging and undo; build/unit/audit passed (0 vulnerabilities). The failing assertion was actual mobile document horizontal overflow during localized theme route checks. Applied responsive intrinsic-size and narrow-header fixes (no blanket overflow hiding), introduced lazy PDF/GIF imports, and added 32×4 viewport layout QA plus codec loading regression. New tests not yet verified. The tests are Chromium emulation, not real iOS/Android visual acceptance.

@@ -1,5 +1,4 @@
 import {zip,strToU8} from 'fflate';
-import {PDFDocument,rgb,StandardFonts} from 'pdf-lib';
 import {canvas,ctx,encode,release} from './raster.mjs';
 import {mmToPt,safeName} from './geometry.mjs';
 export async function zipFiles(items,notes=''){
@@ -9,6 +8,7 @@ export async function zipFiles(items,notes=''){
   const bytesOut=await new Promise((resolve,reject)=>zip(entries,{level:0},(error,data)=>error?reject(error):resolve(data)));return new Blob([bytesOut],{type:'application/zip'});
 }
 export async function posterPDF(img,plan,marks=true,onProgress=()=>{}){
+  const {PDFDocument,rgb,StandardFonts}=await import('pdf-lib');
   const pdf=await PDFDocument.create();const font=await pdf.embedFont(StandardFonts.Helvetica);
   for(const t of plan.pages){
     const page=pdf.addPage([mmToPt(plan.pw),mmToPt(plan.ph)]);
