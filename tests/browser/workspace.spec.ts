@@ -132,3 +132,15 @@ test('all 32 product pages fit the four required viewport widths',async({page})=
 test('normal image tools do not load GIF or PDF codec chunks before use',async({page})=>{
  const js=[];page.on('request',r=>{if(r.url().includes('/editor/assets/')&&r.url().endsWith('.js'))js.push(r.url())});await page.goto('/');const ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Try an original sample'}).click();await expect(ed.getByText('1200 × 900 px · 9 pieces')).toBeVisible();await ed.getByTestId('generate').click();await expect(ed.getByText('9 files ready to save')).toBeVisible();expect(js.some(u=>/\/gif-[^/]+\.js$/.test(u))).toBe(false);expect(js.some(u=>/\/index-[^/]+\.js$/.test(u)&&u!==js[0])).toBe(false);
 });
+
+test('large image color preview stays bounded and exports original dimensions',async({page})=>{
+ test.setTimeout(90000);await page.setViewportSize({width:1440,height:900});await page.goto('/invert-image-colors/');
+ const ed=page.frameLocator('iframe');const data=await page.evaluate(()=>{const c=document.createElement('canvas');c.width=5000;c.height=4000;const g=c.getContext('2d');g.fillStyle='rgb(10,100,240)';g.fillRect(0,0,c.width,c.height);return c.toDataURL('image/png').split(',')[1]});
+ await ed.locator('input[type=file][accept*="image/png"]').setInputFiles({name:'large.png',mimeType:'image/png',buffer:Buffer.from(data,'base64')});
+ await expect(ed.getByText(/5000 × 4000 px · Preview highlights clipped/)).toBeVisible({timeout:30000});expect(await ed.locator('canvas').first().evaluate(c=>Math.max(c.width,c.height))).toBeLessThanOrEqual(1200);
+ await ed.getByTestId('generate').click();const btn=ed.getByRole('button',{name:'Download large_01.png'});await expect(btn).toBeVisible({timeout:45000});const event=page.waitForEvent('download');await btn.click();const png=readFileSync(await (await event).path());expect(png.readUInt32BE(16)).toBe(5000);expect(png.readUInt32BE(20)).toBe(4000);
+ const pixel=await page.evaluate(async b=>{const im=await createImageBitmap(new Blob([Uint8Array.from(atob(b),v=>v.charCodeAt(0))],{type:'image/png'}),0,0,1,1);const c=document.createElement('canvas');c.width=c.height=1;const g=c.getContext('2d');g.drawImage(im,0,0);im.close();return [...g.getImageData(0,0,1,1).data]},png.toString('base64'));expect(pixel).toEqual([245,155,15,255]);
+});
+test('native image decoder fallback works without createImageBitmap',async({page})=>{
+ await page.addInitScript(()=>{Object.defineProperty(window,'createImageBitmap',{value:undefined,configurable:true})});await page.goto('/');const ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Try an original sample'}).click();await expect(ed.getByText('1200 × 900 px · 9 pieces')).toBeVisible();await ed.getByTestId('generate').click();await expect(ed.getByText('9 files ready to save')).toBeVisible({timeout:20000});
+});

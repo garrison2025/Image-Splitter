@@ -7,8 +7,9 @@ export async function decode(file,mobile){
   if(!file||file.size>50*1024*1024)throw Error('File is missing or exceeds 50 MiB');
   if(!['image/jpeg','image/png','image/webp','image/gif'].includes(file.type))throw Error('Choose PNG, JPEG, WebP or GIF');
   const {width,height}=imageHeader(new Uint8Array(await file.slice(0,1024*1024).arrayBuffer()),file.type);checkPixels(width,height,mobile);
-  const b=await createImageBitmap(file,{imageOrientation:'from-image'});
-  try{checkPixels(b.width,b.height,mobile);return b}catch(e){b.close();throw e}
+  let b=null;if(typeof createImageBitmap==='function'){try{b=await createImageBitmap(file,{imageOrientation:'from-image'})}catch{/* use native image decoder fallback */}}
+  if(b){try{checkPixels(b.width,b.height,mobile);return b}catch(e){b.close();throw e}}
+  const url=URL.createObjectURL(file);try{const image=new Image();await new Promise((resolve,reject)=>{image.onload=resolve;image.onerror=()=>reject(Error('Image could not be decoded'));image.src=url});checkPixels(image.naturalWidth,image.naturalHeight,mobile);const c=canvas(image.naturalWidth,image.naturalHeight);try{ctx(c).drawImage(image,0,0);return c}catch(e){release(c);throw e}}finally{URL.revokeObjectURL(url)}
 }
 export function region(img,t){
   const c=canvas(t.ow||t.w,t.oh||t.h),g=ctx(c);
@@ -26,23 +27,22 @@ export function editColor(img,s,mode){
   const c=canvas(img.width,img.height),g=ctx(c);g.drawImage(img,0,0);
   const data=g.getImageData(0,0,c.width,c.height),p=data.data,target=parseHex(s.key),replacement=parseHex(s.replacement);
   let clipping=0,alpha=false;
+  const exposure=Math.pow(2,s.exposure),contrast=1+s.contrast/100,saturation=1+s.saturation/100,theta=s.hue*Math.PI/180,co=Math.cos(theta),si=Math.sin(theta),feather=Math.max(1,s.feather);
   for(let i=0;i<p.length;i+=4){
     let r=p[i],g0=p[i+1],b=p[i+2],a=p[i+3];if(a<255)alpha=true;
     if(mode==='invert-image-colors'){r=255-r;g0=255-g0;b=255-b}
     if(mode==='green-screen-remover'||mode==='recolor-image'){
       const d=Math.hypot(r-target[0],g0-target[1],b-target[2]);
-      const k=1-clamp((d-s.tolerance)/Math.max(1,s.feather),0,1);
+      const k=1-clamp((d-s.tolerance)/feather,0,1);
       if(mode==='green-screen-remover'){a*=1-k;alpha||=a<255}
       else {r=r*(1-k)+replacement[0]*k;g0=g0*(1-k)+replacement[1]*k;b=b*(1-k)+replacement[2]*k}
     }
     if(mode==='brighten-image'||mode==='recolor-image'){
       const lum=(r*.2126+g0*.7152+b*.0722)/255;
       const off=s.shadows*(1-lum)**2+s.highlights*lum**2;
-      const f=x=>((x*Math.pow(2,s.exposure)+s.brightness+off)-128)*(1+s.contrast/100)+128;
-      r=f(r);g0=f(g0);b=f(b);
-      const l=.2126*r+.7152*g0+.0722*b,k=1+s.saturation/100;
-      r=l+(r-l)*k;g0=l+(g0-l)*k;b=l+(b-l)*k;
-      const t=s.hue*Math.PI/180,co=Math.cos(t),si=Math.sin(t);
+      r=((r*exposure+s.brightness+off)-128)*contrast+128;g0=((g0*exposure+s.brightness+off)-128)*contrast+128;b=((b*exposure+s.brightness+off)-128)*contrast+128;
+      const l=.2126*r+.7152*g0+.0722*b;
+      r=l+(r-l)*saturation;g0=l+(g0-l)*saturation;b=l+(b-l)*saturation;
       if(s.hue){const nr=(.213+.787*co-.213*si)*r+(.715-.715*co-.715*si)*g0+(.072-.072*co+.928*si)*b;const ng=(.213-.213*co+.143*si)*r+(.715+.285*co+.14*si)*g0+(.072-.072*co-.283*si)*b;const nb=(.213-.213*co-.787*si)*r+(.715-.715*co+.715*si)*g0+(.072+.928*co+.072*si)*b;r=nr;g0=ng;b=nb}
       if(r>255||g0>255||b>255)clipping++;
     }
