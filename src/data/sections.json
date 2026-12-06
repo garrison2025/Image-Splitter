@@ -57,7 +57,7 @@
   ],
   "banner-creation": [
     "Set the banner layout",
-    "Load an original gradient or solid background template, or open a local image. Choose one, three, six or nine tiles; adjust text, focus and image fit. Preview and export numbered tiles."
+    "Load an original gradient or solid background template, or open a local image. Choose one, three, six or nine tiles; adjust text, focus and image fit. Preview and export numbered tiles. Eight original backgrounds are included. Adjust the text color, size, position, rotation, outline and opacity; inspect seams before publishing."
   ],
   "paper-and-pages": [
     "Calculate sheets and size",
@@ -125,7 +125,7 @@
   ],
   "crop-selection": [
     "Set the crop rectangle",
-    "Choose a free or fixed rectangular aspect ratio, then enter exact coordinates and dimensions or drag the selection. The output uses the bounded original-pixel rectangle. To use the crop in a different composition, download the cropped file and open it in Overlay Images. This is rectangular photo cutting, not an automatic subject cutout or arbitrary shape cut-and-paste tool."
+    "Choose a free or fixed rectangular aspect ratio, then enter exact coordinates and dimensions or drag the selection. The output uses the bounded original-pixel rectangle. To use the crop in a different composition, download the cropped file and open it in Overlay Images. This is rectangular photo cutting, not an automatic subject cutout or arbitrary shape cut-and-paste tool. After cropping, rotate in 90-degree steps, mirror horizontally or vertically, or export a centered circular mask. PNG retains the transparent corners; JPEG fills them with the output background."
   ],
   "resize-dimensions": [
     "Resize in pixels or percent",
@@ -169,7 +169,7 @@
   ],
   "recortar-imagen": [
     "Elegir la zona de recorte",
-    "Selecciona una proporción libre o fija. Introduce las coordenadas X e Y y las dimensiones del recorte; también puedes mover el rectángulo o arrastrar sus esquinas. Revisa el resultado antes de descargar."
+    "Selecciona una proporción libre o fija. Introduce las coordenadas X e Y y las dimensiones del recorte; también puedes mover el rectángulo o arrastrar sus esquinas. Revisa el resultado antes de descargar. Después del recorte, gira en pasos de 90 grados, voltea o elige una máscara circular centrada. PNG conserva las esquinas transparentes."
   ],
   "cambiar-tamano": [
     "Redimensionar en píxeles o porcentaje",

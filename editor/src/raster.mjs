@@ -111,3 +111,7 @@ export async function encode(c,format='png',quality=.92,bg='#ffffff'){
 
 // Same font, anchor, rotation and max width as the exported text layer.
 export function textBounds(g,c,t){const size=t.textSize||Math.max(14,Math.round(c.width/18));g.save();try{g.font='bold '+size+'px system-ui';const width=Math.min(c.width*.9,g.measureText(t.text||'').width);return {cx:c.width*t.textX/100,cy:c.height*t.textY/100,w:Math.max(8,width+4),h:Math.max(8,size*1.2+4),theta:t.textRotation*Math.PI/180}}finally{g.restore()}}
+
+// Crop the source first; rotate and mirror only the cropped result, never the selection coordinates.
+export function cropOutputSize(rect,s){const circle=s.cropShape==='circle',w=circle?Math.min(rect.w,rect.h):rect.w,h=circle?w:rect.h;return s.cropTurn===90||s.cropTurn===270?{w:h,h:w}:{w,h}}
+export function cropAndOrient(img,rect,s){const circle=s.cropShape==='circle',turn=s.cropTurn||0;let {x,y,w,h}=rect;if(circle){const side=Math.min(w,h);x+=Math.floor((w-side)/2);y+=Math.floor((h-side)/2);w=h=side}if(!circle&&!turn&&!s.cropFlipX&&!s.cropFlipY)return region(img,rect);const size=cropOutputSize(rect,s),c=canvas(size.w,size.h),g=ctx(c);try{g.translate(c.width/2,c.height/2);if(circle){g.beginPath();g.arc(0,0,c.width/2,0,Math.PI*2);g.clip()}g.scale(s.cropFlipX?-1:1,s.cropFlipY?-1:1);g.rotate(turn*Math.PI/180);g.imageSmoothingEnabled=false;g.drawImage(img,x,y,w,h,-w/2,-h/2,w,h);return c}catch(e){release(c);throw e}}
