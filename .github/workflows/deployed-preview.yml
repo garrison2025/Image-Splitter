@@ -22,11 +22,15 @@ jobs:
           node-version: '24'
       - name: Check actual Cloudflare preview responses
         env:
-          EXPECTED_COMMIT: ${{ inputs.expected_commit || '' }}
+          EXPECTED_COMMIT: ${{ inputs.expected_commit || (github.event_name == 'push' && github.sha) || '' }}
         run: |
           set -o pipefail
           mkdir -p test-results
-          node scripts/check-deployed.mjs https://image-splitter-a39.pages.dev/ "$EXPECTED_COMMIT" 2>&1 | tee test-results/deployed-http.txt
+          for attempt in 1 2 3 4 5; do
+            if node scripts/check-deployed.mjs https://image-splitter-a39.pages.dev/ "$EXPECTED_COMMIT" 2>&1 | tee -a test-results/deployed-http.txt; then exit 0; fi
+            if [ "$attempt" -lt 5 ]; then sleep 15; fi
+          done
+          exit 1
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -7,3 +7,5 @@ export function moveQuad(points,index,p,w,h){const a=points.map(v=>[...v]);a[ind
 export function pointerImagePoint(clientX,clientY,r,w,h){const scale=Math.min(r.width/w,r.height/h),dw=w*scale,dh=h*scale;return[clamp((clientX-r.left-(r.width-dw)/2)/scale,0,w),clamp((clientY-r.top-(r.height-dh)/2)/scale,0,h)]}
 
 export function ratioCropFromPoints(a,b,w,h,ratio){const r=ratioParts(ratio);if(!r)return cropFromPoints(a,b,w,h);const x=clamp(Math.round(a[0]),0,w),y=clamp(Math.round(a[1]),0,h),sx=b[0]>=x?1:-1,sy=b[1]>=y?1:-1;const aw=sx>0?w-x:x,ah=sy>0?h-y:y;const desired=Math.min(Math.abs(b[0]-x)/r[0],Math.abs(b[1]-y)/r[1]);const size=ratioSize(desired*r[0],desired*r[1],ratio,aw,ah);if(!size)return null;return {cropX:sx>0?x:x-size[0],cropY:sy>0?y:y-size[1],cropW:size[0],cropH:size[1]}}
+
+export function moveCropRect(rect,dx,dy,w,h){return {cropX:clamp(Math.round(rect.x+dx),0,w-rect.w),cropY:clamp(Math.round(rect.y+dy),0,h-rect.h),cropW:rect.w,cropH:rect.h}}
