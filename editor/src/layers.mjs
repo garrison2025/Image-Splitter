@@ -26,3 +26,9 @@ export function removeStackText(s,count,index){return stackOrder(s,count).flatMa
 
 export function textMove(t,dx,dy,w,h){return {...t,textX:bounded(t.textX+100*dx/w,50,0,100),textY:bounded(t.textY+100*dy/h,50,0,100)}}
 export function boxContains(b,x,y,padding=0){const dx=x-b.cx,dy=y-b.cy,c=Math.cos(b.theta),s=Math.sin(b.theta);return Math.abs(dx*c+dy*s)<=b.w/2+padding&&Math.abs(-dx*s+dy*c)<=b.h/2+padding}
+
+// Bounds of rotated content in canvas coordinates, used for alignment, snapping and equal gaps.
+export function axisBounds(b,axis){const c=Math.abs(Math.cos(b.theta||0)),s=Math.abs(Math.sin(b.theta||0)),half=axis==='x'?(b.w*c+b.h*s)/2:(b.w*s+b.h*c)/2,center=axis==='x'?b.cx:b.cy;return {min:center-half,max:center+half,center,half}}
+export function alignmentDelta(box,w,h,kind){const axis=['left','center-x','right'].includes(kind)?'x':'y',n=axis==='x'?w:h,b=axisBounds(box,axis),delta=kind==='left'||kind==='top'?-b.min:kind==='right'||kind==='bottom'?n-b.max:n/2-b.center;return axis==='x'?[delta,0]:[0,delta]}
+export function snapBox(box,w,h,tolerance){const shift=(axis,n)=>{const b=axisBounds(box,axis),candidates=[-b.min,n-b.max,n/2-b.center].sort((a,b)=>Math.abs(a)-Math.abs(b));return Math.abs(candidates[0])<=tolerance?candidates[0]:0};return [shift('x',w),shift('y',h)]}
+export function distributeBoxes(items,axis){if(items.length<3)return [];const sorted=items.map(item=>({...item,b:axisBounds(item.box,axis)})).sort((a,b)=>a.b.center-b.b.center);const first=sorted[0],last=sorted.at(-1),available=last.b.max-first.b.min-sorted.reduce((n,i)=>n+i.b.half*2,0),gap=available/(sorted.length-1);if(gap<0)return [];let cursor=first.b.max+gap;return sorted.slice(1,-1).map(i=>{const delta=cursor-i.b.min;cursor+=i.b.half*2+gap;return {key:i.key,dx:axis==='x'?delta:0,dy:axis==='y'?delta:0}})}
