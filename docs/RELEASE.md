@@ -42,3 +42,5 @@ Main and editor now share one origin, with editor at /editor/ packaged into dist
 - Additional touch and verification: two-pointer pinch zoom, nonpassive Ctrl/Cmd-wheel handling (does not zoom the browser), viewport reset clears gesture state, layer export test compares actual decoded RGBA pixels when hidden/shown, and all 32 tool routes have an icon asset check. No claim of real iOS/Android device testing or fullscreen support on every browser.
 
 - CI a24b8c88 / 47588057693 passed. Direct overlay layer positioning, rotated hit-testing, selection outline (preview only), thumbnail list, keyboard nudge, reorder controls, main-site theme toggle/sync, and Escape fallback implemented. Added numerical and Chromium tests; real touch-device and visual QA still required.
+
+- Preserved full numeric position precision for one-pixel keyboard nudges (rounded only the displayed number), cleaned gesture state on lost pointer capture, and added large-source precision regression coverage.

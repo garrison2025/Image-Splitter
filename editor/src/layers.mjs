@@ -11,4 +11,4 @@ export function layerContains(base,im,rule,x,y){
  const b=layerBounds(base,im,rule),dx=x-b.cx,dy=y-b.cy,c=Math.cos(b.theta),s=Math.sin(b.theta);
  return Math.abs(dx*c+dy*s)<=b.w/2&&Math.abs(-dx*s+dy*c)<=b.h/2;
 }
-export function layerMove(rule,dx,dy,w,h){return {...rule,x:Math.round(Math.max(-100,Math.min(200,rule.x+100*dx/w))*10)/10,y:Math.round(Math.max(-100,Math.min(200,rule.y+100*dy/h))*10)/10}}
+export function layerMove(rule,dx,dy,w,h){return {...rule,x:Math.max(-100,Math.min(200,rule.x+100*dx/w)),y:Math.max(-100,Math.min(200,rule.y+100*dy/h))}}
