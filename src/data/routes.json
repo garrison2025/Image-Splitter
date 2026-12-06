@@ -49,7 +49,18 @@
     "workflow": [
       "Set rows and columns or choose fixed-pixel cuts. Drag guides with optional 10-pixel snapping, or enter exact pixels or percentages and lock each guide.",
       "Review the numbered pieces, select the ones you need, then generate PNG, JPEG or WebP files or prepare a ZIP."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 9900,
+      "kd": 23,
+      "cpcUSD": 1.17,
+      "priority": "S",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/split-image-in-2/",
@@ -92,7 +103,18 @@
     "workflow": [
       "Choose 1 row and 2 columns for left/right halves, or 2 rows and 1 column for top/bottom.",
       "Keep the dividing guide at the middle for equal halves; review odd-pixel dimensions before exporting."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 480,
+      "kd": 7,
+      "cpcUSD": 0.43,
+      "priority": "A",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/split-image-in-3/",
@@ -139,7 +161,18 @@
     "workflow": [
       "Choose 1 × 3 for three side-by-side panels, or 3 × 1 for stacked panels.",
       "Adjust both guides for unequal panels; generate numbered pieces and prepare a ZIP if needed."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 320,
+      "kd": 29,
+      "cpcUSD": 1.72,
+      "priority": "A",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/split-image-in-4/",
@@ -182,7 +215,18 @@
     "workflow": [
       "Choose 2 × 2 for four quadrants, 1 × 4 for strips or 4 × 1 for stacked sections.",
       "Check the four numbered rectangles and export in row-major order."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 110,
+      "kd": 28,
+      "cpcUSD": 0,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/split-image-in-9/",
@@ -190,7 +234,7 @@
     "title": "Split Image into 9 – Free 3×3 Photo Grid Splitter",
     "h1": "Split Image into 9",
     "description": "Create nine image tiles from a single picture. Export a 3 × 3 grid in order and use the Instagram tool for profile-specific previews.",
-    "primary": "",
+    "primary": "split image into 9",
     "example": "Split a 900 × 900 image into nine 300 × 300 tiles; preview row-major order.",
     "headings": [
       "Split a photo into nine pieces",
@@ -225,6 +269,18 @@
     "workflow": [
       "Choose 3 rows and 3 columns to keep all source pixels in nine rectangles.",
       "Check tile dimensions; use the Instagram grid tool instead if a fixed social-media canvas is needed."
+    ],
+    "primaryEvidence": {
+      "status": "EDITORIAL_UNVERIFIED",
+      "market": null,
+      "volume": null,
+      "kd": null,
+      "cpcUSD": null,
+      "priority": "B"
+    },
+    "indexPolicy": "REVIEW_INDEPENDENT_VALUE_AFTER_QA",
+    "extraSections": [
+      "nine-tile-example"
     ]
   },
   {
@@ -268,7 +324,18 @@
     "workflow": [
       "Select Fixed pixels; for a tall screenshot set tile width to the image width and enter the desired section height.",
       "Choose Keep to retain the final shorter section, Pad to extend it, or Discard only if you intend to omit it."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 40,
+      "kd": 29,
+      "cpcUSD": 0,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "REVIEW_INDEPENDENT_VALUE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/instagram-grid-maker/",
@@ -317,7 +384,18 @@
     "workflow": [
       "Set rows, columns and custom tile dimensions, then choose Crop or Pad and adjust the focal point. Choose a 1080-pixel-wide photo shortcut or custom dimensions.",
       "Review the profile mockup, existing-post placeholders, thumbnail crop and animated posting order; verify actual account cropping before posting."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 3600,
+      "kd": 32,
+      "cpcUSD": 1.11,
+      "priority": "A",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/instagram-carousel-splitter/",
@@ -365,7 +443,18 @@
     "workflow": [
       "Set one row and the desired column count, panel width and height. Choose a 1080-pixel-wide photo shortcut or custom dimensions.",
       "Open Carousel preview to inspect seams, then export slides in reading order. The tool does not publish them."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 480,
+      "kd": 10,
+      "cpcUSD": 1.71,
+      "priority": "S",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/tiktok-banner-maker/",
@@ -409,7 +498,18 @@
     "workflow": [
       "Load an original gradient or solid background template, or open your photo. Choose 1, 3, 6 or 9 tiles and add optional text.",
       "Play the local posting-order simulation, inspect crops and export numbered tiles with ZIP instructions. Custom dimensions are not official TikTok specifications."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 880,
+      "kd": 8,
+      "cpcUSD": 9.35,
+      "priority": "S",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/split-image-for-printing/",
@@ -453,7 +553,18 @@
     "workflow": [
       "Set the physical poster dimensions, paper size, margins and overlap; inspect page count and effective DPI.",
       "Generate the PDF and print at actual size (100%). Test a sheet before printing the full poster."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 170,
+      "kd": 22,
+      "cpcUSD": 1.62,
+      "priority": "A",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/gif-splitter/",
@@ -497,7 +608,18 @@
     "workflow": [
       "Open an animated GIF, select the first and last frame or a time range, and choose frame or animated tile output.",
       "Check delays, loop settings and transparency before generating. GIF palette quantization can alter colors."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 1300,
+      "kd": 12,
+      "cpcUSD": 0,
+      "priority": "A",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/merge-images/",
@@ -541,7 +663,18 @@
     "workflow": [
       "Import photos, choose a layout and keep original sizes or match width or height.",
       "Reorder the source files and review the combined canvas before exporting one image."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 9900,
+      "kd": 57,
+      "cpcUSD": 1.42,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/image-size-checker/",
@@ -584,7 +717,18 @@
     "workflow": [
       "Open a supported local image and read decoded and encoded dimensions, aspect ratio, bytes and transparency.",
       "Check EXIF orientation and recorded DPI if present, then export the JSON report. Pixel dimensions alone do not determine physical size."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 1300,
+      "kd": 29,
+      "cpcUSD": 0.62,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/recolor-image/",
@@ -628,7 +772,18 @@
     "workflow": [
       "Choose a source color or sample the original image directly, then adjust replacement, tolerance and feathering.",
       "Compare the preview with the original and export PNG when transparency matters."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 590,
+      "kd": 28,
+      "cpcUSD": 1.75,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/invert-image-colors/",
@@ -667,7 +822,18 @@
     "workflow": [
       "Open an image and inspect the inverted RGB result using the original/result comparison.",
       "Generate PNG for lossless channel inversion; JPEG compression may prevent an exact round trip."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 12100,
+      "kd": 32,
+      "cpcUSD": 2.56,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/green-screen-remover/",
@@ -707,7 +873,18 @@
     "workflow": [
       "Choose or sample the background color, adjust tolerance and feathering, then optionally reduce residual green spill.",
       "Export PNG to retain alpha. This is color keying, not automatic subject recognition."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 3600,
+      "kd": 23,
+      "cpcUSD": 1.3,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/square-image/",
@@ -750,7 +927,18 @@
     "workflow": [
       "Enter the desired square width, then choose Crop or Pad and set the focal point.",
       "Preview the square result; padding preserves the entire image while cropping may remove edges."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 260,
+      "kd": 17,
+      "cpcUSD": 0.61,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/aspect-ratio-changer/",
@@ -793,7 +981,18 @@
     "workflow": [
       "Choose a common ratio button or enter custom target width and height.",
       "Choose Crop to fill the canvas or Pad to retain the entire picture without stretching."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 260,
+      "kd": 16,
+      "cpcUSD": 0.81,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/discord-banner-size/",
@@ -837,7 +1036,18 @@
     "workflow": [
       "Choose Server banner (960 × 540), User profile (680 × 240), Per-server profile (600 × 240) or enter custom dimensions.",
       "Crop or pad and adjust focus. Export PNG/JPEG, then check the upload requirements and file size."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 6600,
+      "kd": 12,
+      "cpcUSD": 0,
+      "priority": "A",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/crop-image/",
@@ -880,7 +1090,17 @@
     "workflow": [
       "Drag a rectangle or its corner handles; enter X, Y, width and height for exact original-pixel boundaries.",
       "Choose Free or a fixed aspect ratio, preview the result and export."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "EDITORIAL_UNVERIFIED",
+      "market": null,
+      "volume": null,
+      "kd": null,
+      "cpcUSD": null,
+      "priority": "B"
+    },
+    "indexPolicy": "REVIEW_INDEPENDENT_VALUE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/image-resizer/",
@@ -924,7 +1144,17 @@
     "workflow": [
       "Choose Pixels or Percentage. Preserve aspect ratio unless independent width and height are intended.",
       "Inspect output dimensions, generate files and check each result; enlargement cannot restore missing detail."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "EDITORIAL_UNVERIFIED",
+      "market": null,
+      "volume": null,
+      "kd": null,
+      "cpcUSD": null,
+      "priority": "B"
+    },
+    "indexPolicy": "REVIEW_INDEPENDENT_VALUE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/perspective-crop/",
@@ -964,7 +1194,18 @@
     "workflow": [
       "Drag all four corners to the planar subject in a convex arrangement and enter output width and height.",
       "Preview the rectified result and export. This transforms visible pixels, not hidden content."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 90,
+      "kd": 5,
+      "cpcUSD": 0,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/brighten-image/",
@@ -1003,7 +1244,18 @@
     "workflow": [
       "Adjust brightness, exposure, shadows and contrast, then drag the before/after slider.",
       "Review the edited-image luminance histogram and highlight clipping estimate, then export at source resolution."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 720,
+      "kd": 10,
+      "cpcUSD": 1.37,
+      "priority": "A",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/overlay-images/",
@@ -1047,7 +1299,18 @@
     "workflow": [
       "Import a base and overlays, select a layer, and adjust its position, opacity, rotation, scale or blend mode.",
       "Drag the selected layer or use exact controls, reorder or hide it, then generate the composition."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 140,
+      "kd": 4,
+      "cpcUSD": 1.36,
+      "priority": "A",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/split-screen-photo/",
@@ -1091,7 +1354,18 @@
     "workflow": [
       "Open two photos, choose a horizontal or vertical layout, set dimensions and drag the divider on the canvas or use the slider.",
       "Adjust each focal point and optional labels, then export one comparison image."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 170,
+      "kd": 25,
+      "cpcUSD": 0.75,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/es/",
@@ -1134,7 +1408,18 @@
     "workflow": [
       "Elige filas y columnas o cortes por píxeles. Mueve las guías, ajusta píxeles o porcentajes y bloquea las líneas individuales.",
       "Revisa las piezas numeradas, selecciona las necesarias y genera archivos o un ZIP."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 2400,
+      "kd": 21,
+      "cpcUSD": 0,
+      "priority": "A",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/es/split-image-in-4/",
@@ -1173,7 +1458,18 @@
     "workflow": [
       "Elige 2 × 2 para cuatro cuadrantes, 1 × 4 para franjas o 4 × 1 para secciones apiladas.",
       "Comprueba las dimensiones y descarga las piezas numeradas por filas."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 210,
+      "kd": 14,
+      "cpcUSD": 0,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/es/split-image-for-printing/",
@@ -1217,7 +1513,18 @@
     "workflow": [
       "Configura el tamaño físico del póster, el papel, los márgenes y el solapamiento.",
       "Genera el PDF e imprime al 100 %; prueba una hoja antes de imprimir el póster completo."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 320,
+      "kd": 16,
+      "cpcUSD": 0,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/es/merge-images/",
@@ -1261,7 +1568,18 @@
     "workflow": [
       "Importa varias fotos, elige un diseño y conserva los tamaños originales o iguala ancho o altura.",
       "Ordena los archivos, ajusta separación y alineación y genera una sola imagen."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 1300,
+      "kd": 40,
+      "cpcUSD": 1.29,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/es/crop-image/",
@@ -1304,7 +1622,18 @@
     "workflow": [
       "Arrastra el rectángulo o sus esquinas; introduce X, Y, ancho y alto para un recorte exacto.",
       "Elige una proporción fija o libre; previsualiza y exporta el recorte."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 2900,
+      "kd": 29,
+      "cpcUSD": 1.11,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/es/image-resizer/",
@@ -1348,7 +1677,18 @@
     "workflow": [
       "Elige píxeles o porcentaje y conserva la proporción si no quieres deformar la imagen.",
       "Comprueba las dimensiones de salida y genera los archivos; ampliar no recupera detalles perdidos."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 140,
+      "kd": 11,
+      "cpcUSD": 0.72,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   },
   {
     "route": "/es/aspect-ratio-changer/",
@@ -1391,6 +1731,17 @@
     "workflow": [
       "Elige una proporción común o introduce el ancho y alto de destino.",
       "Elige recortar para llenar el lienzo o rellenar para conservar toda la imagen sin estirarla."
-    ]
+    ],
+    "primaryEvidence": {
+      "status": "OBSERVED_US",
+      "market": "US",
+      "volume": 210,
+      "kd": 24,
+      "cpcUSD": 0,
+      "priority": "B",
+      "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
+    },
+    "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
+    "extraSections": []
   }
 ]

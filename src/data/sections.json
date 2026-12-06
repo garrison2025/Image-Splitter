@@ -93,7 +93,7 @@
   ],
   "color-replacement": [
     "Replace a selected color",
-    "Choose the source color and replacement, then adjust tolerance and feather. The preview shows how nearby colors are affected."
+    "Choose the source color manually or sample a pixel from the image, choose a replacement, and adjust tolerance and feathering. Preview the affected colors."
   ],
   "hue-adjustment": [
     "Adjust hue and saturation",
@@ -105,11 +105,11 @@
   ],
   "chroma-key": [
     "Remove a keyed background",
-    "Choose a key color and adjust tolerance and feather to make matching pixels transparent. This is color-based keying, not semantic AI background removal."
+    "Choose or sample a key color, then adjust tolerance, feathering and green spill reduction. Export PNG to retain transparency. This is color-based keying, not semantic AI segmentation."
   ],
   "square-fit-fill": [
     "Fit a square canvas",
-    "Set the output side length. Crop to fill or pad the image, adjusting the focal point and background instead of stretching the source."
+    "Set the output side length and choose Crop or Pad. Adjust focus or use a solid, transparent or blurred padding background. Choose PNG to retain transparency."
   ],
   "aspect-ratio": [
     "Set a custom aspect ratio",
@@ -149,7 +149,7 @@
   ],
   "split-screen-layout": [
     "Compare two pictures",
-    "Use two images, select horizontal or vertical orientation, adjust the divider and independent focal positions, and optionally add labels."
+    "Open two images, select horizontal or vertical orientation, adjust the divider on the canvas or with the slider, set independent focal positions and optionally add labels."
   ],
   "dividir-cuadricula": [
     "Dividir en una cuadrícula",
@@ -165,11 +165,11 @@
   ],
   "unir-imagenes": [
     "Elegir la disposición",
-    "Ordena los archivos, selecciona una disposición horizontal, vertical o en cuadrícula y ajusta la separación y el fondo."
+    "Ordena los archivos, selecciona una disposición horizontal, vertical o en cuadrícula, y conserva el tamaño original o iguala el ancho o la altura. Ajusta la separación, el fondo y la alineación."
   ],
   "recortar-imagen": [
     "Elegir la zona de recorte",
-    "Introduce las coordenadas X e Y y las dimensiones del recorte. Revisa el resultado antes de descargar."
+    "Selecciona una proporción libre o fija. Introduce las coordenadas X e Y y las dimensiones del recorte; también puedes mover el rectángulo o arrastrar sus esquinas. Revisa el resultado antes de descargar."
   ],
   "cambiar-tamano": [
     "Redimensionar en píxeles o porcentaje",
@@ -178,5 +178,9 @@
   "cambiar-proporcion": [
     "Elegir la proporción",
     "Introduce el ancho y el alto del lienzo. Selecciona recorte o relleno y ajusta el punto focal."
+  ],
+  "nine-tile-example": [
+    "Create nine original-pixel tiles",
+    "Choose 3 × 3. Integer boundaries are floor(i × width / 3) and floor(j × height / 3), so odd dimensions may differ by one pixel without losing edge pixels. Export PNG pieces numbered in row order; reassemble them at their original offsets. This tool does not resize to social-media dimensions."
   ]
 }

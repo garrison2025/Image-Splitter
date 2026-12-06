@@ -1,0 +1,13 @@
+{
+  "version": "V1.3",
+  "source": "User-supplied Image_Splitter_关键词部署矩阵_V1.3.csv",
+  "originalCsvSha256": "dd039a59d8f08fdea89f49cd65cb0c34062de1fae3f99d3f1bfdf8b4588f431d",
+  "mappingSha256": "5054834cbd8f05d2f132ae4a03dc2a6be3b52974df1568840e8990028cc07f6f",
+  "mappingSerialization": "Sort keyword<TAB>route<TAB>section_id<TAB>acceptance_id rows; join LF, no final LF, UTF-8. Only TARGET and SUPPORT.",
+  "sourceCount": 444,
+  "target": 267,
+  "support": 59,
+  "excluded": 118,
+  "editorialPrimaryCount": 3,
+  "observedPrimaryCount": 29
+}

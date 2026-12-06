@@ -1,0 +1,10 @@
+{
+  "paper-and-pages": [
+    "Calcular hojas y tamaño",
+    "Configura el tamaño del papel, las dimensiones físicas del póster, el margen y el solapamiento. El editor calcula la cuadrícula de hojas según el área imprimible y el avance."
+  ],
+  "poster-assembly": [
+    "Montar las piezas impresas",
+    "Sigue las etiquetas de fila y columna y alinea las zonas superpuestas. Los márgenes de la impresora pueden afectar la colocación; prueba una hoja antes de imprimir el póster completo."
+  ]
+}

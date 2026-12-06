@@ -4,19 +4,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://imageslicekit.com/",
-      "https://www.myimagesplitter.com/tool/"
+      "https://www.myimagesplitter.com/tool/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -34,19 +35,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://imageslicekit.com/",
-      "https://www.myimagesplitter.com/tool/"
+      "https://www.myimagesplitter.com/tool/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -64,19 +66,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://docsmall.com/en/split-image-into-3",
-      "https://www.piknova.com/tools/image-splitter"
+      "https://www.piknova.com/tools/image-splitter",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -94,19 +97,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://www.image-splitter.com/split-image-into-equal-parts/",
-      "https://imageslicekit.com/"
+      "https://imageslicekit.com/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -124,20 +128,21 @@
     "priority": "focused-review",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Preliminary search intent comparison recorded; Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://docsmall.com/en/split-image-into-9",
       "https://pimg.me/split-image-into-9",
-      "https://splitimage.cc/split-image-in-9/"
+      "https://splitimage.cc/split-image-in-9/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Independent original-pixel 3×3 task, no observed primary metric; added dedicated algorithm section."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -156,19 +161,20 @@
     "priority": "focused-review",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Preliminary search intent comparison recorded; Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://qilingtools.com/en/image/split",
-      "https://tools.pixpix.com/split-image/"
+      "https://tools.pixpix.com/split-image/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -186,19 +192,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://www.thousandtools.com/image-splitter/",
-      "https://stunna-app.com/instagram-grid-maker"
+      "https://stunna-app.com/instagram-grid-maker",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -224,19 +231,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://mirrormypost.com/tools/instagram-carousel-splitter",
-      "https://madegooddesigns.com/tools/image-splitter/"
+      "https://madegooddesigns.com/tools/image-splitter/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -262,19 +270,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://imageslicekit.com/",
-      "https://www.splitimg.com/es"
+      "https://www.splitimg.com/es",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -292,19 +301,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://posterazor.org/online/",
-      "https://jernejletica.com/tools/print-poster-on-multiple-pages/"
+      "https://jernejletica.com/tools/print-poster-on-multiple-pages/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -322,19 +332,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://imageonline.io/split-gif/",
-      "https://gifclear.com/gif-splitter"
+      "https://gifclear.com/gif-splitter",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -352,19 +363,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://www.uutools.net/en/image-tools/image-merger",
-      "https://mergeimages.querygame.com/"
+      "https://mergeimages.querygame.com/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -382,19 +394,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://theresize.com/image-dimensions-checker/",
-      "https://www.imgtools.in/image-dimensions-checker/"
+      "https://www.imgtools.in/image-dimensions-checker/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -412,19 +425,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://image2layers.org/recolor-image",
-      "https://formatter.org/replace-image-color"
+      "https://formatter.org/replace-image-color",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -442,19 +456,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://ezgif.com/invert-colors",
-      "https://alphaize.com/invert-image"
+      "https://alphaize.com/invert-image",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -472,19 +487,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://fileoraa.com/green-screen-remover/",
-      "https://cinepixel.ai/image/remove-green-screen"
+      "https://cinepixel.ai/image/remove-green-screen",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -502,19 +518,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://square-image.org/",
-      "https://squareimage.dev/"
+      "https://squareimage.dev/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -532,19 +549,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://splitimage.im/aspect-ratio-changer/",
-      "https://exifpixel.com/image-aspect-ratio-changer/"
+      "https://exifpixel.com/image-aspect-ratio-changer/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -562,19 +580,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://fromflow.dev/tools/discord-banner-resizer/",
-      "https://discordtools.de/en/avatar-tool"
+      "https://discordtools.de/en/avatar-tool",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -601,20 +620,21 @@
     "priority": "focused-review",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Preliminary search intent comparison recorded; Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://www.maazzindani.com/tools/crop-image/",
       "https://pixquartz.com/crop-image",
-      "https://nconverter.com/image-tools/crop-image"
+      "https://nconverter.com/image-tools/crop-image",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -633,20 +653,21 @@
     "priority": "focused-review",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Preliminary search intent comparison recorded; Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://snappa.com/tools/image-resizer",
       "https://www.tabutils.com/tools/image-resizer",
-      "https://www.tooldash.dev/tool/image-resizer"
+      "https://www.tooldash.dev/tool/image-resizer",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -665,19 +686,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://perspectivegrids.com/tools/perspective-crop/",
-      "https://imageonline.io/perspective-crop/"
+      "https://imageonline.io/perspective-crop/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -695,19 +717,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://underlock.app/tools/brighten-image/",
-      "https://brighten.video/brighten-image"
+      "https://brighten.video/brighten-image",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -725,19 +748,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://www.imageonlinetools.com/overlay-images",
-      "https://www.adobe.com/products/photoshop/overlay-images.html"
+      "https://www.adobe.com/products/photoshop/overlay-images.html",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -755,19 +779,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://www.cameratale.com/tools/before-after/",
-      "https://www.makebeforeafter.com/"
+      "https://www.makebeforeafter.com/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -785,19 +810,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://split-image.im/es/",
-      "https://imageslicekit.com/es/"
+      "https://imageslicekit.com/es/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -815,19 +841,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://docsmall.com/es/split-image-into-4",
-      "https://www.splitimg.com/es/split-image-into-4"
+      "https://www.splitimg.com/es/split-image-into-4",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -845,19 +872,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://imagesizetools.com/es/a4-poster-splitter",
-      "https://splitanimage.com/es/split-image-for-printing/"
+      "https://splitanimage.com/es/split-image-for-printing/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Localized shared paper and assembly sections, preserving source anchor IDs."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -875,19 +903,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://donustur.net/es/unir-imagenes",
-      "https://necsal.es/unir-imagenes/"
+      "https://necsal.es/unir-imagenes/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -905,19 +934,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://hemendonustur.com/es/recortar-imagen",
-      "https://utilidad.org/recortar-imagen/"
+      "https://utilidad.org/recortar-imagen/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -935,19 +965,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://hemendonustur.com/es/redimensionar-imagen",
-      "https://imagenow.net/es/redimensionar-imagen"
+      "https://imagenow.net/es/redimensionar-imagen",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",
@@ -965,19 +996,20 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
+    "reason": "Repository content and browser regression evidence recorded; final US SERP intent, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
       "https://splitimage.im/es/aspect-ratio-changer/",
-      "https://www.myimagesplitter.com/es/cambiar-relacion-de-aspecto-imagen/"
+      "https://www.myimagesplitter.com/es/cambiar-relacion-de-aspecto-imagen/",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47605348773"
     ],
     "editorialReview": {
       "date": "2026-12-06",
-      "scope": "Repository content and tested features only",
+      "scope": "Static content and source mapping review; latest 77 Chromium route/functional regressions and 8 cross-engine smoke tests",
       "status": "revised",
-      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+      "notes": "Primary phrase evidence and content checked; corrected feature descriptions where relevant. Not an independent country-specific SERP measurement."
     },
     "searchEvidence": {
       "date": "2026-12-06",

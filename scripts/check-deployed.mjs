@@ -17,4 +17,8 @@ for(const path of ['/', '/es/', '/split-image-for-printing/', '/editor/']){
 }
 for(const path of ['/brand/slice-v2.svg','/brand/favicon-32-v2.png','/favicon.ico','/site.webmanifest']){const res=await get(path);assert((await res.arrayBuffer()).byteLength>0,path+' empty');results.push({path,status:res.status})}
 if(base.hostname.endsWith('.pages.dev')){const res=await fetch(new URL('/robots.txt',origin),{signal:AbortSignal.timeout(15000)});assert.equal(res.status,200);assert(!(await res.text()).includes('Sitemap:'));for(const r of routes){const page=await get(r.route);assert.match(page.headers.get('x-robots-tag')||'',/noindex/);const html=await page.text();assert.match(html,/content="noindex,follow"/);checkIdentity(html,r.route)}}
-console.table(results);console.log('Remote HTTP and asset checks passed; not visual or ad-isolation verification');
+if(base.hostname.endsWith('.pages.dev')){
+ for(const [from,to] of [['/image-splitter/','/'],['/split-image/','/'],['/split-image-to-pdf/','/split-image-for-printing/'],['/es/split-image-to-pdf/','/es/split-image-for-printing/'],['/tiktok-banner-splitter/','/tiktok-banner-maker/']]){const res=await fetch(new URL(from,origin),{redirect:'manual',signal:AbortSignal.timeout(15000)});assert.equal(res.status,301,from+' alias status');assert.equal(new URL(res.headers.get('location'),origin).href,new URL(to,origin).href,from+' alias target')}
+ const missing=await fetch(new URL('/__slice_nonexistent_release_probe__/',origin),{redirect:'manual',signal:AbortSignal.timeout(15000)});assert.equal(missing.status,404,'Unknown route must return real 404');assert.match(await missing.text(),/noindex/);
+}
+console.table(results);console.log('Remote HTTP, redirect, 404 and asset checks passed; not visual or ad-isolation verification');
