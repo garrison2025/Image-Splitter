@@ -25,4 +25,4 @@ export function remapStackImages(s,order,oldCount){return stackOrder(s,oldCount)
 export function removeStackText(s,count,index){return stackOrder(s,count).flatMap(key=>{if(key[0]!=='t')return [key];const n=Number(key.slice(1));return n===index?[]:['t'+(n>index?n-1:n)]})}
 
 export function textMove(t,dx,dy,w,h){return {...t,textX:bounded(t.textX+100*dx/w,50,0,100),textY:bounded(t.textY+100*dy/h,50,0,100)}}
-export function boxContains(b,x,y){const dx=x-b.cx,dy=y-b.cy,c=Math.cos(b.theta),s=Math.sin(b.theta);return Math.abs(dx*c+dy*s)<=b.w/2&&Math.abs(-dx*s+dy*c)<=b.h/2}
+export function boxContains(b,x,y,padding=0){const dx=x-b.cx,dy=y-b.cy,c=Math.cos(b.theta),s=Math.sin(b.theta);return Math.abs(dx*c+dy*s)<=b.w/2+padding&&Math.abs(-dx*s+dy*c)<=b.h/2+padding}
