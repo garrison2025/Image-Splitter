@@ -6,26 +6,38 @@ on:
         description: 'Optional full deployed commit SHA (empty = check current deployed version)'
         required: false
         type: string
-  push:
+  workflow_run:
+    workflows: ['Build and verify image workspace']
+    types: [completed]
     branches: [main]
-    paths: ['.github/workflows/deployed-preview.yml', 'scripts/check-deployed.mjs']
 permissions:
   contents: read
 jobs:
   preview-http:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event != 'pull_request')
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
       - name: Check actual Cloudflare preview responses
         env:
-          EXPECTED_COMMIT: ${{ inputs.expected_commit || (github.event_name == 'push' && github.sha) || '' }}
+          EXPECTED_COMMIT: ${{ inputs.expected_commit || github.event.workflow_run.head_sha || '' }}
+          EVENT: ${{ github.event_name }}
         run: |
           set -o pipefail
           mkdir -p test-results
+          if [ "$EVENT" = "workflow_run" ]; then
+            current=$(git ls-remote origin refs/heads/main | cut -f1)
+            if [ "$current" != "$EXPECTED_COMMIT" ]; then
+              echo "Superseded build: $EXPECTED_COMMIT; current main: $current. No deployment claim." | tee test-results/deployed-http.txt
+              exit 0
+            fi
+          fi
           for attempt in 1 2 3 4 5 6 7 8 9 10; do
             if node scripts/check-deployed.mjs https://image-splitter-a39.pages.dev/ "$EXPECTED_COMMIT" 2>&1 | tee -a test-results/deployed-http.txt; then exit 0; fi
             if [ "$attempt" -lt 10 ]; then sleep 15; fi

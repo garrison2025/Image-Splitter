@@ -119,13 +119,16 @@ test('site theme syncs across workspace and localized routes without horizontal 
 });
 
 test('all 32 product pages fit the four required viewport widths',async({page})=>{
- test.setTimeout(180000);
+ test.setTimeout(240000);
+ await page.addInitScript(()=>{if(window.top===window)localStorage.setItem('slice-theme',innerWidth===390?'dark':'light')});
  const failures=[];for(const width of [320,390,768,1440]){
   await page.setViewportSize({width,height:900});for(const r of routes){
    await page.goto(r.route);await expect(page.locator('.editor-shell')).toHaveAttribute('data-editor-state','ready');
    const main=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth-innerWidth,offenders:[...document.querySelectorAll('body *')].filter(e=>{const a=e.getBoundingClientRect();return a.width&&a.right>innerWidth+2&&getComputedStyle(e).position!=='fixed'}).slice(0,5).map(e=>e.tagName+'.'+String(e.className).slice(0,70))}));
    const editor=await page.frameLocator('iframe').locator('.app').evaluate(e=>({overflow:document.documentElement.scrollWidth-innerWidth,appWidth:e.scrollWidth,viewport:innerWidth}));
    if(main.overflow>2||editor.overflow>2||editor.appWidth>editor.viewport+2)failures.push({route:r.route,width,main,editor});
+   await expect(page.locator('.page-jump a')).toHaveCount(5);await expect(page.locator('html')).toHaveAttribute('data-theme',width===390?'dark':'light');
+   if(width===390||width===1440){const slug=r.route.replace(/^\/|\/$/g,'').replaceAll('/','-')||'home';await page.screenshot({path:'test-results/route-visuals/'+slug+'-'+width+'.png',animations:'disabled'})}
   }
  }expect(failures,JSON.stringify(failures,null,2)).toEqual([]);
 });
@@ -152,3 +155,5 @@ test('output groups stay readable and ZIP action is reachable',async({page})=>{
 });
 
 test('undo and redo restore applied edit chain and tool',async({page})=>{await page.goto('/crop-image/');const ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Try an original sample'}).click();await expect(ed.getByText('1200 × 900 px',{exact:true})).toBeVisible();await ed.getByLabel('Width (0 = all)',{exact:true}).fill('600');await ed.getByLabel('Height (0 = all)',{exact:true}).fill('300');await ed.getByRole('button',{name:'Apply & continue to splitter'}).click();await expect(ed.getByText('600 × 300 px · 9 pieces')).toBeVisible();await ed.getByRole('button',{name:'Undo',exact:true}).click();await expect(ed.getByLabel('Width (0 = all)',{exact:true})).toHaveValue('600');await expect(ed.getByText('600 × 300 px',{exact:true})).toBeVisible();await ed.getByRole('button',{name:'Redo',exact:true}).click();await expect(ed.getByText('600 × 300 px · 9 pieces')).toBeVisible()});
+
+test('poster export runs in worker and fallback preserves real page geometry',async({browser})=>{const run=async fallback=>{const page=await browser.newPage();try{await page.addInitScript(f=>{window.__posterWorker=0;if(f){Object.defineProperty(window,'Worker',{value:undefined,configurable:true});return}const original=Worker.prototype.postMessage;Worker.prototype.postMessage=function(m,...args){if(m.operation==='poster')window.__posterWorker++;return original.call(this,m,...args)}},fallback);await page.goto('/split-image-for-printing/');const ed=page.frameLocator('iframe');await ed.getByTestId('worked-example').click();await expect(ed.getByText(/3 × 2 = 6 pages/)).toBeVisible();await ed.getByTestId('generate').click();const b=ed.getByRole('button',{name:'Download poster.pdf'});await expect(b).toBeVisible({timeout:30000});const event=page.waitForEvent('download');await b.click();const pdf=await PDFDocument.load(readFileSync(await(await event).path()));if(!fallback)expect(await ed.locator('html').evaluate(()=>window.__posterWorker)).toBe(1);return pdf.getPages().map(p=>[p.getWidth(),p.getHeight()])}finally{await page.close()}};const a=await run(false),b=await run(true);expect(a).toHaveLength(6);expect(a).toEqual(b)});
