@@ -1,1 +1,603 @@
-{}
+{
+  "home": {
+    "kind": "png",
+    "outputs": 9,
+    "dimensions": [
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ]
+    ],
+    "file": "/verified-examples/home/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "d9304324d72ed4c8ff1a60a705a422a722133f576ffccaa15cfc015cc6bf3df9"
+  },
+  "split-image-in-2": {
+    "kind": "png",
+    "outputs": 2,
+    "dimensions": [
+      [
+        500,
+        600
+      ],
+      [
+        501,
+        600
+      ]
+    ],
+    "file": "/verified-examples/split-image-in-2/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "722e78723633b208e05910cbdf27feb7fba077c8575945102b560ba5c50f93ab"
+  },
+  "split-image-in-3": {
+    "kind": "png",
+    "outputs": 3,
+    "dimensions": [
+      [
+        500,
+        600
+      ],
+      [
+        500,
+        600
+      ],
+      [
+        500,
+        600
+      ]
+    ],
+    "file": "/verified-examples/split-image-in-3/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "8069de4e43565e2ac1211e09c10c0dc9fbbbe69cdcc5412bc52cab2ee730fe0c"
+  },
+  "split-image-in-4": {
+    "kind": "png",
+    "outputs": 4,
+    "dimensions": [
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ]
+    ],
+    "file": "/verified-examples/split-image-in-4/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "808ba1e64b12853986e687e84dc7f0e554960657d135b12572f6b30f8059c5a6"
+  },
+  "split-image-in-9": {
+    "kind": "png",
+    "outputs": 9,
+    "dimensions": [
+      [
+        300,
+        300
+      ],
+      [
+        300,
+        300
+      ],
+      [
+        300,
+        300
+      ],
+      [
+        300,
+        300
+      ],
+      [
+        300,
+        300
+      ],
+      [
+        300,
+        300
+      ],
+      [
+        300,
+        300
+      ],
+      [
+        300,
+        300
+      ],
+      [
+        300,
+        300
+      ]
+    ],
+    "file": "/verified-examples/split-image-in-9/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "b5005b72859afa4d4ac743aea9c91188a13d310aa3faebd1488a0600f99c9714"
+  },
+  "long-image-splitter": {
+    "kind": "png",
+    "outputs": 4,
+    "dimensions": [
+      [
+        800,
+        1000
+      ],
+      [
+        800,
+        1000
+      ],
+      [
+        800,
+        1000
+      ],
+      [
+        800,
+        500
+      ]
+    ],
+    "file": "/verified-examples/long-image-splitter/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "ea7ca3105fbe03056b36a915f0a74ed0185fae0db998fec9c0c9c22e6128ff08"
+  },
+  "instagram-grid-maker": {
+    "kind": "png",
+    "outputs": 9,
+    "dimensions": [
+      [
+        600,
+        600
+      ],
+      [
+        600,
+        600
+      ],
+      [
+        600,
+        600
+      ],
+      [
+        600,
+        600
+      ],
+      [
+        600,
+        600
+      ],
+      [
+        600,
+        600
+      ],
+      [
+        600,
+        600
+      ],
+      [
+        600,
+        600
+      ],
+      [
+        600,
+        600
+      ]
+    ],
+    "file": "/verified-examples/instagram-grid-maker/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "ed278e53abae86bc90c8e31d949f087bbb2d8ff53701b556c19ba47153559f5c"
+  },
+  "instagram-carousel-splitter": {
+    "kind": "png",
+    "outputs": 3,
+    "dimensions": [
+      [
+        1000,
+        1000
+      ],
+      [
+        1000,
+        1000
+      ],
+      [
+        1000,
+        1000
+      ]
+    ],
+    "file": "/verified-examples/instagram-carousel-splitter/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "17d313d5c40eb9818ed7cfce00acfd1ac5d1a792ff6c287ecb5cfde9277d52c3"
+  },
+  "tiktok-banner-maker": {
+    "kind": "png",
+    "outputs": 3,
+    "dimensions": [
+      [
+        600,
+        600
+      ],
+      [
+        600,
+        600
+      ],
+      [
+        600,
+        600
+      ]
+    ],
+    "file": "/verified-examples/tiktok-banner-maker/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "b3678942ba702c38f100ccdc095a417a433af5c54b2b851210bb72cf6406d72f"
+  },
+  "split-image-for-printing": {
+    "kind": "pdf",
+    "outputs": 1,
+    "dimensions": [],
+    "file": "/verified-examples/split-image-for-printing/output-01.pdf",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "9a600f45bcf8c9e9288c60297a96e1078bcd932fa6ee4ad11bc0a287e5580e68"
+  },
+  "gif-splitter": {
+    "kind": "png",
+    "outputs": 3,
+    "dimensions": [
+      [
+        160,
+        100
+      ],
+      [
+        160,
+        100
+      ],
+      [
+        160,
+        100
+      ]
+    ],
+    "file": "/verified-examples/gif-splitter/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "429ac6dcf31d69d9133afa2b281219bf724a6a4dd1f0313314ba7ba71ffeb6d1"
+  },
+  "merge-images": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        1220,
+        400
+      ]
+    ],
+    "file": "/verified-examples/merge-images/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "a37e5faede14b6379307dac69e5aa8c491f326272c7e8de9a928248ac99c3212"
+  },
+  "image-size-checker": {
+    "kind": "json",
+    "outputs": 1,
+    "dimensions": [],
+    "file": "/verified-examples/image-size-checker/output-01.json",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "71ca4e55bcb5c070529401cbe94041c6b5e3354e88923634c46e66a41049739d"
+  },
+  "recolor-image": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        600,
+        400
+      ]
+    ],
+    "file": "/verified-examples/recolor-image/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "d2386abc379019f0ed116256e192d80676e3c9d1be305b28f6d14b10d944b18f"
+  },
+  "invert-image-colors": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        600,
+        400
+      ]
+    ],
+    "file": "/verified-examples/invert-image-colors/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "c73ce702df8e384565066ed65a39e2ccf51dc5663297a56bd9865ef4124ed5f6"
+  },
+  "green-screen-remover": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        600,
+        400
+      ]
+    ],
+    "file": "/verified-examples/green-screen-remover/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "873e1efc4e409838ef667a81d98ecd2274105a5e61f845d76a3351dd76fc7b68"
+  },
+  "square-image": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        1200,
+        1200
+      ]
+    ],
+    "file": "/verified-examples/square-image/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "952ea8ba8bf50db8556fa4de66158a58e411327f34219c91498a62eecc99af46"
+  },
+  "aspect-ratio-changer": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        1000,
+        1000
+      ]
+    ],
+    "file": "/verified-examples/aspect-ratio-changer/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "de7aa3adde60e13e8db5c7feabe9921c94cbcbbc0eb02d195cb94162e5d528a8"
+  },
+  "discord-banner-size": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        960,
+        540
+      ]
+    ],
+    "file": "/verified-examples/discord-banner-size/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "262b18d78f74e15a215109b2405768b11e50851e35f465fb2c3ea175004fd4ce"
+  },
+  "crop-image": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        400,
+        300
+      ]
+    ],
+    "file": "/verified-examples/crop-image/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "7434487963a00d70423e628d0a6d851ce7a6ba1d86e505ef515bac401f82f327"
+  },
+  "image-resizer": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        900,
+        600
+      ]
+    ],
+    "file": "/verified-examples/image-resizer/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "7a7029d20b7fbc55592cb4169036b74311a5c9fa800f2bffbd41c702be101f76"
+  },
+  "perspective-crop": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        600,
+        400
+      ]
+    ],
+    "file": "/verified-examples/perspective-crop/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "e77b403605dae21e6213a1f1afd754178f16063ccb42cb6b95fa032f43c69691"
+  },
+  "brighten-image": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        600,
+        400
+      ]
+    ],
+    "file": "/verified-examples/brighten-image/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "e88cdae5146cf8b52dc751b66eeb1cb8d7da585bae04f08f7be0a806706af684"
+  },
+  "overlay-images": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        800,
+        600
+      ]
+    ],
+    "file": "/verified-examples/overlay-images/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "0f9bb292f68037109129de934c413e4ad6e32ef468840a52bad57dfeb8b7c53c"
+  },
+  "split-screen-photo": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        1200,
+        600
+      ]
+    ],
+    "file": "/verified-examples/split-screen-photo/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "dafe6dc912269b0967da8498c6336836e23fe72bac8450ca4955509211709296"
+  },
+  "es": {
+    "kind": "png",
+    "outputs": 9,
+    "dimensions": [
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ]
+    ],
+    "file": "/verified-examples/es/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "d9304324d72ed4c8ff1a60a705a422a722133f576ffccaa15cfc015cc6bf3df9"
+  },
+  "es-split-image-in-4": {
+    "kind": "png",
+    "outputs": 4,
+    "dimensions": [
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ],
+      [
+        400,
+        300
+      ]
+    ],
+    "file": "/verified-examples/es-split-image-in-4/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "808ba1e64b12853986e687e84dc7f0e554960657d135b12572f6b30f8059c5a6"
+  },
+  "es-split-image-for-printing": {
+    "kind": "pdf",
+    "outputs": 1,
+    "dimensions": [],
+    "file": "/verified-examples/es-split-image-for-printing/output-01.pdf",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "12084e760afebf75ecb71965cddd818aadfdc4f594e57e234cc97176a2eae0f1"
+  },
+  "es-merge-images": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        1220,
+        400
+      ]
+    ],
+    "file": "/verified-examples/es-merge-images/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "a37e5faede14b6379307dac69e5aa8c491f326272c7e8de9a928248ac99c3212"
+  },
+  "es-crop-image": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        400,
+        300
+      ]
+    ],
+    "file": "/verified-examples/es-crop-image/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "7434487963a00d70423e628d0a6d851ce7a6ba1d86e505ef515bac401f82f327"
+  },
+  "es-image-resizer": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        900,
+        600
+      ]
+    ],
+    "file": "/verified-examples/es-image-resizer/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "7a7029d20b7fbc55592cb4169036b74311a5c9fa800f2bffbd41c702be101f76"
+  },
+  "es-aspect-ratio-changer": {
+    "kind": "png",
+    "outputs": 1,
+    "dimensions": [
+      [
+        1000,
+        1000
+      ]
+    ],
+    "file": "/verified-examples/es-aspect-ratio-changer/preview.png",
+    "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
+    "sha256": "de7aa3adde60e13e8db5c7feabe9921c94cbcbbc0eb02d195cb94162e5d528a8"
+  }
+}
