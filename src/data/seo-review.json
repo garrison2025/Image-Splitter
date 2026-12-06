@@ -4,255 +4,351 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/split-image-in-2/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/split-image-in-3/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/split-image-in-4/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/split-image-in-9/",
     "priority": "focused-review",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/long-image-splitter/",
     "priority": "focused-review",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/instagram-grid-maker/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/instagram-carousel-splitter/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/tiktok-banner-maker/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/split-image-for-printing/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/gif-splitter/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/merge-images/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/image-size-checker/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/recolor-image/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/invert-image-colors/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/green-screen-remover/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/square-image/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/aspect-ratio-changer/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/discord-banner-size/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/crop-image/",
     "priority": "focused-review",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/image-resizer/",
     "priority": "focused-review",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/perspective-crop/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/brighten-image/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/overlay-images/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/split-screen-photo/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/es/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/es/split-image-in-4/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/es/split-image-for-printing/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/es/merge-images/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/es/crop-image/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/es/image-resizer/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   },
   {
     "route": "/es/aspect-ratio-changer/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Awaiting independent task, real example, content and SERP review",
-    "evidence": []
+    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "evidence": [
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
+      "tests/browser/worked-examples.spec.ts"
+    ]
   }
 ]

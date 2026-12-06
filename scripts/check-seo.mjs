@@ -4,3 +4,5 @@ for(const f of ['brand/slice-v2.svg','brand/favicon-32-v2.png','brand/apple-touc
 for(const r of routes){const key=r.route.replace(/^\/es(?=\/)/,'').replace(/^\/|\/$/g,'')||'split';assert(fs.existsSync('dist/tools-icons/'+key+'.svg'),key+' missing tool icon')}console.log('Tool icons exist for all 32 localized routes');
 
 assert.equal(fs.existsSync('dist/sitemap.xml'),seo.release);if(seo.release){const sitemap=fs.readFileSync('dist/sitemap.xml','utf8');for(const p of seo.approved)assert(sitemap.includes('<loc>'+seo.origin+p+'</loc>'));assert.equal((sitemap.match(/<loc>/g)||[]).length,seo.approved.length);assert(!sitemap.includes('/editor/'))}else{assert(fs.readFileSync('dist/_headers','utf8').includes('X-Robots-Tag: noindex, follow'));assert(!fs.readFileSync('dist/robots.txt','utf8').includes('Sitemap:'))}
+
+const editorHtml=fs.readFileSync('dist/editor/index.html','utf8');assert(editorHtml.includes('http-equiv="Content-Security-Policy"'));assert(editorHtml.includes("script-src 'self';"));assert(editorHtml.includes("connect-src 'self';"));assert(editorHtml.includes("form-action 'none'"));console.log('Editor stricter script policy verified in build output');
