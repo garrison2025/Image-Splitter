@@ -316,7 +316,7 @@
     ],
     "workflow": [
       "Set rows, columns and custom tile dimensions, then choose Crop or Pad and adjust the focal point. Choose a 1080-pixel-wide photo shortcut or custom dimensions.",
-      "Review the profile mockup and reverse filename order; verify actual account cropping before posting."
+      "Review the profile mockup, existing-post placeholders, thumbnail crop and animated posting order; verify actual account cropping before posting."
     ]
   },
   {
@@ -372,7 +372,7 @@
     "lang": "en",
     "title": "TikTok Banner Maker – Profile Grid Banner Splitter",
     "h1": "TikTok Banner Maker",
-    "description": "Design a profile-grid banner from your own image and text. Preview a multi-tile layout, adjust safe areas and export numbered pieces.",
+    "description": "Design a profile-grid banner with original local background templates or your own photo and text. Simulate posting order and export numbered tiles.",
     "primary": "tiktok banner maker",
     "example": "Build a three-tile custom banner from an 1800 × 600 original illustration with a text layer. Export three 600 × 600 tiles; prepare a ZIP for ordering notes.",
     "headings": [
@@ -407,8 +407,8 @@
       ]
     ],
     "workflow": [
-      "Select the number of tiles, custom dimensions, focal point and optional text.",
-      "Inspect the mockup and filename order. These are adjustable image tiles, not guaranteed current TikTok specifications."
+      "Load an original gradient or solid background template, or open your photo. Choose 1, 3, 6 or 9 tiles and add optional text.",
+      "Play the local posting-order simulation, inspect crops and export numbered tiles with ZIP instructions. Custom dimensions are not official TikTok specifications."
     ]
   },
   {
@@ -813,7 +813,7 @@
     "faq": [
       [
         "What size should a Discord banner be?",
-        "Discord documents a 960 × 540 server banner, a 680 × 240 minimum user profile banner, and a recommended 600 × 240 minimum per-server profile banner. These are different targets."
+        "At our 2026-12-06 review, Discord documented 960 × 540 for server banners, 680 × 240 minimum for user profiles, and 600 × 240 recommended minimum for per-server profiles. Verify current requirements before uploading."
       ],
       [
         "Can I enter my own dimensions?",

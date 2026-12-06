@@ -1,0 +1,4 @@
+import fs from 'node:fs';import {platformSpecs,presetStatus} from '../editor/src/platform-specs.mjs';
+const rows=Object.entries(platformSpecs).flatMap(([group,items])=>items.map(p=>({group,id:p.id,status:presetStatus(p),verified_at:p.verified_at,review_by:p.review_by,evidence_url:p.evidence_url})));
+if(process.argv.includes('--check-links'))for(const row of rows){try{const r=await fetch(row.evidence_url,{method:'HEAD',redirect:'follow',signal:AbortSignal.timeout(5000)});row.httpStatus=r.status;row.reachability=r.ok?'reachable':'manual-review'}catch{row.reachability='manual-review'}}
+fs.mkdirSync('test-results',{recursive:true});fs.writeFileSync('test-results/platform-review.json',JSON.stringify(rows,null,2)+'\n');console.table(rows);console.log('Reachability is not re-verification; only dated manual source review can renew a preset.');

@@ -42,6 +42,9 @@ jobs:
         run: npx playwright test --browser=firefox --grep 'sample grid generates|poster uses actual|merge, recolor|native image decoder fallback' && npx playwright test --browser=webkit --grep 'sample grid generates|poster uses actual|merge, recolor|native image decoder fallback'
       - name: Lighthouse 3-run median quality gates (preview, no SEO score gate)
         run: bash scripts/lighthouse-preview.sh
+      - name: Platform preset expiry report
+        if: always()
+        run: node scripts/check-platform-presets.mjs ${{ github.event_name == 'schedule' && '--check-links' || '' }}
       - name: Dependency vulnerability report
         if: always()
         run: npm audit --omit=dev --audit-level=high

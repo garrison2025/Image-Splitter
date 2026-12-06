@@ -41,7 +41,7 @@
   ],
   "profile-grid-layout": [
     "Preview the profile grid",
-    "Inspect the cut guides and the inset safe-area guides. Platform thumbnails may crop differently from the editor preview; leave important details away from edges."
+    "Simulate new posts arriving newest-first with adjustable existing-post placeholders. Select original, square or 3:4 thumbnail crops. This is an illustration, not a live platform or pinned-post simulation."
   ],
   "panorama-preview": [
     "Divide a panorama",
@@ -57,7 +57,7 @@
   ],
   "banner-creation": [
     "Set the banner layout",
-    "Choose the grid, focal position, crop or padding, and optional text. Safe-area guides are illustrative; verify current platform presentation yourself."
+    "Load an original gradient or solid background template, or open a local image. Choose one, three, six or nine tiles; adjust text, focus and image fit. Preview and export numbered tiles."
   ],
   "paper-and-pages": [
     "Calculate sheets and size",
