@@ -51,13 +51,21 @@ export function editColor(img,s,mode){
   }
   g.putImageData(data,0,0);return {canvas:c,clipping:clipping/(p.length/4),alpha};
 }
+// Sample in pixel-center coordinates and interpolate premultiplied alpha to avoid dark transparent fringes.
+export function sampleBilinear(src,w,h,x,y,out,i=0){
+  x=clamp(x,0,w-1);y=clamp(y,0,h-1);
+  const x0=Math.floor(x),y0=Math.floor(y),x1=Math.min(w-1,x0+1),y1=Math.min(h-1,y0+1),fx=x-x0,fy=y-y0;
+  const a=(y0*w+x0)*4,b=(y0*w+x1)*4,c=(y1*w+x0)*4,d=(y1*w+x1)*4;
+  const wa=(1-fx)*(1-fy)*src[a+3],wb=fx*(1-fy)*src[b+3],wc=(1-fx)*fy*src[c+3],wd=fx*fy*src[d+3],alpha=wa+wb+wc+wd;
+  for(let k=0;k<3;k++)out[i+k]=alpha?(src[a+k]*wa+src[b+k]*wb+src[c+k]*wc+src[d+k]*wd)/alpha:0;
+  out[i+3]=alpha;
+}
 export function perspective(img,quad,w,h){
-  const map=homography(quad),input=canvas(img.width,img.height);ctx(input).drawImage(img,0,0);
-  const src=ctx(input).getImageData(0,0,input.width,input.height),c=canvas(w,h),g=ctx(c),d=g.createImageData(w,h);
-  for(let y=0;y<h;y++)for(let x=0;x<w;x++){
-    const [u,v]=map((x+.5)/w,(y+.5)/h),xx=clamp(Math.floor(u),0,src.width-1),yy=clamp(Math.floor(v),0,src.height-1);
-    const k=(yy*src.width+xx)*4,i=(y*w+x)*4;d.data.set(src.data.subarray(k,k+4),i);
-  }g.putImageData(d,0,0);release(input);return c;
+  const map=homography(quad),input=canvas(img.width,img.height);let c;
+  try{ctx(input).drawImage(img,0,0);const src=ctx(input).getImageData(0,0,input.width,input.height);c=canvas(w,h);const g=ctx(c),d=g.createImageData(w,h);
+    for(let y=0;y<h;y++)for(let x=0;x<w;x++){const [u,v]=map((x+.5)/w,(y+.5)/h);sampleBilinear(src.data,src.width,src.height,u-.5,v-.5,d.data,(y*w+x)*4)}
+    g.putImageData(d,0,0);return c;
+  }catch(e){if(c)release(c);throw e}finally{release(input)}
 }
 import {layerRule} from './layers.mjs';
 export function compose(images,s,mode){
@@ -66,15 +74,15 @@ export function compose(images,s,mode){
   if(mode==='overlay-images'){
     const c=canvas(first.width,first.height),g=ctx(c);g.drawImage(first,0,0);
     for(const [i,im] of images.slice(1).entries()){const layer=layerRule(s,i+1);if(!layer.visible)continue;g.save();g.globalAlpha=layer.opacity/100;g.globalCompositeOperation=layer.blend;g.translate(c.width*layer.x/100,c.height*layer.y/100);g.rotate(layer.rotation*Math.PI/180);const w=im.width*layer.scale/100,h=im.height*layer.scale/100;g.drawImage(im,-w/2,-h/2,w,h);g.restore()}
-    textLayer(g,c,s.text);return c;
+    textLayer(g,c,s.text,s);return c;
   }
   if(mode==='split-screen-photo'){
     if(images.length<2)throw Error('Add two photos');
     const w=s.outW,h=s.outH,c=canvas(w,h),g=ctx(c),horizontal=s.layout!=='vertical';
     const n=horizontal?w:h,k=Math.round((n-gap)*s.divider/100);
     if(k<1||n-gap-k<1)throw Error('Divider leaves no space');
-    const a=fit(images[0],horizontal?k:w,horizontal?h:k,'fill',s.background,s.focusX/100,.5);
-    const b=fit(images[1],horizontal?n-gap-k:w,horizontal?h:n-gap-k,'fill',s.background,s.secondFocus/100,.5);
+    const a=fit(images[0],horizontal?k:w,horizontal?h:k,'fill',s.background,s.focusX/100,(s.focusY??50)/100);
+    const b=fit(images[1],horizontal?n-gap-k:w,horizontal?h:n-gap-k,'fill',s.background,s.secondFocus/100,(s.secondFocusY??50)/100);
     g.fillStyle=s.background;g.fillRect(0,0,w,h);g.drawImage(a,0,0);g.drawImage(b,horizontal?k+gap:0,horizontal?0:k+gap);
     if(s.labels){g.font='bold '+Math.max(14,Math.round(w/35))+'px system-ui';g.fillStyle='#fff';g.strokeStyle='#111';g.lineWidth=3;const [aLabel,bLabel]=s.labels.split('|');g.strokeText(aLabel||'Before',12,30);g.fillText(aLabel||'Before',12,30);g.strokeText(bLabel||'After',horizontal?k+gap+12:12,horizontal?30:k+gap+30);g.fillText(bLabel||'After',horizontal?k+gap+12:12,horizontal?30:k+gap+30)}
     release(a);release(b);return c;
@@ -86,7 +94,7 @@ export function compose(images,s,mode){
   g.fillStyle=s.background;g.fillRect(0,0,c.width,c.height);
   images.forEach((im,i)=>{const col=i%cols,row=Math.floor(i/cols),x=widths.slice(0,col).reduce((a,b)=>a+b,0)+gap*col,y=heights.slice(0,row).reduce((a,b)=>a+b,0)+gap*row;const [w,h]=sizes[i];g.drawImage(im,x+(widths[col]-w)*s.align/100,y+(heights[row]-h)*s.align/100,w,h)});return c;
 }
-export function textLayer(g,c,text){if(!text)return;g.font='bold '+Math.max(14,Math.round(c.width/18))+'px system-ui';g.textAlign='center';g.textBaseline='middle';g.lineWidth=3;g.strokeStyle='#141b31';g.fillStyle='#fff';g.strokeText(text.slice(0,100),c.width/2,c.height/2,c.width*.9);g.fillText(text.slice(0,100),c.width/2,c.height/2,c.width*.9)}
+export function textLayer(g,c,text,s={}){if(!text)return;g.save();try{g.translate(c.width*(s.textX??50)/100,c.height*(s.textY??50)/100);g.rotate((s.textRotation??0)*Math.PI/180);g.globalAlpha=(s.textOpacity??100)/100;g.font='bold '+(s.textSize||Math.max(14,Math.round(c.width/18)))+'px system-ui';g.textAlign='center';g.textBaseline='middle';g.lineWidth=3;g.strokeStyle='#141b31';g.fillStyle=s.textColor||'#fff';if(s.textOutline!==false)g.strokeText(text.slice(0,100),0,0,c.width*.9);g.fillText(text.slice(0,100),0,0,c.width*.9)}finally{g.restore()}}
 export function sample(){
   const c=canvas(1200,900),g=ctx(c),grad=g.createLinearGradient(0,0,1200,900);grad.addColorStop(0,'#283754');grad.addColorStop(.5,'#8787d1');grad.addColorStop(1,'#f2b78b');g.fillStyle=grad;g.fillRect(0,0,1200,900);g.fillStyle='#f5d9ac';g.beginPath();g.arc(850,240,112,0,Math.PI*2);g.fill();
   const shape=(color,pts)=>{g.fillStyle=color;g.beginPath();pts.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.closePath();g.fill()};

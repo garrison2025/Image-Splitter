@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {sampleBilinear} from '../editor/src/raster.mjs';
+test('bilinear sampling preserves opaque interpolation and transparent edges',()=>{const src=Uint8ClampedArray.from([255,0,0,255,0,0,255,255]),out=new Uint8ClampedArray(4);sampleBilinear(src,2,1,.5,0,out);assert.deepEqual([...out],[128,0,128,255]);sampleBilinear(Uint8ClampedArray.from([255,0,0,255,0,0,0,0]),2,1,.5,0,out);assert.deepEqual([...out],[255,0,0,128]);sampleBilinear(src,2,1,-1,0,out);assert.deepEqual([...out],[255,0,0,255])});
