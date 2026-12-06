@@ -253,7 +253,7 @@
     "h1": "Instagram Grid Maker",
     "description": "Split a photo into a 3, 6 or 9-tile Instagram profile grid. Preview cropping, adjust the focal point and download tiles in posting order.",
     "primary": "instagram grid maker",
-    "example": "Create a 3 × 3 profile grid from an original illustration; simulate nine numbered posts using configurable crop settings.",
+    "example": "Create a 3 × 3 profile grid from an 1800 × 1800 original illustration, generating nine 600 × 600 tiles in reverse filename order; these are custom example dimensions, not official platform specifications.",
     "headings": [
       "Choose a profile grid layout",
       "Preview crop and safe areas",
@@ -334,7 +334,7 @@
     "h1": "TikTok Banner Maker",
     "description": "Design a profile-grid banner from your own image and text. Preview a multi-tile layout, adjust safe areas and export numbered pieces.",
     "primary": "tiktok banner maker",
-    "example": "Build a three-tile banner using original artwork and a text layer; preview crop guides and export a ZIP with ordering notes.",
+    "example": "Build a three-tile custom banner from an 1800 × 600 original illustration with a text layer. Export three 600 × 600 tiles; prepare a ZIP for ordering notes.",
     "headings": [
       "Design a profile-grid banner",
       "Choose 3, 6 or 9 tiles",
@@ -389,7 +389,7 @@
       ],
       [
         "How do I preserve print size?",
-        "Print at actual size or 100%, checking a calibration mark and printer margins."
+        "Print at actual size or 100% and check the physical size. The 50 mm calibration mark requires margins of at least 8 mm."
       ]
     ],
     "related": [
@@ -469,7 +469,7 @@
       ],
       [
         "What if the images have different heights?",
-        "Choose an alignment and fit mode or set a common output height."
+        "Choose alignment and background color. Cells use the maximum dimensions in each row and column."
       ]
     ],
     "related": [
@@ -494,7 +494,7 @@
     "h1": "Image Size Checker",
     "description": "Check image width, height, aspect ratio, file size and available metadata locally. See orientation and transparency information when supported.",
     "primary": "image size checker",
-    "example": "Inspect a 1200 × 800 sample and display its 3:2 ratio; show DPI only if metadata exists.",
+    "example": "Inspect a 1200 × 800 original illustration, see its 3:2 ratio, and download a JSON report with pixel dimensions, MIME type and file size. DPI is not currently reported.",
     "headings": [
       "Check pixel dimensions and file size",
       "Understand aspect ratio",
@@ -533,7 +533,7 @@
     "h1": "Recolor Image",
     "description": "Replace a selected color or adjust hue and saturation with live previews. Control color tolerance and preserve transparent areas.",
     "primary": "recolor images",
-    "example": "Replace a blue region of an original illustration with orange while preserving transparent pixels.",
+    "example": "Replace a blue (#0066FF) region of a 600 × 400 original graphic with orange (#FF8800), using an exact color key. Export PNG and compare the top-left pixel.",
     "headings": [
       "Replace a selected color",
       "Adjust hue and saturation",
@@ -608,7 +608,7 @@
     "h1": "Green Screen Remover",
     "description": "Remove a chosen green or other solid background color with chroma-key controls. Adjust tolerance and edge feathering and export transparent PNG.",
     "primary": "green screen remover",
-    "example": "Remove a solid green background from an original graphic; inspect edge pixels on a checkerboard.",
+    "example": "Remove a solid #00FF00 background from a 600 × 400 original graphic. Export PNG and check the transparent background.",
     "headings": [
       "Select background color",
       "Set tolerance and feathering",
@@ -733,7 +733,7 @@
     "faq": [
       [
         "Are server and profile banners identical?",
-        "No, select the relevant type and verify its current requirements."
+        "No. Check current requirements for your banner type and enter the custom dimensions; there is no verified platform-specific preset."
       ],
       [
         "Can I enter my own dimensions?",
@@ -775,8 +775,8 @@
         "Yes, export the selected original-pixel region."
       ],
       [
-        "Can I lock a crop ratio?",
-        "Yes, select a preset or custom ratio."
+        "How do I keep a fixed crop ratio?",
+        "Enter width and height in your desired ratio. The corner handles resize freely."
       ]
     ],
     "related": [
@@ -841,7 +841,7 @@
     "h1": "Perspective Crop",
     "description": "Correct a skewed rectangular subject using four adjustable corners and a perspective transform. Preview and export the corrected image.",
     "primary": "perspective cropping",
-    "example": "Correct an original photo of a tilted rectangular card by mapping its corners to a rectangle.",
+    "example": "Correct an original illustration of a tilted rectangular card by mapping its four corners onto a 600 × 400 rectangle.",
     "headings": [
       "Select four corners",
       "Correct perspective",
@@ -877,7 +877,7 @@
     "h1": "Image Brightener",
     "description": "Brighten dark photos with brightness, exposure, shadows and contrast controls. Compare before and after, check clipping and export locally.",
     "primary": "brighten picture",
-    "example": "Brighten an original low-light photo and compare shadow visibility while checking highlights for clipping.",
+    "example": "Brighten a 600 × 400 original darkened illustration using Brightness +35 and Shadows +25, then export a PNG at the same dimensions.",
     "headings": [
       "Brighten a dark photo",
       "Adjust exposure, shadows and highlights",
@@ -912,7 +912,7 @@
     "h1": "Overlay Images",
     "description": "Overlay photos and optional text layers, adjust position, scale, rotation and opacity, and export the composition locally.",
     "primary": "overlay 2 photos",
-    "example": "Place a transparent illustration over a background at 50% opacity and change layer order.",
+    "example": "Place a 400 × 300 transparent illustration on an 800 × 600 background at 50% opacity and 100% scale. Change the position, opacity or visibility to compare the composition.",
     "headings": [
       "Add and reorder layers",
       "Position and blend images",
@@ -952,7 +952,7 @@
     "h1": "Split Screen Photo",
     "description": "Create a two-photo comparison with a horizontal or vertical split, adjustable divider, separate crop positions and optional labels.",
     "primary": "split screen pics",
-    "example": "Compare two versions of an original illustration using a centered divider and Before/After labels.",
+    "example": "Combine two versions of an original illustration in a 1200 × 600 comparison with a centered divider and Before/After labels.",
     "headings": [
       "Choose a two-photo layout",
       "Adjust the divider and crop",
@@ -1081,7 +1081,7 @@
       ],
       [
         "¿Cómo mantengo el tamaño real?",
-        "Imprime al 100 % y comprueba las marcas de calibración."
+        "Imprime al 100 % y comprueba el tamaño físico. La marca de calibración de 50 mm requiere márgenes de al menos 8 mm."
       ]
     ],
     "related": [
@@ -1121,7 +1121,7 @@
       ],
       [
         "¿Qué pasa si tienen tamaños distintos?",
-        "Elige alineación y ajuste o una altura común."
+        "Elige alineación y color de fondo. Las celdas usan el tamaño máximo de cada fila y columna."
       ]
     ],
     "related": [
@@ -1159,8 +1159,8 @@
         "Sí, exporta el área seleccionada con sus píxeles originales."
       ],
       [
-        "¿Puedo mantener una proporción fija?",
-        "Sí, elige una proporción o introduce la tuya."
+        "¿Cómo mantengo una proporción fija?",
+        "Introduce un ancho y alto con la proporción deseada. Las esquinas se ajustan libremente."
       ]
     ],
     "related": [

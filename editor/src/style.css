@@ -67,3 +67,5 @@ button:active:not(:disabled){transform:none}.canvas-wrap canvas{max-height:none}
 .app .right .export-section .status{min-height:32px;margin:0}
 .app .right .zip-action{min-height:42px;margin:0}
 @media(max-width:780px){.app .right .panel-body{overflow:visible}.app .right .tile-list{max-height:240px}.app .right .output-list{max-height:340px}.output-section-title{font-size:14px}}
+
+.worked-example-link{font-size:12px;color:var(--accent);padding:5px 8px;min-height:32px}.worked-example-link:hover{text-decoration:underline}.app .empty-card .format-tags{margin-top:8px}@media(max-width:780px){.worked-example-link{min-height:44px}}
