@@ -75,3 +75,5 @@ button:active:not(:disabled){transform:none}.canvas-wrap canvas{max-height:none}
 .platform-presets{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))}.platform-presets button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:44px;white-space:normal}.platform-presets small{font-size:10px;color:var(--muted);font-weight:400}
 
 .guide-editor{display:grid;gap:8px;border-top:1px solid var(--border);padding-top:10px}.guide-editor .two label{display:grid;gap:4px;min-width:0;font-size:11px}.guide-editor input,.guide-editor select{min-width:0;width:100%}.guide-editor button[aria-pressed=true]{border-color:#d5a756;color:var(--ink)}.guide-indicator{pointer-events:none}.canvas-content canvas:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.local-project{display:grid;gap:8px}.local-project .secondary{white-space:normal;min-height:38px}.local-project .hint{margin:0}@media(max-width:780px){.local-project .secondary{min-height:44px}}
