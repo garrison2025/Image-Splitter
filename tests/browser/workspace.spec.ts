@@ -128,6 +128,7 @@ test('all 32 product pages fit the four required viewport widths',async({page})=
    const editor=await page.frameLocator('iframe').locator('.app').evaluate(e=>({overflow:document.documentElement.scrollWidth-innerWidth,appWidth:e.scrollWidth,viewport:innerWidth}));
    if(main.overflow>2||editor.overflow>2||editor.appWidth>editor.viewport+2)failures.push({route:r.route,width,main,editor});
    await expect(page.locator('.page-jump a')).toHaveCount(5);await expect(page.locator('html')).toHaveAttribute('data-theme',width===390?'dark':'light');
+   if(width===390){const importButton=page.frameLocator('iframe').getByRole('button',{name:r.lang==='es'?'Abrir imágenes':'Open images',exact:false});await expect(importButton).toBeVisible();const bounds=await importButton.boundingBox();expect(bounds.y+bounds.height,r.route+' upload must be inside an 844px mobile first screen').toBeLessThanOrEqual(844)}
    if(width===390||width===1440){const slug=r.route.replace(/^\/|\/$/g,'').replaceAll('/','-')||'home';await page.screenshot({path:'test-results/route-visuals/'+slug+'-'+width+'.png',animations:'disabled'})}
   }
  }expect(failures,JSON.stringify(failures,null,2)).toEqual([]);
