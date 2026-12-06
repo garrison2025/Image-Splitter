@@ -1,26 +1,31 @@
-import {parseGIF,decompressFrames} from 'gifuct-js';
+import {parseGIF,decompressFrame} from 'gifuct-js';
 import {GIFEncoder,quantize,applyPalette} from 'gifenc';
 import {canvas,ctx,encode,release,region} from './raster.mjs';
 import {grid,checkPixels} from './geometry.mjs';
 import {imageHeader} from './image-header.mjs';
 import {gifLoop,selectFrames} from './advanced.mjs';
+// Validate raw image descriptors before LZW decoding, then decode one patch at a time.
+export function validateGifFrames(parsed){const w=parsed.lsd.width,h=parsed.lsd.height,frames=parsed.frames.filter(x=>x.image);if(!frames.length||frames.length>400||w*h*frames.length*4>32*1024*1024)throw Error('GIF exceeds decoded frame budget');for(const f of frames){const {left,top,width,height}=f.image.descriptor;if(![left,top,width,height].every(Number.isInteger)||left<0||top<0||width<1||height<1||left+width>w||top+height>h)throw Error('GIF frame exceeds logical canvas');if(![...((f.image.descriptor.lct?.exists?f.image.lct:parsed.gct)||[])].length)throw Error('GIF frame lacks a color table')}return frames}
 export async function gifFrames(file){
   if(file.size>15*1024*1024)throw Error('GIF exceeds 15 MiB');
   const raw=await file.arrayBuffer(),bytes=new Uint8Array(raw),size=imageHeader(bytes,'image/gif');checkPixels(size.width,size.height,typeof matchMedia!=='undefined'&&matchMedia('(max-width: 700px)').matches);const loop=gifLoop(bytes),parsed=parseGIF(raw),w=parsed.lsd.width,h=parsed.lsd.height;
-  const count=parsed.frames.filter(x=>x.image).length;
-  if(w*h*count*4>32*1024*1024||!count||count>400)throw Error('GIF exceeds decoded frame budget');
-  const frames=decompressFrames(parsed,true),c=canvas(w,h),g=ctx(c),result=[];
-  const background=parsed.gct?.[parsed.lsd.backgroundColorIndex];const transparentBackground=frames.some(f=>f.transparentIndex===parsed.lsd.backgroundColorIndex);function resetBackground(x,y,width,height){g.clearRect(x,y,width,height);if(background&&!transparentBackground){g.fillStyle='rgb('+background.join(',')+')';g.fillRect(x,y,width,height)}}
-  resetBackground(0,0,w,h);
+  if(w!==size.width||h!==size.height)throw Error('Inconsistent GIF dimensions');
+  const frames=validateGifFrames(parsed),c=canvas(w,h),g=ctx(c),result=[];
+  const background=parsed.gct?.[parsed.lsd.backgroundColorIndex];
+  // A frame's transparent index belongs to that frame's palette, not the global palette.
+  // Use transparent clearing for transparent frames; restore the logical background for opaque ones.
+  function resetBackground(x,y,width,height,transparent){g.clearRect(x,y,width,height);if(background&&!transparent){g.fillStyle='rgb('+background.join(',')+')';g.fillRect(x,y,width,height)}}
+  resetBackground(0,0,w,h,frames[0].gce?.extras?.transparentColorGiven===true);
   let previous=null,restore=null;
-  for(const f of frames){
-    if(previous?.disposalType===2)resetBackground(previous.dims.left,previous.dims.top,previous.dims.width,previous.dims.height);
+  try{for(const rawFrame of frames){
+    const f=decompressFrame(rawFrame,parsed.gct,true),transparent=f.transparentIndex!==undefined&&f.transparentIndex!==null;
+    if(previous?.disposalType===2)resetBackground(previous.dims.left,previous.dims.top,previous.dims.width,previous.dims.height,previous.transparent);
     if(previous?.disposalType===3&&restore)g.putImageData(restore,0,0);
     restore=f.disposalType===3?g.getImageData(0,0,w,h):null;
-    const patch=canvas(f.dims.width,f.dims.height);ctx(patch).putImageData(new ImageData(f.patch,f.dims.width,f.dims.height),0,0);g.drawImage(patch,f.dims.left,f.dims.top);release(patch);
-    const frame=canvas(w,h);ctx(frame).drawImage(c,0,0);result.push({canvas:frame,delay:f.delay??100,loop});previous=f;
-  }
-  release(c);return result;
+    const patch=canvas(f.dims.width,f.dims.height);try{ctx(patch).putImageData(new ImageData(f.patch,f.dims.width,f.dims.height),0,0);g.drawImage(patch,f.dims.left,f.dims.top)}finally{release(patch)}
+    const frame=canvas(w,h);try{ctx(frame).drawImage(c,0,0);result.push({canvas:frame,delay:f.delay??100,loop})}catch(e){release(frame);throw e}
+    previous={disposalType:f.disposalType,dims:f.dims,transparent};
+  }return result}catch(e){result.forEach(f=>release(f.canvas));throw e}finally{release(c)}
 }
 export async function gifExport(frames,s,check=()=>{}){
   const selected=selectFrames(frames,s);let bytes=0;const add=(items,item)=>{bytes+=item.blob.size;if(bytes>64*1024*1024)throw Error('GIF output exceeds 64 MiB');items.push(item)};const repeat=s.gifLoopMode==='custom'?s.gifRepeat:frames[0]?.loop??-1;

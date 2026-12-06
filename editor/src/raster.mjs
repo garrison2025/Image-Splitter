@@ -67,14 +67,14 @@ export function perspective(img,quad,w,h){
     g.putImageData(d,0,0);return c;
   }catch(e){if(c)release(c);throw e}finally{release(input)}
 }
-import {layerRule} from './layers.mjs';
+import {layerRule,overlaySize,textRule} from './layers.mjs';
 export function compose(images,s,mode){
   if(!images.length)throw Error('Add images first');
   const first=images[0],gap=s.gap;
   if(mode==='overlay-images'){
-    const c=canvas(first.width,first.height),g=ctx(c);g.drawImage(first,0,0);
+    const size=overlaySize(first,s),c=canvas(size.width,size.height),g=ctx(c);if(s.overlayCanvas==='custom'){const scale=s.overlayFit==='fill'?Math.max(c.width/first.width,c.height/first.height):Math.min(c.width/first.width,c.height/first.height);if(!s.overlayTransparent){g.fillStyle=s.background;g.fillRect(0,0,c.width,c.height)}g.imageSmoothingQuality='high';g.drawImage(first,(c.width-first.width*scale)/2,(c.height-first.height*scale)/2,first.width*scale,first.height*scale)}else g.drawImage(first,0,0);
     for(const [i,im] of images.slice(1).entries()){const layer=layerRule(s,i+1);if(!layer.visible)continue;g.save();g.globalAlpha=layer.opacity/100;g.globalCompositeOperation=layer.blend;g.translate(c.width*layer.x/100,c.height*layer.y/100);g.rotate(layer.rotation*Math.PI/180);const w=im.width*layer.scale/100,h=im.height*layer.scale/100;g.drawImage(im,-w/2,-h/2,w,h);g.restore()}
-    textLayer(g,c,s.text,s);return c;
+    textLayer(g,c,s.text,s);for(const raw of s.textLayers||[]){const t=textRule(raw);if(t.visible)textLayer(g,c,t.text,t)}return c;
   }
   if(mode==='split-screen-photo'){
     if(images.length<2)throw Error('Add two photos');

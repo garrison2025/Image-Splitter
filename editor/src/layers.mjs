@@ -12,3 +12,7 @@ export function layerContains(base,im,rule,x,y){
  return Math.abs(dx*c+dy*s)<=b.w/2&&Math.abs(-dx*s+dy*c)<=b.h/2;
 }
 export function layerMove(rule,dx,dy,w,h){return {...rule,x:Math.max(-100,Math.min(200,rule.x+100*dx/w)),y:Math.max(-100,Math.min(200,rule.y+100*dy/h))}}
+
+export function overlaySize(base,s){return s.overlayCanvas==='custom'?{width:s.outW,height:s.outH}:{width:base.width,height:base.height}}
+export function textRule(o={}){o=o&&typeof o==='object'?o:{};return {text:typeof o.text==='string'?o.text.slice(0,100):'',visible:o.visible!==false,textX:bounded(o.textX,50,0,100),textY:bounded(o.textY,50,0,100),textSize:bounded(o.textSize,0,0,1000),textRotation:bounded(o.textRotation,0,-180,180),textOpacity:bounded(o.textOpacity,100,0,100),textColor:typeof o.textColor==='string'&&/^#[a-f0-9]{6}$/i.test(o.textColor)?o.textColor:'#ffffff',textOutline:o.textOutline!==false}}
+export function validateTextLayers(a){if(a===undefined)return [];if(!Array.isArray(a)||a.length>7)throw Error('Invalid text layer count');return a.map(textRule)}
