@@ -4,351 +4,629 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/split-image-in-2/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/split-image-in-3/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/split-image-in-4/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/split-image-in-9/",
     "priority": "focused-review",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Preliminary search intent comparison recorded; Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://docsmall.com/en/split-image-into-9",
+      "https://pimg.me/split-image-into-9",
+      "https://splitimage.cc/split-image-in-9/"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Web search result sample, not independently measured US Google top-10 positions or traffic",
+      "query": "split image into 9 equal parts online 3x3",
+      "urls": [
+        "https://docsmall.com/en/split-image-into-9",
+        "https://pimg.me/split-image-into-9",
+        "https://splitimage.cc/split-image-in-9/"
+      ],
+      "finding": "Dedicated 3×3 preselected workflow and numbered export recur. Our tested nine-tile original-pixel workflow matches; social grid cropping belongs to the dedicated Instagram tool."
+    }
   },
   {
     "route": "/long-image-splitter/",
     "priority": "focused-review",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Preliminary search intent comparison recorded; Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://qilingtools.com/en/image/split",
+      "https://tools.pixpix.com/split-image/"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Web search result sample, not independently measured US Google top-10 positions or traffic",
+      "query": "long image splitter split tall image fixed height online",
+      "urls": [
+        "https://qilingtools.com/en/image/split",
+        "https://tools.pixpix.com/split-image/"
+      ],
+      "finding": "Retrieved tools support equal parts or fixed-height slices. Our tested 800×3500 example uses 1000-pixel sections and preserves the remainder. Clarify width/height and remainder options."
+    }
   },
   {
     "route": "/instagram-grid-maker/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/instagram-carousel-splitter/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/tiktok-banner-maker/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/split-image-for-printing/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/gif-splitter/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/merge-images/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/image-size-checker/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/recolor-image/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/invert-image-colors/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/green-screen-remover/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/square-image/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/aspect-ratio-changer/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/discord-banner-size/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/crop-image/",
     "priority": "focused-review",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Preliminary search intent comparison recorded; Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://www.maazzindani.com/tools/crop-image/",
+      "https://pixquartz.com/crop-image",
+      "https://nconverter.com/image-tools/crop-image"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Web search result sample, not independently measured US Google top-10 positions or traffic",
+      "query": "crop image online free exact pixels crop image tool",
+      "urls": [
+        "https://www.maazzindani.com/tools/crop-image/",
+        "https://pixquartz.com/crop-image",
+        "https://nconverter.com/image-tools/crop-image"
+      ],
+      "finding": "Exact pixel cropping and ratio presets recur in retrieved results. Our exact-pixel crop works; free-form handles and lack of ratio presets are now explicitly disclosed. Broad SERP coverage and ranking evidence remain incomplete."
+    }
   },
   {
     "route": "/image-resizer/",
     "priority": "focused-review",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Preliminary search intent comparison recorded; Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://snappa.com/tools/image-resizer",
+      "https://www.tabutils.com/tools/image-resizer",
+      "https://www.tooldash.dev/tool/image-resizer"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Web search result sample, not independently measured US Google top-10 positions or traffic",
+      "query": "image resizer online pixels percentage free tool",
+      "urls": [
+        "https://snappa.com/tools/image-resizer",
+        "https://www.tabutils.com/tools/image-resizer",
+        "https://www.tooldash.dev/tool/image-resizer"
+      ],
+      "finding": "Exact pixel, percentage and ratio lock are recurring features. Existing tested behavior aligns; preset shortcuts and batch competitive parity require further review."
+    }
   },
   {
     "route": "/perspective-crop/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/brighten-image/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/overlay-images/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/split-screen-photo/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/es/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/es/split-image-in-4/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/es/split-image-for-printing/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/es/merge-images/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/es/crop-image/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/es/image-resizer/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   },
   {
     "route": "/es/aspect-ratio-changer/",
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Task-specific original example and real download passed in Chromium. External SERP, editorial quality, final domain and production verification remain pending.",
+    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
-      "tests/browser/worked-examples.spec.ts"
-    ]
+      "tests/browser/worked-examples.spec.ts",
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+    ],
+    "editorialReview": {
+      "date": "2026-12-06",
+      "scope": "Repository content and tested features only",
+      "status": "revised",
+      "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    }
   }
 ]

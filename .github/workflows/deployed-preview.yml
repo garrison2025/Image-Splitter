@@ -1,0 +1,28 @@
+name: Verify deployed preview HTTP and security
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/deployed-preview.yml', 'scripts/check-deployed.mjs']
+permissions:
+  contents: read
+jobs:
+  preview-http:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check actual Cloudflare preview responses
+        run: |
+          set -o pipefail
+          mkdir -p test-results
+          node scripts/check-deployed.mjs https://image-splitter-a39.pages.dev/ 2>&1 | tee test-results/deployed-http.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: deployed-http-evidence
+          path: test-results/deployed-http.txt
+          retention-days: 7

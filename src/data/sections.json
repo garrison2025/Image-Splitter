@@ -89,7 +89,7 @@
   ],
   "image-dimensions": [
     "Inspect image dimensions",
-    "The editor displays decoded width and height, file size and MIME type. Export the inspection record as JSON. Pixel dimensions alone do not determine physical print size."
+    "The editor displays decoded width and height, aspect ratio, file size and MIME type. Export the inspection record as JSON. It does not currently extract DPI or EXIF; pixel dimensions alone do not determine physical print size."
   ],
   "color-replacement": [
     "Replace a selected color",

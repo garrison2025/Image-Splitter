@@ -45,6 +45,10 @@
         "GIF Splitter",
         "/gif-splitter/"
       ]
+    ],
+    "workflow": [
+      "Set rows and columns or choose a fixed-pixel cut. For unequal pieces, drag the guides or enter coordinates.",
+      "Review the numbered pieces, select the ones you need, then generate PNG, JPEG or WebP files or prepare a ZIP."
     ]
   },
   {
@@ -84,6 +88,10 @@
         "Instagram Carousel Splitter",
         "/instagram-carousel-splitter/"
       ]
+    ],
+    "workflow": [
+      "Choose 1 row and 2 columns for left/right halves, or 2 rows and 1 column for top/bottom.",
+      "Keep the dividing guide at the middle for equal halves; review odd-pixel dimensions before exporting."
     ]
   },
   {
@@ -127,6 +135,10 @@
         "TikTok Banner Maker",
         "/tiktok-banner-maker/"
       ]
+    ],
+    "workflow": [
+      "Choose 1 × 3 for three side-by-side panels, or 3 × 1 for stacked panels.",
+      "Adjust both guides for unequal panels; generate numbered pieces and prepare a ZIP if needed."
     ]
   },
   {
@@ -166,6 +178,10 @@
         "Split Image into 9",
         "/split-image-in-9/"
       ]
+    ],
+    "workflow": [
+      "Choose 2 × 2 for four quadrants, 1 × 4 for strips or 4 × 1 for stacked sections.",
+      "Check the four numbered rectangles and export in row-major order."
     ]
   },
   {
@@ -205,6 +221,10 @@
         "Instagram Grid Maker",
         "/instagram-grid-maker/"
       ]
+    ],
+    "workflow": [
+      "Choose 3 rows and 3 columns to keep all source pixels in nine rectangles.",
+      "Check tile dimensions; use the Instagram grid tool instead if a fixed social-media canvas is needed."
     ]
   },
   {
@@ -244,6 +264,10 @@
         "Crop Image",
         "/crop-image/"
       ]
+    ],
+    "workflow": [
+      "Select Fixed pixels; for a tall screenshot set tile width to the image width and enter the desired section height.",
+      "Choose Keep to retain the final shorter section, Pad to extend it, or Discard only if you intend to omit it."
     ]
   },
   {
@@ -285,6 +309,10 @@
         "TikTok Banner Maker",
         "/tiktok-banner-maker/"
       ]
+    ],
+    "workflow": [
+      "Set rows, columns and custom tile dimensions, then choose Crop or Pad and adjust the focal point.",
+      "Review the profile mockup and reverse filename order; verify actual account cropping before posting."
     ]
   },
   {
@@ -325,6 +353,10 @@
         "Image Aspect Ratio Changer",
         "/aspect-ratio-changer/"
       ]
+    ],
+    "workflow": [
+      "Set one row and the desired column count, panel width and height.",
+      "Open Carousel preview to inspect seams, then export slides in reading order. The tool does not publish them."
     ]
   },
   {
@@ -365,6 +397,10 @@
         "Overlay Images",
         "/overlay-images/"
       ]
+    ],
+    "workflow": [
+      "Select the number of tiles, custom dimensions, focal point and optional text.",
+      "Inspect the mockup and filename order. These are adjustable image tiles, not guaranteed current TikTok specifications."
     ]
   },
   {
@@ -405,6 +441,10 @@
         "Image Size Checker",
         "/image-size-checker/"
       ]
+    ],
+    "workflow": [
+      "Set the physical poster dimensions, paper size, margins and overlap; inspect page count and effective DPI.",
+      "Generate the PDF and print at actual size (100%). Test a sheet before printing the full poster."
     ]
   },
   {
@@ -445,6 +485,10 @@
         "Image Size Checker",
         "/image-size-checker/"
       ]
+    ],
+    "workflow": [
+      "Open an animated GIF, select the first and last frame or a time range, and choose frame or animated tile output.",
+      "Check delays, loop settings and transparency before generating. GIF palette quantization can alter colors."
     ]
   },
   {
@@ -485,6 +529,10 @@
         "Image Resizer",
         "/image-resizer/"
       ]
+    ],
+    "workflow": [
+      "Import multiple photos, choose horizontal, vertical or grid layout, and adjust spacing and alignment.",
+      "Reorder the source files and review the combined canvas before exporting one image."
     ]
   },
   {
@@ -492,13 +540,13 @@
     "lang": "en",
     "title": "Image Size Checker – Find Pixel Dimensions and Ratio",
     "h1": "Image Size Checker",
-    "description": "Check image width, height, aspect ratio, file size and available metadata locally. See orientation and transparency information when supported.",
+    "description": "Check decoded image width, height, aspect ratio, file size and MIME type locally. Download a JSON report of the measured values.",
     "primary": "image size checker",
     "example": "Inspect a 1200 × 800 original illustration, see its 3:2 ratio, and download a JSON report with pixel dimensions, MIME type and file size. DPI is not currently reported.",
     "headings": [
       "Check pixel dimensions and file size",
       "Understand aspect ratio",
-      "DPI metadata and physical size",
+      "Pixel dimensions and physical size",
       "Frequently asked questions"
     ],
     "faq": [
@@ -524,6 +572,10 @@
         "Image Splitter for Printing",
         "/split-image-for-printing/"
       ]
+    ],
+    "workflow": [
+      "Open a supported local image and read its decoded pixel dimensions, aspect ratio, MIME type and file size.",
+      "Generate the JSON report if you need to save the numbers. DPI and EXIF fields are not currently extracted."
     ]
   },
   {
@@ -564,6 +616,10 @@
         "Image Brightener",
         "/brighten-image/"
       ]
+    ],
+    "workflow": [
+      "Choose the source color and replacement, then set tolerance and feathering to control affected pixels.",
+      "Compare the preview with the original and export PNG when transparency matters."
     ]
   },
   {
@@ -599,6 +655,10 @@
         "Image Brightener",
         "/brighten-image/"
       ]
+    ],
+    "workflow": [
+      "Open an image and inspect the inverted RGB result using the original/result comparison.",
+      "Generate PNG for lossless channel inversion; JPEG compression may prevent an exact round trip."
     ]
   },
   {
@@ -635,6 +695,10 @@
         "Overlay Images",
         "/overlay-images/"
       ]
+    ],
+    "workflow": [
+      "Select the background color, adjust tolerance and feathering, and inspect transparent edges.",
+      "Export PNG to retain alpha. This is color keying, not automatic subject recognition."
     ]
   },
   {
@@ -674,6 +738,10 @@
         "Instagram Grid Maker",
         "/instagram-grid-maker/"
       ]
+    ],
+    "workflow": [
+      "Enter the desired square width, then choose Crop or Pad and set the focal point.",
+      "Preview the square result; padding preserves the entire image while cropping may remove edges."
     ]
   },
   {
@@ -681,11 +749,11 @@
     "lang": "en",
     "title": "Image Aspect Ratio Changer – Crop or Fit Photos",
     "h1": "Image Aspect Ratio Changer",
-    "description": "Change an image to a preset or custom aspect ratio using crop or padding. Preview the fit and set your output size.",
+    "description": "Change an image to a custom aspect ratio using crop or padding. Preview the fit and set your output width and height.",
     "primary": "image aspect ratio changer",
     "example": "Fit a 1600 × 900 photo into a 1000 × 1000 canvas with padding, or fill by cropping.",
     "headings": [
-      "Choose a preset or custom ratio",
+      "Choose custom output dimensions",
       "Fit vs fill",
       "Set crop focus and output dimensions",
       "Frequently asked questions"
@@ -713,6 +781,10 @@
         "Instagram Carousel Splitter",
         "/instagram-carousel-splitter/"
       ]
+    ],
+    "workflow": [
+      "Enter the target width and height to define the new canvas ratio.",
+      "Choose Crop to fill the canvas or Pad to retain the entire picture without stretching."
     ]
   },
   {
@@ -720,11 +792,11 @@
     "lang": "en",
     "title": "Discord Banner Size – Crop and Resize Your Banner",
     "h1": "Discord Banner Size & Cropper",
-    "description": "Prepare a Discord server or profile banner with configurable dimensions. Preview the crop, adjust focal point and download the resized image.",
+    "description": "Crop or pad a Discord banner to custom dimensions. Adjust the focal point and download the resized image; verify your intended banner requirements first.",
     "primary": "discord banner size",
     "example": "Use a user-entered 960 × 540 custom canvas to crop an original landscape; label this example as custom, not an official preset.",
     "headings": [
-      "Choose server or profile banner",
+      "Set custom banner dimensions",
       "Verify current dimensions and ratio",
       "Crop or pad the banner",
       "Export and platform limits",
@@ -753,6 +825,10 @@
         "Image Aspect Ratio Changer",
         "/aspect-ratio-changer/"
       ]
+    ],
+    "workflow": [
+      "Enter the custom width and height required by your intended banner type.",
+      "Choose Crop or Pad, adjust the focal point and verify current platform requirements before saving."
     ]
   },
   {
@@ -760,12 +836,12 @@
     "lang": "en",
     "title": "Crop Image Online – Free Photo Cropper",
     "h1": "Crop Image",
-    "description": "Crop an image with a free or locked aspect ratio. Move the crop box, set exact boundaries and export the selected area locally.",
+    "description": "Crop an image using an adjustable rectangle or exact pixel coordinates. Preview the selected area and export the original-pixel crop locally.",
     "primary": "crop image",
     "example": "Crop a 1000 × 800 photo to a 400 × 300 rectangle at a chosen origin.",
     "headings": [
       "Choose a crop area",
-      "Lock a ratio or enter exact pixels",
+      "Enter exact pixel boundaries",
       "Preview and export",
       "Frequently asked questions"
     ],
@@ -792,6 +868,10 @@
         "Perspective Crop",
         "/perspective-crop/"
       ]
+    ],
+    "workflow": [
+      "Drag a rectangle or its corner handles; enter X, Y, width and height for exact original-pixel boundaries.",
+      "Select Preview result to inspect the crop, then export. The handles are free-form; for a specific ratio enter matching dimensions."
     ]
   },
   {
@@ -832,6 +912,10 @@
         "Image Aspect Ratio Changer",
         "/aspect-ratio-changer/"
       ]
+    ],
+    "workflow": [
+      "Choose Pixels or Percentage. Preserve aspect ratio unless independent width and height are intended.",
+      "Inspect output dimensions, generate files and check each result; enlargement cannot restore missing detail."
     ]
   },
   {
@@ -868,6 +952,10 @@
         "Image Resizer",
         "/image-resizer/"
       ]
+    ],
+    "workflow": [
+      "Drag all four corners to the planar subject in a convex arrangement and enter output width and height.",
+      "Preview the rectified result and export. This transforms visible pixels, not hidden content."
     ]
   },
   {
@@ -903,6 +991,10 @@
         "Invert Image Colors",
         "/invert-image-colors/"
       ]
+    ],
+    "workflow": [
+      "Adjust brightness, exposure, shadows and contrast; compare the original and result.",
+      "Review the highlight-clipping estimate (preview resolution for large images), then export at source resolution."
     ]
   },
   {
@@ -943,6 +1035,10 @@
         "TikTok Banner Maker",
         "/tiktok-banner-maker/"
       ]
+    ],
+    "workflow": [
+      "Import a base and overlays, select a layer, and adjust its position, opacity, rotation, scale or blend mode.",
+      "Drag the selected layer or use exact controls, reorder or hide it, then generate the composition."
     ]
   },
   {
@@ -983,6 +1079,10 @@
         "Overlay Images",
         "/overlay-images/"
       ]
+    ],
+    "workflow": [
+      "Open two photos, choose a horizontal or vertical layout, and set output dimensions and divider.",
+      "Adjust each focal point and optional labels, then export one comparison image."
     ]
   },
   {
@@ -1022,6 +1122,10 @@
         "Unir imágenes",
         "/es/merge-images/"
       ]
+    ],
+    "workflow": [
+      "Elige filas y columnas o un corte por píxeles. Mueve las líneas para crear piezas desiguales.",
+      "Revisa las piezas numeradas, selecciona las necesarias y genera archivos o un ZIP."
     ]
   },
   {
@@ -1057,6 +1161,10 @@
         "Dividir imagen para imprimir",
         "/es/split-image-for-printing/"
       ]
+    ],
+    "workflow": [
+      "Elige 2 × 2 para cuatro cuadrantes, 1 × 4 para franjas o 4 × 1 para secciones apiladas.",
+      "Comprueba las dimensiones y descarga las piezas numeradas por filas."
     ]
   },
   {
@@ -1097,6 +1205,10 @@
         "Cambiar tamaño de imagen",
         "/es/image-resizer/"
       ]
+    ],
+    "workflow": [
+      "Configura el tamaño físico del póster, el papel, los márgenes y el solapamiento.",
+      "Genera el PDF e imprime al 100 %; prueba una hoja antes de imprimir el póster completo."
     ]
   },
   {
@@ -1137,6 +1249,10 @@
         "Cambiar tamaño de imagen",
         "/es/image-resizer/"
       ]
+    ],
+    "workflow": [
+      "Importa varias fotos y selecciona un diseño horizontal, vertical o de cuadrícula.",
+      "Ordena los archivos, ajusta separación y alineación y genera una sola imagen."
     ]
   },
   {
@@ -1144,12 +1260,12 @@
     "lang": "es",
     "title": "Recortar imagen online gratis – Ajustar encuadre",
     "h1": "Recortar imagen",
-    "description": "Recorta una imagen con proporción libre o fija. Ajusta el área en píxeles, previsualiza y descarga el recorte en tu navegador.",
+    "description": "Recorta una imagen con un rectángulo ajustable o coordenadas exactas en píxeles. Previsualiza el área y descarga el recorte en tu navegador.",
     "primary": "recortar imagen online",
     "example": "Recorta un área de 400 × 300 de una foto de 1000 × 800 píxeles.",
     "headings": [
       "Cómo recortar una imagen",
-      "Bloquear la proporción",
+      "Introducir dimensiones exactas",
       "Ajustar y exportar",
       "Preguntas frecuentes"
     ],
@@ -1176,6 +1292,10 @@
         "Cambiar tamaño de imagen",
         "/es/image-resizer/"
       ]
+    ],
+    "workflow": [
+      "Arrastra el rectángulo o sus esquinas; introduce X, Y, ancho y alto para un recorte exacto.",
+      "Previsualiza y exporta. Para una proporción concreta, introduce dimensiones compatibles; las esquinas se ajustan libremente."
     ]
   },
   {
@@ -1216,6 +1336,10 @@
         "Unir imágenes",
         "/es/merge-images/"
       ]
+    ],
+    "workflow": [
+      "Elige píxeles o porcentaje y conserva la proporción si no quieres deformar la imagen.",
+      "Comprueba las dimensiones de salida y genera los archivos; ampliar no recupera detalles perdidos."
     ]
   },
   {
@@ -1223,7 +1347,7 @@
     "lang": "es",
     "title": "Cambiar relación de aspecto de una imagen online",
     "h1": "Cambiar relación de aspecto de una imagen",
-    "description": "Ajusta una foto a una proporción predefinida o personalizada mediante recorte o relleno, sin estirarla por defecto.",
+    "description": "Ajusta una foto a una relación de aspecto personalizada mediante recorte o relleno, sin estirarla por defecto.",
     "primary": "cambiar relacion de aspecto imagen",
     "example": "Ajusta una foto de 1600 × 900 a un lienzo cuadrado con relleno o recorte.",
     "headings": [
@@ -1255,6 +1379,10 @@
         "Dividir imagen",
         "/es/"
       ]
+    ],
+    "workflow": [
+      "Introduce el ancho y alto de destino para definir la relación de aspecto.",
+      "Elige recortar para llenar el lienzo o rellenar para conservar toda la imagen sin estirarla."
     ]
   }
 ]
