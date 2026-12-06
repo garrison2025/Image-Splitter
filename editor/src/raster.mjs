@@ -58,12 +58,13 @@ export function perspective(img,quad,w,h){
     const k=(yy*src.width+xx)*4,i=(y*w+x)*4;d.data.set(src.data.subarray(k,k+4),i);
   }g.putImageData(d,0,0);release(input);return c;
 }
+import {layerRule} from './layers.mjs';
 export function compose(images,s,mode){
   if(!images.length)throw Error('Add images first');
   const first=images[0],gap=s.gap;
   if(mode==='overlay-images'){
     const c=canvas(first.width,first.height),g=ctx(c);g.drawImage(first,0,0);
-    for(const im of images.slice(1)){g.save();g.globalAlpha=s.opacity/100;g.translate(c.width*s.focusX/100,c.height*s.focusY/100);g.rotate(s.rotation*Math.PI/180);const w=im.width*s.scale/100,h=im.height*s.scale/100;g.drawImage(im,-w/2,-h/2,w,h);g.restore()}
+    for(const [i,im] of images.slice(1).entries()){const layer=layerRule(s,i+1);if(!layer.visible)continue;g.save();g.globalAlpha=layer.opacity/100;g.globalCompositeOperation=layer.blend;g.translate(c.width*layer.x/100,c.height*layer.y/100);g.rotate(layer.rotation*Math.PI/180);const w=im.width*layer.scale/100,h=im.height*layer.scale/100;g.drawImage(im,-w/2,-h/2,w,h);g.restore()}
     textLayer(g,c,s.text);return c;
   }
   if(mode==='split-screen-photo'){

@@ -1,0 +1,4 @@
+const bounded=(v,f,min,max)=>typeof v==='number'&&Number.isFinite(v)?Math.max(min,Math.min(max,v)):f;
+export function layerRule(s,i){const o=Array.isArray(s.layers)?s.layers[i]||{}:{};return {visible:o.visible!==false,locked:o.locked===true,opacity:bounded(o.opacity,s.opacity??50,0,100),rotation:bounded(o.rotation,s.rotation??0,-180,180),scale:bounded(o.scale,s.scale??60,1,200),x:bounded(o.x,s.focusX??50,-100,200),y:bounded(o.y,s.focusY??50,-100,200),blend:['source-over','multiply','screen','overlay','darken','lighten','difference'].includes(o.blend)?o.blend:'source-over'}}
+export function remapLayers(layers,order){return order.slice(0,8).map(i=>Array.isArray(layers)?layers[i]||{}:{})}
+export function validateLayers(v,s){if(!Array.isArray(v))return [];return v.slice(0,8).map((_,i)=>layerRule({...s,layers:v},i))}
