@@ -4,13 +4,13 @@ import fs from 'node:fs';
 import {buildPolicy} from './seo-policy.mjs';
 import {assertScriptPolicy} from './script-policy.mjs';
 import {checkPageSEO,checkRobotsAndSitemap} from './deployed-seo-policy.mjs';
-const base=new URL(process.argv[2]||'https://image-splitter-a39.pages.dev/');assert(base.protocol==='https:'&&base.pathname==='/'&&!base.search&&!base.hash&&!base.username&&!base.password,'Use an HTTPS origin only');
+const site=JSON.parse(fs.readFileSync('src/data/site.json','utf8'));
+const base=new URL(process.argv[2]||site.origin);assert(base.protocol==='https:'&&base.pathname==='/'&&!base.search&&!base.hash&&!base.username&&!base.password,'Use an HTTPS origin only');
 const origin=base.origin,results=[];const expected=process.argv[3]||'';if(expected)assert(/^[0-9a-f]{40}$/i.test(expected),'Expected full commit SHA');
 const routes=JSON.parse(fs.readFileSync('src/data/routes.json','utf8'));
-const site=JSON.parse(fs.readFileSync('src/data/site.json','utf8'));
-const production=process.argv.includes('--production');const review=JSON.parse(fs.readFileSync('src/data/seo-review.json','utf8'));
-const policy=buildPolicy(routes,review,production?{SEO_RELEASE:'1',SITE_ORIGIN:origin}:{});
-if(production)assert(expected,'Production verification requires the full release commit SHA');
+const production=!process.argv.includes('--preview');const review=JSON.parse(fs.readFileSync('src/data/seo-review.json','utf8'));
+const policy=buildPolicy(routes,review,{preview:!production});
+if(production)assert.equal(origin,site.origin,'Production verification must use the canonical domain');
 function checkHeaders(h,path){assert.match(h.get('content-security-policy')||'',/default-src 'self'/,path+' missing CSP');assert.match(h.get('content-security-policy')||'',/frame-ancestors 'self'/);assert.equal(h.get('x-content-type-options'),'nosniff');assert.equal(h.get('referrer-policy'),'no-referrer')}
 async function get(path){const res=await fetch(new URL(path,origin),{redirect:'manual',signal:AbortSignal.timeout(15000)});assert.equal(res.status,200,path+' HTTP '+res.status);return res}
 let build=null;try{const res=await fetch(new URL('/build-info.json',origin),{cache:'no-store',signal:AbortSignal.timeout(15000)});if(res.ok&&res.headers.get('content-type')?.includes('json'))build=await res.json()}catch(e){if(expected)throw e}

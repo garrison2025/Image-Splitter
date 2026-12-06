@@ -1,4 +1,4 @@
-name: Verify deployed preview HTTP and security
+name: Verify live website and redirects
 on:
   workflow_dispatch:
     inputs:
@@ -24,10 +24,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Check actual Cloudflare preview responses
-        if: vars.PRODUCTION_ORIGIN == ''
+      - name: Verify exact deployed canonical website
         env:
-          EXPECTED_COMMIT: ${{ inputs.expected_commit || github.event.workflow_run.head_sha || '' }}
+          EXPECTED_COMMIT: ${{ inputs.expected_commit || github.event.workflow_run.head_sha || github.sha }}
           EVENT: ${{ github.event_name }}
         run: |
           set -o pipefail
@@ -40,51 +39,21 @@ jobs:
             fi
           fi
           for attempt in 1 2 3 4 5 6 7 8 9 10; do
-            if node scripts/check-deployed.mjs https://image-splitter-a39.pages.dev/ "$EXPECTED_COMMIT" 2>&1 | tee -a test-results/deployed-http.txt; then exit 0; fi
+            if node scripts/check-deployed.mjs "$(node -p "require('./src/data/site.json').origin")" "$EXPECTED_COMMIT" 2>&1 | tee -a test-results/deployed-http.txt; then exit 0; fi
             if [ "$attempt" -lt 10 ]; then sleep 15; fi
           done
           exit 1
-      - name: Check bound custom domain during pre-release
-        if: vars.PRODUCTION_ORIGIN == ''
-        env:
-          EXPECTED_COMMIT: ${{ inputs.expected_commit || github.event.workflow_run.head_sha || '' }}
-          EVENT: ${{ github.event_name }}
-        run: |
-          set -eo pipefail
-          if [ "$EVENT" = "workflow_run" ] && [ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$EXPECTED_COMMIT" ]; then
-            echo 'Superseded build; no custom domain deployment claim.'
-            exit 0
-          fi
-          origin=$(node -p "require('./src/data/site.json').origin")
-          for attempt in 1 2 3 4 5; do
-            if node scripts/check-deployed.mjs "$origin" "$EXPECTED_COMMIT" 2>&1 | tee -a test-results/custom-domain-http.txt; then exit 0; fi
-            if [ "$attempt" -lt 5 ]; then sleep 10; fi
-          done
-          exit 1
-      - name: Report actual hostname redirects and mail DNS
+      - name: Report canonical hostname redirects
         if: always()
         run: |
           set -o pipefail
           mkdir -p test-results
           node scripts/check-hostnames.mjs | tee test-results/hostname-dns.txt
-      - name: Monthly production check (only after origin and production branch are configured)
-        if: github.event_name == 'workflow_run' && github.event.workflow_run.event == 'schedule' && vars.PRODUCTION_ORIGIN != ''
-        env:
-          SITE_ORIGIN: ${{ vars.PRODUCTION_ORIGIN }}
-        run: |
-          set -euo pipefail
-          git fetch --no-tags origin refs/heads/production
-          git checkout --detach FETCH_HEAD
-          node scripts/check-deployed.mjs "$SITE_ORIGIN" "$(git rev-parse HEAD)" --production 2>&1 | tee test-results/production-http.txt
-          node scripts/check-hostnames.mjs --require-redirects | tee test-results/production-hostnames.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: deployed-http-evidence
           path: |
             test-results/deployed-http.txt
-            test-results/production-http.txt
-            test-results/custom-domain-http.txt
             test-results/hostname-dns.txt
-            test-results/production-hostnames.txt
           retention-days: 7

@@ -3,15 +3,17 @@ import site from '../src/data/site.json' with {type:'json'};
 export function productionOrigin(value){
  const u=new URL(value||'');if(u.protocol!=='https:'||u.username||u.password||u.port||u.pathname!=='/'||u.search||u.hash||/\.(pages\.dev|invalid|test|localhost)$/.test(u.hostname)||u.hostname==='localhost'||!u.hostname.includes('.')||u.hostname.startsWith('www.')||/^[\d.]+$/.test(u.hostname))throw Error('SEO release requires the final HTTPS custom domain, without a path');return u.origin;
 }
-export function buildPolicy(routes,review,env={}){
- const release=env.SEO_RELEASE==='1',seen=new Set(),byRoute=new Map();
+// Cloudflare supplies CF_PAGES_BRANCH automatically; no custom environment variables.
+export function isPreviewBuild(env=process.env){return !!env.CF_PAGES_BRANCH&&env.CF_PAGES_BRANCH!=='main'}
+export function buildPolicy(routes,review,{preview=false,origin:canonicalOrigin=site.origin}={}){
+ const release=!preview,seen=new Set(),byRoute=new Map();
  if(review.length!==routes.length)throw Error('Every product route needs a review record');
  for(const item of review){
   if(!routes.some(r=>r.route===item.route)||seen.has(item.route)||!['pending','hold','approved'].includes(item.status))throw Error('Invalid SEO review record '+item.route);
   seen.add(item.route);if(item.status!=='pending'&&(!/^\d{4}-\d{2}-\d{2}$/.test(item.reviewedAt||'')||!item.reason?.trim()||!Array.isArray(item.evidence)||!item.evidence.length))throw Error('Review evidence required: '+item.route);byRoute.set(item.route,item);
  }
  if(!release)return {release:false,origin:null,approved:[]};
- const origin=productionOrigin(env.SITE_ORIGIN);const approved=routes.filter(r=>byRoute.get(r.route).status==='approved').map(r=>r.route);
+ const origin=productionOrigin(canonicalOrigin);const approved=routes.filter(r=>byRoute.get(r.route).status==='approved').map(r=>r.route);
  if(!approved.length)throw Error('SEO release blocked: zero reviewed and approved routes');
  return {release,origin,approved};
 }

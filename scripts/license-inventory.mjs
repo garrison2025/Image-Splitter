@@ -1,5 +1,5 @@
 // Lockfile inventory + exact installed notice texts for the editor's declared runtime closure.
-import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';
+import fs from 'node:fs';import {isPreviewBuild} from './seo-policy.mjs';import path from 'node:path';import assert from 'node:assert/strict';
 const lock=JSON.parse(fs.readFileSync('package-lock.json','utf8')),pkg=JSON.parse(fs.readFileSync('package.json','utf8')),entries=lock.packages;
 const roots=Object.keys(pkg.dependencies).filter(n=>n!=='astro'),seen=new Set();
 function resolveDependency(from,name){let at=from;for(;;){const key=(at?at+'/':'')+'node_modules/'+name;if(entries[key])return key;if(!at)throw Error('Unresolved runtime package '+name+' from '+from);const i=at.lastIndexOf('/node_modules/');at=i<0?'':at.slice(0,i)}}
@@ -11,7 +11,7 @@ const all=Object.entries(entries).filter(([key])=>key).map(([key,v])=>({key,vers
 const issues=records.filter(r=>r.requiresReview);
 const report={scope:'Declared editor dependency closure; includes potentially tree-shaken modules. Not an exhaustive binary-bundle or legal compliance opinion. Astro and native build tools are recorded separately.',runtime:records.map(({notices,...r})=>({...r,noticeFiles:notices.map(n=>n.name)})),all,issues:issues.map(r=>r.key)};
 fs.mkdirSync('test-results',{recursive:true});fs.writeFileSync('test-results/license-inventory.json',JSON.stringify(report,null,2)+'\n');
-const notices=['SliceStudio — third-party software notices','Editor dependency closure from the exact installed lockfile. Some listed packages may not be included in final browser chunks.','See individual licenses; this list does not grant rights to user-uploaded material.','',...records.flatMap(r=>['='.repeat(72),r.name+' '+r.version+' — '+(r.license||'unverified'),...r.notices.flatMap(n=>[n.name,n.text]),...(r.requiresReview?['REVIEW REQUIRED: missing notice or unreviewed license expression.']:[]),''])].join('\n');
+const notices=['Image Splitter Lab — third-party software notices','Editor dependency closure from the exact installed lockfile. Some listed packages may not be included in final browser chunks.','See individual licenses; this list does not grant rights to user-uploaded material.','',...records.flatMap(r=>['='.repeat(72),r.name+' '+r.version+' — '+(r.license||'unverified'),...r.notices.flatMap(n=>[n.name,n.text]),...(r.requiresReview?['REVIEW REQUIRED: missing notice or unreviewed license expression.']:[]),''])].join('\n');
 fs.mkdirSync('dist',{recursive:true});fs.writeFileSync('dist/third-party-notices.txt',notices+'\n');
 console.log('Lockfile inventory:',all.length,'entries; editor closure:',records.length,'packages; review required:',issues.length);
-if(issues.length){console.warn('License review required:',issues.map(r=>r.key).join(', '));if(process.env.SEO_RELEASE==='1')throw Error('Production blocked by unresolved runtime license notices')}
+if(issues.length){console.warn('License review required:',issues.map(r=>r.key).join(', '));if(!isPreviewBuild())throw Error('Production blocked by unresolved runtime license notices')}

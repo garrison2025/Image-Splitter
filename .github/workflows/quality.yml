@@ -1,7 +1,7 @@
 name: Build and verify image workspace
 on:
   push:
-    branches: [main, v1.3-preview]
+    branches: [main]
   pull_request:
     branches: [main]
   schedule:
@@ -32,7 +32,7 @@ jobs:
           npm run build
           npm run check:seo
           node scripts/check-assets.mjs
-      - name: Verify isolated production SEO dry-run
+      - name: Verify default SEO and automatic non-main preview
         run: node scripts/test-production-release.mjs
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
@@ -42,7 +42,7 @@ jobs:
         run: npx playwright install --with-deps firefox webkit
       - name: Cross-engine critical smoke tests
         run: npx playwright test --browser=firefox --grep 'sample grid generates|poster uses actual|merge, recolor|native image decoder fallback' && npx playwright test --browser=webkit --grep 'sample grid generates|poster uses actual|merge, recolor|native image decoder fallback'
-      - name: Lighthouse 3-run median quality gates (preview, no SEO score gate)
+      - name: Lighthouse 3-run median quality gates
         run: bash scripts/lighthouse-preview.sh
       - name: Platform preset expiry report
         if: always()

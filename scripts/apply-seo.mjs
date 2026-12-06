@@ -1,8 +1,12 @@
 import fs from 'node:fs';import assert from 'node:assert/strict';
-import {buildPolicy,robotsHeaders,sitemap,metadata} from './seo-policy.mjs';
+import {buildPolicy,isPreviewBuild,robotsHeaders,sitemap,metadata} from './seo-policy.mjs';
 import {buildScriptHeader,htmlEntries} from './script-policy.mjs';
 import {protectContact} from './contact-html.mjs';
-const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),routes=read('src/data/routes.json'),review=read('src/data/seo-review.json'),policy=buildPolicy(routes,review,process.env);
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),routes=read('src/data/routes.json'),review=read('src/data/seo-review.json'),policy=buildPolicy(routes,review,{preview:isPreviewBuild()});
+if(process.env.GITHUB_ACTIONS==='true'&&!isPreviewBuild()){
+ fs.mkdirSync('test-results/raw-seo',{recursive:true});
+ for(const r of routes){const key=r.route.replace(/^\/|\/$/g,'').replaceAll('/','-')||'home';fs.copyFileSync('dist'+r.route+'index.html','test-results/raw-seo/'+key+'.html')}
+}
 for(const r of routes){
  const file='dist'+r.route+'index.html',html=fs.readFileSync(file,'utf8');
  assert(html.includes('<meta name="robots" content="noindex,follow"'),r.route+' must start noindex');

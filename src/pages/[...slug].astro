@@ -26,7 +26,7 @@ const counterpart=routes.find(x=>x.route===(es?r.route.replace(/^\/es/,''):'/es'
 const groups=routes.filter(x=>x.lang===r.lang);
 const sections=[...new Set([...keywordMap.filter(x=>x.route===r.route).map(x=>x.section),...(r.extraSections||[])])];
 const content=id=>es?(spanishSections[id]||sectionContent[id]):sectionContent[id];
-const origin=import.meta.env.SITE_ORIGIN||site.origin;
+const origin=site.origin;
 
 
 ---

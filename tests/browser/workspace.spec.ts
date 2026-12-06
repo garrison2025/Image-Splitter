@@ -7,7 +7,7 @@ import {gifLoop} from '../../editor/src/advanced.mjs';
 const require=createRequire(import.meta.url);const {parseGIF,decompressFrames}=require('gifuct-js');const {GIFEncoder}=require('gifenc');
 const routes=JSON.parse(readFileSync(new URL('../../src/data/routes.json',import.meta.url),'utf8'));
 test('all 32 routes render real editor and unique title',async({page,request})=>{
- const titles=new Set<string>();for(const r of routes){const response=await request.get(r.route);expect(response.ok()).toBeTruthy();const html=await response.text();expect(html).toContain('noindex');await page.goto(r.route);await expect(page.locator('h1')).toHaveText(r.h1);await expect(page).toHaveTitle(r.title);await expect(page.locator('iframe')).toHaveCount(1);titles.add(r.title)}expect(titles.size).toBe(32);
+ const titles=new Set<string>();for(const r of routes){const response=await request.get(r.route);expect(response.ok()).toBeTruthy();const html=await response.text();expect(html).toContain('name="robots" content="index,follow"');expect(html).toContain('rel="canonical" href="https://imagesplitterlab.com'+r.route+'"');await page.goto(r.route);await expect(page.locator('h1')).toHaveText(r.h1);await expect(page).toHaveTitle(r.title);await expect(page.locator('iframe')).toHaveCount(1);titles.add(r.title)}expect(titles.size).toBe(32);
 });
 test('sample grid generates nine original-pixel pieces and ZIP',async({page})=>{
  await page.goto('/');const editor=page.frameLocator('iframe');

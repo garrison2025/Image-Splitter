@@ -1,4 +1,4 @@
-import {resolve4,resolve6,resolveMx} from 'node:dns/promises';
+import {resolve4,resolve6} from 'node:dns/promises';
 import fs from 'node:fs';
 const site=JSON.parse(fs.readFileSync('src/data/site.json','utf8')),canonical=new URL(site.origin),strict=process.argv.includes('--require-redirects');
 const results=[];
@@ -7,6 +7,6 @@ for(const path of ['/','/split-image-in-3/?ref=hostname-check']){
  const expected=new URL(path,canonical).href;
  results.push(...await Promise.all([probe('www HTTPS','https://www.'+canonical.hostname+path,expected),probe('pages.dev HTTPS',site.previewOrigin+path,expected),probe('apex HTTP','http://'+canonical.hostname+path,expected)]));
 }
-const dns={};for(const [name,fn] of [['apex IPv4',()=>resolve4(canonical.hostname)],['www IPv4',()=>resolve4('www.'+canonical.hostname)],['apex IPv6',()=>resolve6(canonical.hostname)],['MX',()=>resolveMx(canonical.hostname)]]){try{dns[name]=await fn()}catch(e){dns[name]={error:e.code||e.message}}}
-console.log(JSON.stringify({scope:'Actual DNS and first-hop HTTP; MX does not prove mailbox receipt',dns,results},null,2));
-if(strict&&!results.every(x=>x.pass))process.exitCode=1;
+const dns={};for(const [name,fn] of [['apex IPv4',()=>resolve4(canonical.hostname)],['www IPv4',()=>resolve4('www.'+canonical.hostname)],['apex IPv6',()=>resolve6(canonical.hostname)]]){try{dns[name]=await fn()}catch(e){dns[name]={error:e.code||e.message}}}
+console.log(JSON.stringify({scope:'Actual DNS and first-hop HTTP; owner already confirmed mail receipt',dns,results},null,2));
+if(!results.every(x=>x.pass)){console.warn('WARNING: Hostname redirect configuration remains incomplete.');if(strict)process.exitCode=1;}
