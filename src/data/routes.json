@@ -294,6 +294,10 @@
       [
         "Will the platform always display the same crop?",
         "No, presets can change; confirm the current preview and adjust the aspect ratio before posting."
+      ],
+      [
+        "Does Instagram support 3:4 photos?",
+        "Instagram Help documents a supported photo ratio range from 1.91:1 through 3:4 for widths from 320 to 1080 pixels. The 1080 × 1440 shortcut fits 3:4; profile thumbnail crops and mixed carousel media may vary."
       ]
     ],
     "related": [
@@ -311,7 +315,7 @@
       ]
     ],
     "workflow": [
-      "Set rows, columns and custom tile dimensions, then choose Crop or Pad and adjust the focal point.",
+      "Set rows, columns and custom tile dimensions, then choose Crop or Pad and adjust the focal point. Choose a 1080-pixel-wide photo shortcut or custom dimensions.",
       "Review the profile mockup and reverse filename order; verify actual account cropping before posting."
     ]
   },
@@ -338,6 +342,10 @@
       [
         "Will the tool upload to Instagram?",
         "No, it only prepares and downloads images."
+      ],
+      [
+        "Does Instagram support 3:4 photos?",
+        "Instagram Help documents a supported photo ratio range from 1.91:1 through 3:4 for widths from 320 to 1080 pixels. The 1080 × 1440 shortcut fits 3:4; profile thumbnail crops and mixed carousel media may vary."
       ]
     ],
     "related": [
@@ -355,7 +363,7 @@
       ]
     ],
     "workflow": [
-      "Set one row and the desired column count, panel width and height.",
+      "Set one row and the desired column count, panel width and height. Choose a 1080-pixel-wide photo shortcut or custom dimensions.",
       "Open Carousel preview to inspect seams, then export slides in reading order. The tool does not publish them."
     ]
   },
@@ -792,9 +800,9 @@
     "lang": "en",
     "title": "Discord Banner Size – Crop and Resize Your Banner",
     "h1": "Discord Banner Size & Cropper",
-    "description": "Crop or pad a Discord banner to custom dimensions. Adjust the focal point and download the resized image; verify your intended banner requirements first.",
+    "description": "Crop or pad Discord server and profile banners with documented size shortcuts or custom dimensions. Preview and export a static image locally.",
     "primary": "discord banner size",
-    "example": "Use a user-entered 960 × 540 custom canvas to crop an original landscape; label this example as custom, not an official preset.",
+    "example": "Use the documented server banner dimensions, 960 × 540, to crop an original landscape. The user and per-server profile shortcuts use different sizes.",
     "headings": [
       "Set custom banner dimensions",
       "Verify current dimensions and ratio",
@@ -804,12 +812,12 @@
     ],
     "faq": [
       [
-        "Are server and profile banners identical?",
-        "No. Check current requirements for your banner type and enter the custom dimensions; there is no verified platform-specific preset."
+        "What size should a Discord banner be?",
+        "Discord documents a 960 × 540 server banner, a 680 × 240 minimum user profile banner, and a recommended 600 × 240 minimum per-server profile banner. These are different targets."
       ],
       [
         "Can I enter my own dimensions?",
-        "Yes, all platform presets allow custom dimensions."
+        "Yes. The editor provides shortcuts and editable dimensions. This tool exports static images; animated banner creation is not offered here."
       ]
     ],
     "related": [
@@ -827,8 +835,8 @@
       ]
     ],
     "workflow": [
-      "Enter the custom width and height required by your intended banner type.",
-      "Choose Crop or Pad, adjust the focal point and verify current platform requirements before saving."
+      "Choose Server banner (960 × 540), User profile (680 × 240), Per-server profile (600 × 240) or enter custom dimensions.",
+      "Crop or pad and adjust focus. Export PNG/JPEG, then check the upload requirements and file size."
     ]
   },
   {

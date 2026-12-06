@@ -209,6 +209,14 @@
         "https://stunna-app.com/instagram-grid-maker"
       ],
       "finding": "Custom dimensions, mockup and reversed numbering fit intent. 3:4 profile presets require current platform verification."
+    },
+    "platformEvidence": {
+      "checked": "2026-12-06",
+      "sources": [
+        "https://my.workplace.com/help/instagram/1631821640426723",
+        "https://www.theverge.com/news/676549/instagram-3-4-aspect-ratio-photos-phones-square-rectangle"
+      ],
+      "scope": "Photo aspect ratio support; not guaranteed profile grid or mixed-media rendering"
     }
   },
   {
@@ -239,6 +247,14 @@
         "https://madegooddesigns.com/tools/image-splitter/"
       ],
       "finding": "Seamless panels and reading order match; convenient ratio presets are a gap."
+    },
+    "platformEvidence": {
+      "checked": "2026-12-06",
+      "sources": [
+        "https://my.workplace.com/help/instagram/1631821640426723",
+        "https://www.theverge.com/news/676549/instagram-3-4-aspect-ratio-photos-phones-square-rectangle"
+      ],
+      "scope": "Photo aspect ratio support; not guaranteed profile grid or mixed-media rendering"
     }
   },
   {
@@ -569,6 +585,15 @@
         "https://discordtools.de/en/avatar-tool"
       ],
       "finding": "Specific banner presets and visual platform mockups are gaps. Competitor dimensions are inconsistent; verify official guidance before promising a preset."
+    },
+    "platformEvidence": {
+      "checked": "2026-12-06",
+      "sources": [
+        "https://support.discord.com/hc/en-us/articles/360028716472-Server-Banners",
+        "https://support.discord.com/hc/en-us/articles/4403147417623-Custom-Profiles",
+        "https://support.discord.com/hc/en-us/articles/4409388345495-Per-Server-Profiles"
+      ],
+      "scope": "Official documented dimensions, not live account upload verification"
     }
   },
   {

@@ -33,7 +33,7 @@
   ],
   "grid-sizes": [
     "Select a grid size",
-    "The 1 × 3, 2 × 3 and 3 × 3 presets produce three, six or nine tiles. The tile width and height are editable rather than guaranteed current platform dimensions."
+    "The 1 × 3, 2 × 3 and 3 × 3 layouts produce three, six or nine tiles. Choose square, 4:5, 3:4 or landscape photo dimensions. Instagram Help documents photo widths from 320 to 1080 pixels with ratios from 1.91:1 to 3:4. Profile thumbnail crops can vary; use the preview as an illustration."
   ],
   "posting-order": [
     "Plan the posting sequence",
@@ -121,7 +121,7 @@
   ],
   "discord-banner-preset": [
     "Check your banner target",
-    "Server and profile banners have different requirements. The editor uses editable custom dimensions until current platform specifications have been verified."
+    "Discord documents 960 × 540 (16:9) for server banners, 680 × 240 minimum for user profile banners, and 600 × 240 recommended minimum for per-server profiles. Use the matching shortcut or custom dimensions. PNG and JPEG are supported; verify size and account requirements. Keep the upper 48 pixels of a 960 × 540 server banner visually simple. These are distinct targets, not one universal banner size."
   ],
   "crop-selection": [
     "Set the crop rectangle",
