@@ -1,0 +1,318 @@
+{
+  "/": [
+    [
+      "/split-image-in-2/",
+      "One picture, two original-pixel halves."
+    ],
+    [
+      "/split-image-in-9/",
+      "Nine original-pixel files for a general 3 × 3 grid."
+    ],
+    [
+      "/long-image-splitter/",
+      "Fixed-height sections for long screenshots or tall artwork."
+    ],
+    [
+      "/instagram-carousel-splitter/",
+      "A panorama prepared as consecutive swipeable slides."
+    ],
+    [
+      "/instagram-grid-maker/",
+      "Separate profile posts, with thumbnail and posting-order previews."
+    ],
+    [
+      "/split-image-for-printing/",
+      "One multi-page PDF for a physical poster, with overlap and margins."
+    ],
+    [
+      "/split-screen-photo/",
+      "Two different pictures in a single comparison, rather than splitting one source."
+    ]
+  ],
+  "/split-image-in-2/": [
+    [
+      "/split-screen-photo/",
+      "Make a single before/after comparison from two source photos."
+    ],
+    [
+      "/instagram-carousel-splitter/",
+      "Create two equal-sized slides at a chosen social-media aspect ratio."
+    ]
+  ],
+  "/split-image-in-3/": [
+    [
+      "/instagram-carousel-splitter/",
+      "Create three same-sized slides for a single carousel post."
+    ],
+    [
+      "/tiktok-banner-maker/",
+      "Prepare a three-tile profile banner with optional text and posting order."
+    ]
+  ],
+  "/split-image-in-4/": [
+    [
+      "/split-image-for-printing/",
+      "For four physical sheets, choose a 2 × 2 paper grid and inspect the calculated poster size."
+    ],
+    [
+      "/split-image-in-9/",
+      "For nine separate image files, use the 3 × 3 original-pixel layout."
+    ]
+  ],
+  "/split-image-in-9/": [
+    [
+      "/instagram-grid-maker/",
+      "Prepare nine individual profile posts with custom tile dimensions, thumbnail crop and posting order."
+    ],
+    [
+      "/split-image-for-printing/",
+      "For paper sheets rather than nine raster files, calculate a poster PDF."
+    ]
+  ],
+  "/long-image-splitter/": [
+    [
+      "/",
+      "Choose a row count instead if you need equal sections rather than a fixed pixel height."
+    ],
+    [
+      "/split-image-for-printing/",
+      "Choose a physical poster size and paper settings instead of pixel heights."
+    ]
+  ],
+  "/instagram-grid-maker/": [
+    [
+      "/split-image-in-9/",
+      "Use original-pixel rectangles for a general nine-tile image, without social-media fit or crop."
+    ],
+    [
+      "/instagram-carousel-splitter/",
+      "Prepare consecutive slides for one carousel post rather than separate profile posts."
+    ]
+  ],
+  "/instagram-carousel-splitter/": [
+    [
+      "/instagram-grid-maker/",
+      "Use a profile grid if the pieces will be published as separate posts."
+    ],
+    [
+      "/split-image-in-3/",
+      "Use original-pixel cuts when you do not need a social-media canvas."
+    ]
+  ],
+  "/tiktok-banner-maker/": [
+    [
+      "/split-image-in-3/",
+      "Divide an existing banner into three original-pixel files without adding a text layer."
+    ],
+    [
+      "/overlay-images/",
+      "Build a single layered image from multiple sources instead of a multi-tile banner."
+    ]
+  ],
+  "/split-image-for-printing/": [
+    [
+      "/image-size-checker/",
+      "Inspect source pixels and available resolution metadata before setting a physical print size."
+    ],
+    [
+      "/long-image-splitter/",
+      "Export fixed-height raster sections instead of a paper-sized PDF."
+    ]
+  ],
+  "/gif-splitter/": [
+    [
+      "/",
+      "Split a still PNG, JPEG, WebP or supported BMP into rectangular pieces."
+    ]
+  ],
+  "/merge-images/": [
+    [
+      "/overlay-images/",
+      "Stack photos or text on the same canvas and control opacity and layer order."
+    ],
+    [
+      "/split-screen-photo/",
+      "Create one fixed-size comparison with separate focal positions and an adjustable divider."
+    ]
+  ],
+  "/image-size-checker/": [
+    [
+      "/image-resizer/",
+      "Change pixel dimensions instead of only reading them."
+    ],
+    [
+      "/split-image-for-printing/",
+      "Calculate physical print dimensions and paper layout using an intended size."
+    ]
+  ],
+  "/recolor-image/": [
+    [
+      "/green-screen-remover/",
+      "Remove a selected solid color to transparency rather than replacing it with another color."
+    ],
+    [
+      "/invert-image-colors/",
+      "Invert all RGB channels instead of targeting a chosen color."
+    ]
+  ],
+  "/invert-image-colors/": [
+    [
+      "/recolor-image/",
+      "Replace a selected color or change hue and saturation without inverting the whole image."
+    ]
+  ],
+  "/green-screen-remover/": [
+    [
+      "/recolor-image/",
+      "Replace the key color with another color rather than making it transparent."
+    ]
+  ],
+  "/square-image/": [
+    [
+      "/crop-image/",
+      "Select a precise rectangle when a square output canvas is not required."
+    ],
+    [
+      "/aspect-ratio-changer/",
+      "Choose a non-square canvas ratio with crop or padding."
+    ]
+  ],
+  "/aspect-ratio-changer/": [
+    [
+      "/image-resizer/",
+      "Change pixel dimensions while preserving the original ratio."
+    ],
+    [
+      "/crop-image/",
+      "Choose an exact source-pixel rectangle rather than fitting a new canvas."
+    ]
+  ],
+  "/discord-banner-size/": [
+    [
+      "/aspect-ratio-changer/",
+      "Fit an image to a custom ratio without using a platform shortcut."
+    ]
+  ],
+  "/crop-image/": [
+    [
+      "/image-resizer/",
+      "Change pixel dimensions without selecting a smaller region."
+    ],
+    [
+      "/perspective-crop/",
+      "Correct a skewed four-corner subject instead of a rectangular crop."
+    ]
+  ],
+  "/image-resizer/": [
+    [
+      "/image-size-checker/",
+      "Check dimensions and metadata without changing the image."
+    ],
+    [
+      "/aspect-ratio-changer/",
+      "Change the canvas shape with crop or padding rather than proportionate resizing."
+    ]
+  ],
+  "/perspective-crop/": [
+    [
+      "/crop-image/",
+      "Choose a rectangular selection if perspective correction is unnecessary."
+    ]
+  ],
+  "/brighten-image/": [
+    [
+      "/recolor-image/",
+      "Replace a selected hue instead of correcting exposure or shadow tones."
+    ]
+  ],
+  "/overlay-images/": [
+    [
+      "/merge-images/",
+      "Arrange distinct photos side by side or in a grid instead of layering them."
+    ],
+    [
+      "/split-screen-photo/",
+      "Compare two photos using a dedicated adjustable divider."
+    ]
+  ],
+  "/split-screen-photo/": [
+    [
+      "/split-image-in-2/",
+      "Divide one source image into two separate files, rather than merging two inputs."
+    ],
+    [
+      "/merge-images/",
+      "Join the full source photos in a horizontal, vertical or grid layout."
+    ]
+  ],
+  "/es/": [
+    [
+      "/es/split-image-in-4/",
+      "Cuatro partes de una imagen, conservando los píxeles originales."
+    ],
+    [
+      "/es/split-image-for-printing/",
+      "Un PDF de varias hojas para imprimir un póster con márgenes y solapamiento."
+    ],
+    [
+      "/es/merge-images/",
+      "Combinar varias imágenes en un único archivo."
+    ],
+    [
+      "/es/crop-image/",
+      "Extraer un rectángulo exacto de la imagen."
+    ],
+    [
+      "/es/image-resizer/",
+      "Cambiar las dimensiones en píxeles o por porcentaje."
+    ]
+  ],
+  "/es/split-image-in-4/": [
+    [
+      "/es/split-image-for-printing/",
+      "Para cuatro hojas de papel, elige una cuadrícula de 2 × 2 hojas y revisa el tamaño calculado."
+    ]
+  ],
+  "/es/split-image-for-printing/": [
+    [
+      "/es/",
+      "Para descargar piezas de imagen por separado, usa la cuadrícula de píxeles en lugar de un PDF."
+    ]
+  ],
+  "/es/merge-images/": [
+    [
+      "/es/",
+      "Para dividir una sola imagen en archivos separados, usa la herramienta de división."
+    ]
+  ],
+  "/es/crop-image/": [
+    [
+      "/es/image-resizer/",
+      "Cambia el tamaño en píxeles sin seleccionar una región menor."
+    ],
+    [
+      "/es/aspect-ratio-changer/",
+      "Ajusta la forma del lienzo mediante recorte o relleno."
+    ]
+  ],
+  "/es/image-resizer/": [
+    [
+      "/es/crop-image/",
+      "Extrae una zona concreta en píxeles originales."
+    ],
+    [
+      "/es/aspect-ratio-changer/",
+      "Cambia la proporción del lienzo con recorte o relleno."
+    ]
+  ],
+  "/es/aspect-ratio-changer/": [
+    [
+      "/es/image-resizer/",
+      "Cambia las dimensiones manteniendo la proporción original."
+    ],
+    [
+      "/es/crop-image/",
+      "Selecciona un rectángulo exacto en lugar de ajustar un lienzo."
+    ]
+  ]
+}

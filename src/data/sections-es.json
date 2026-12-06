@@ -10,5 +10,13 @@
   "poster-calculation": [
     "Calcular cuántas hojas necesitas",
     "Sean W y H las dimensiones del póster. Resta los márgenes izquierdo y derecho al ancho del papel para obtener el ancho imprimible A; resta los márgenes superior e inferior a la altura para obtener B. Los solapamientos horizontal Ox y vertical Oy deben ser menores que A y B. Columnas = max(1, ceil((W − Ox) / (A − Ox))); filas = max(1, ceil((H − Oy) / (B − Oy))). Multiplica columnas por filas. Un póster de 400 × 560 mm en A4 vertical, con márgenes de 5 mm y solapamiento de 5 mm, requiere 3 × 2 hojas. Compara la orientación alternativa y mide una hoja impresa al 100 %."
+  ],
+  "split-integer-boundaries": [
+    "Cómo se divide una cuadrícula sin perder píxeles",
+    "Para una imagen de ancho W y alto H, con C columnas y R filas, los límites verticales son floor(i × W / C) para i = 0…C y los horizontales floor(j × H / R) para j = 0…R. Cada pieza mide la diferencia entre dos límites consecutivos. Así se conserva la imagen original incluso cuando sus dimensiones no son divisibles por el número de piezas. Usa margen y separación cero para conservar todos los píxeles. Las guías personalizadas, el relleno, el descarte, el recorte social y los cortes diagonales siguen otras reglas."
+  ],
+  "local-file-limits": [
+    "Formatos compatibles y límites locales",
+    "Las herramientas de imagen fija admiten PNG, JPEG, WebP estático y BMP de Windows sin compresión de 24 o 32 bits. Para GIF animado, utiliza la herramienta GIF. No se admite WebP animado, AVIF, HEIC ni SVG. El editor comprueba las dimensiones antes de decodificar: hasta 8 megapíxeles en modo de pantalla pequeña o 20 megapíxeles en los demás casos, con una dimensión máxima de 32 767 píxeles. Son límites de la aplicación, no garantías de capacidad del dispositivo. Las salidas ráster habituales tienen un límite de 64 MiB y hasta 200 archivos en pantalla pequeña o 500 en los demás casos. La memoria disponible y otros límites pueden reducir la capacidad; selecciona menos piezas o usa una imagen menor."
   ]
 }

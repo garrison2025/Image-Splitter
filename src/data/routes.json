@@ -60,7 +60,10 @@
       "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
     },
     "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
-    "extraSections": []
+    "extraSections": [
+      "split-integer-boundaries",
+      "local-file-limits"
+    ]
   },
   {
     "route": "/split-image-in-2/",
@@ -533,7 +536,7 @@
       ],
       [
         "How do I preserve print size?",
-        "Print at actual size or 100% and check the physical size. The 50 mm calibration mark requires margins of at least 8 mm."
+        "Print at actual size or 100% and measure a test sheet. With marks enabled, a 50 mm calibration line is added when the bottom margin is at least 8 mm and printable width is at least 70 mm."
       ]
     ],
     "related": [
@@ -1421,7 +1424,10 @@
       "source": "User-supplied V1.3 Semrush export; historical source metrics, not this site's rankings"
     },
     "indexPolicy": "INDEX_ELIGIBLE_AFTER_QA",
-    "extraSections": []
+    "extraSections": [
+      "split-integer-boundaries",
+      "local-file-limits"
+    ]
   },
   {
     "route": "/es/split-image-in-4/",
@@ -1495,7 +1501,7 @@
       ],
       [
         "¿Cómo mantengo el tamaño real?",
-        "Imprime al 100 % y comprueba el tamaño físico. La marca de calibración de 50 mm requiere márgenes de al menos 8 mm."
+        "Imprime al 100 % y mide una hoja de prueba. Con las marcas activadas, la línea de calibración de 50 mm se añade si el margen inferior es de al menos 8 mm y el ancho imprimible es de al menos 70 mm."
       ]
     ],
     "related": [

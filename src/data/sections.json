@@ -186,5 +186,13 @@
   "poster-calculation": [
     "Calculate the number of printed sheets",
     "Let W and H be the intended poster dimensions. For paper width Pw and height Ph, subtract the left/right and top/bottom margins to obtain printable width A and height B. Subtract the horizontal and vertical overlaps Ox and Oy to obtain the repeat distances. Columns = max(1, ceil((W − Ox) / (A − Ox))); rows = max(1, ceil((H − Oy) / (B − Oy))). Multiply columns by rows. Overlap must be smaller than the corresponding printable dimension. With A4 portrait paper, 5 mm margins and 5 mm overlap, a 400 × 560 mm poster needs 3 columns × 2 rows. Compare the other paper orientation before printing, and measure a test sheet at 100% scale."
+  ],
+  "split-integer-boundaries": [
+    "How equal-pixel grid splitting works",
+    "For an image of width W and height H, with C columns and R rows, the vertical boundaries are floor(i × W / C) for i = 0…C, and horizontal boundaries are floor(j × H / R) for j = 0…R. Tile width and height are the differences between consecutive boundaries. This covers the whole original image without losing odd edge pixels in the default equal grid. Use zero margin and gap if you want to keep every source pixel. Custom guides, fixed-pixel discard, padding, social crop and diagonal modes follow different rules."
+  ],
+  "local-file-limits": [
+    "Supported files and local processing limits",
+    "The still-image tools accept PNG, JPEG, static WebP and uncompressed 24-bit or 32-bit Windows BMP. Use GIF Splitter for animated GIF. Animated WebP, AVIF, HEIC and SVG input are not supported. The editor checks the image dimensions before decoding: up to 8 megapixels in small-screen mode or 20 megapixels otherwise, with a maximum dimension of 32,767 pixels. These are application caps, not guaranteed device capacity. The generated-output cap for ordinary raster jobs is 64 MiB, with up to 200 outputs in small-screen mode or 500 otherwise. Very large files, composition, animations or limited-memory browsers may reach additional limits earlier. Split a smaller source or select fewer pieces if you reach a limit."
   ]
 }
