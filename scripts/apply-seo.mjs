@@ -1,5 +1,6 @@
 import fs from 'node:fs';import assert from 'node:assert/strict';
 import {buildPolicy,robotsHeaders,sitemap,metadata} from './seo-policy.mjs';
+import {buildScriptHeader,htmlEntries} from './script-policy.mjs';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),routes=read('src/data/routes.json'),review=read('src/data/seo-review.json'),policy=buildPolicy(routes,review,process.env);
 for(const r of routes){
  const file='dist'+r.route+'index.html',html=fs.readFileSync(file,'utf8');
@@ -9,7 +10,7 @@ for(const r of routes){
  assert(updated!==html);fs.writeFileSync(file,updated);
 }
 const map=sitemap(routes,policy),robots='User-agent: *\nAllow: /\n';
-fs.writeFileSync('dist/_headers',robotsHeaders(fs.readFileSync('public/_headers','utf8'),routes,policy));
+fs.writeFileSync('dist/_headers',buildScriptHeader(robotsHeaders(fs.readFileSync('public/_headers','utf8'),routes,policy),htmlEntries()));
 fs.writeFileSync('dist/robots.txt',robots+(map?'Sitemap: '+policy.origin+'/sitemap.xml\n':''));
 if(map)fs.writeFileSync('dist/sitemap.xml',map);else fs.rmSync('dist/sitemap.xml',{force:true});
 fs.mkdirSync('test-results',{recursive:true});fs.writeFileSync('test-results/seo-build.json',JSON.stringify({release:policy.release,origin:policy.origin,approved:policy.approved,held:routes.filter(r=>!policy.approved.includes(r.route)).map(r=>r.route)},null,2));
