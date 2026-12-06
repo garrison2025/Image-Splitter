@@ -7,3 +7,7 @@ V1.3 preview, simplified single-project deployment. All 32 public tool routes an
 - Local: npm install; npm test; npm run build; npm run preview:site; npm run check:seo; npm run test:browser.
 - No ads or third-party script execution. Main and editor share an origin, so this is NOT a cross-origin security boundary. Do not enable third-party ads in this architecture. Before monetization, design and verify an isolation boundary (a dedicated editor hostname may use the same Pages deployment with host-specific policy) or choose a proven safe alternative. Keep preview noindex until release gates close.
 - Do not publish raw Semrush exports.
+
+## Production SEO and reproducible installs
+
+Use `npm ci` with the committed lockfile. Preview builds default to `noindex,follow` and do not publish a sitemap. Do not set `SEO_RELEASE=1` until a final custom HTTPS domain is bound, route-by-route quality evidence is recorded in `src/data/seo-review.json`, and production readiness is independently verified. Set `SITE_ORIGIN=https://your-final-domain` and `SEO_RELEASE=1` only after approval. The build publishes canonical metadata, reciprocal hreflang and sitemap URLs only for explicitly approved product routes; editor, legal and held routes remain noindex. No domain, search indexing or advertising status is implied by a build. Run `npm run build && npm run check:seo` and verify production HTTP headers before requesting indexing.
