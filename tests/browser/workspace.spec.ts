@@ -96,3 +96,9 @@ test('studio shows real tile previews, selection state and reduced-motion prefer
  await ed.getByRole('button',{name:'Toggle theme'}).click();await expect(ed.locator('.app')).toHaveClass(/dark/);await page.reload();await expect(page.frameLocator('iframe').locator('.app')).toHaveClass(/dark/);await page.frameLocator('iframe').getByRole('button',{name:'Toggle theme'}).click();
  await page.screenshot({path:'test-results/studio-motion-reduced.png',fullPage:true});
 });
+
+test('searchable tool library preserves files and mobile panel switch reaches output',async({page})=>{
+ await page.setViewportSize({width:390,height:844});await page.goto('/');const ed=page.frameLocator('iframe');await ed.getByRole('button',{name:'Try an original sample'}).click();await expect(ed.getByText('1200 × 900 px · 9 pieces')).toBeVisible();
+ await ed.getByRole('button',{name:'Find a tool'}).click();await expect(ed.getByRole('dialog')).toBeVisible();await ed.getByRole('textbox',{name:'Search tools'}).fill('half');await ed.getByRole('button',{name:'Split in half',exact:false}).click();await expect(ed.getByRole('dialog')).not.toBeVisible();await expect(ed.getByText('1200 × 900 px · 2 pieces')).toBeVisible();
+ await ed.locator('.mobile-panels').getByRole('button',{name:/Output/}).click();await expect(ed.locator('.left')).not.toBeVisible();await expect(ed.locator('.right')).toBeVisible();await ed.getByTestId('generate').click();await expect(ed.getByText('2 files ready to save')).toBeVisible({timeout:20000});await page.screenshot({path:'test-results/mobile-output-panel.png',fullPage:true});
+});
