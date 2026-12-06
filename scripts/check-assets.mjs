@@ -5,3 +5,5 @@ if(!fs.existsSync('dist/third-party-notices.txt')||!fs.existsSync('test-results/
 const csp=headerCsp(fs.readFileSync('dist/_headers','utf8'));for(const [label,html] of htmlEntries())assertScriptPolicy(csp,html,label);console.log('First-party script CSP and inline hashes checked on every generated HTML document');
 
 const site=JSON.parse(fs.readFileSync('src/data/site.json','utf8'));const contact=fs.readFileSync('dist/contact/index.html','utf8');if(!contact.includes('mailto:'+site.contact)||!contact.includes(site.name))throw Error('Missing configured contact or site name');const manifest=JSON.parse(fs.readFileSync('dist/site.webmanifest','utf8'));if(manifest.name!==site.name)throw Error('Manifest name mismatch');console.log('Domain-aligned brand and public contact verified in build');
+
+if((contact.match(/<!--email_off-->/g)||[]).length!==2||!fs.readFileSync('dist/_headers','utf8').includes('/contact/\n  Cache-Control: no-cache, no-transform'))throw Error('Missing explicit public contact edge-transform protection');
