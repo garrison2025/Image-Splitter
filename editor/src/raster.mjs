@@ -1,18 +1,21 @@
 import {bmpHeader,bmpPixels} from './bmp.mjs';
 import {mergeSizes} from './editing-options.mjs';
 import {clamp,checkPixels,homography} from './geometry.mjs';
-import {imageHeader} from './image-header.mjs';
+import {imageHeader,resolveImageType,assertStaticPng} from './image-header.mjs';
 export const canvas=(w,h)=>{checkPixels(w,h,typeof matchMedia!=='undefined'&&matchMedia('(max-width: 700px)').matches);const c=typeof document==='undefined'?new OffscreenCanvas(w,h):document.createElement('canvas');c.width=w;c.height=h;return c};
 export const ctx=c=>c.getContext('2d',{willReadFrequently:true});
 export function release(c){if(!c)return;if((typeof HTMLCanvasElement!=='undefined'&&c instanceof HTMLCanvasElement)||(typeof OffscreenCanvas!=='undefined'&&c instanceof OffscreenCanvas)){c.width=1;c.height=1}else c.close?.()}
 export async function decode(file,mobile){
   if(!file||file.size>50*1024*1024)throw Error('File is missing or exceeds 50 MiB');
-  if(!['image/jpeg','image/png','image/webp','image/gif','image/bmp','image/x-ms-bmp'].includes(file.type))throw Error('Choose PNG, JPEG, WebP, uncompressed BMP or GIF');
-  const {width,height}=imageHeader(new Uint8Array(await file.slice(0,1024*1024).arrayBuffer()),file.type);checkPixels(width,height,mobile);
-  if(['image/bmp','image/x-ms-bmp'].includes(file.type)){const bytes=new Uint8Array(await file.arrayBuffer()),p=bmpHeader(bytes);checkPixels(p.width,p.height,mobile);const pixels=bmpPixels(bytes,p),c=canvas(p.width,p.height);try{ctx(c).putImageData(new ImageData(pixels,p.width,p.height),0,0);return c}catch(e){release(c);throw e}}
-  let b=null;if(typeof createImageBitmap==='function'){try{b=await createImageBitmap(file,{imageOrientation:'from-image'})}catch{/* use native image decoder fallback */}}
+  const head=new Uint8Array(await file.slice(0,1024*1024).arrayBuffer()),type=resolveImageType(head,file.type);
+  if(type==='image/gif')throw Error('GIF input requires GIF Splitter');
+  const {width,height}=imageHeader(head,type);checkPixels(width,height,mobile);
+  if(type==='image/png')await assertStaticPng(file,head);
+  const source=file.type===type?file:file.slice(0,file.size,type);
+  if(type==='image/bmp'){const bytes=new Uint8Array(await file.arrayBuffer()),p=bmpHeader(bytes);checkPixels(p.width,p.height,mobile);const pixels=bmpPixels(bytes,p),c=canvas(p.width,p.height);try{ctx(c).putImageData(new ImageData(pixels,p.width,p.height),0,0);return c}catch(e){release(c);throw e}}
+  let b=null;if(typeof createImageBitmap==='function'){try{b=await createImageBitmap(source,{imageOrientation:'from-image'})}catch{/* use native image decoder fallback */}}
   if(b){try{checkPixels(b.width,b.height,mobile);return b}catch(e){b.close();throw e}}
-  const url=URL.createObjectURL(file);try{const image=new Image();await new Promise((resolve,reject)=>{image.onload=resolve;image.onerror=()=>reject(Error('Image could not be decoded'));image.src=url});checkPixels(image.naturalWidth,image.naturalHeight,mobile);const c=canvas(image.naturalWidth,image.naturalHeight);try{ctx(c).drawImage(image,0,0);return c}catch(e){release(c);throw e}}finally{URL.revokeObjectURL(url)}
+  const url=URL.createObjectURL(source);try{const image=new Image();await new Promise((resolve,reject)=>{image.onload=resolve;image.onerror=()=>reject(Error('Image could not be decoded'));image.src=url});checkPixels(image.naturalWidth,image.naturalHeight,mobile);const c=canvas(image.naturalWidth,image.naturalHeight);try{ctx(c).drawImage(image,0,0);return c}catch(e){release(c);throw e}}finally{URL.revokeObjectURL(url)}
 }
 export function region(img,t){
   const c=canvas(t.ow||t.w,t.oh||t.h),g=ctx(c);
