@@ -65,3 +65,5 @@ main,nav,footer,.intro,.intro-copy,.workspace,.editor-shell,.details,.details>se
 /* Domain-aligned identity: preserve existing icon and fit narrow navigation. */
 .brand-wordmark{font-size:clamp(15px,2vw,19px);letter-spacing:-.65px}
 @media(max-width:380px){.brand-wordmark{font-size:14px;letter-spacing:-.7px}}
+
+.example-facts .example-settings dd{font-weight:500;line-height:1.55}.example-facts .example-settings{grid-template-columns:1fr;gap:5px}.example-facts .example-settings dt{font-weight:650;color:var(--ink)}

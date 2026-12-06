@@ -157,3 +157,6 @@ User confirmed actual support mailbox receipt; no more test messages. Latest b95
 
 ## Superseding simplified launch decision (2026-12-06)
 User explicitly chose main-only automatic deployment and no manual environment variables. Default build uses site.json canonical origin and all approved routes; non-main Cloudflare branch previews automatically stay noindex. Removed manual promotion workflow and PRODUCTION_ORIGIN dependency. CI checks default production and non-main preview, and exact deployed apex; hostname redirect diagnostics remain. Historical promotion instructions above are superseded. Main Git integration auto-deploys before CI finishes; this trade-off is intentional for low maintenance. WWW DNS and Pages.dev permanent redirects remain dashboard tasks. No repeat mailbox receipt test and no TinyFish. Advertising remains off. Latest CI/deploy pending.
+
+## SEO/GEO evidence refinement
+Added localized concrete reproducible settings across 32 routes based on the existing worked-example recipes and verified outputs. Actual PNG output previews become route-specific share images, image sitemap entries and WebApplication ImageObject values; PDF/JSON use existing brand share fallback. Tests cover content and image metadata; unchanged assets/hashes. No route or keyword expansion. See docs/SEO-GEO-2026-12-06.md. Latest CI/HTTP pending.

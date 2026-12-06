@@ -1,0 +1,84 @@
+{
+  "split": [
+    "3 rows × 3 columns; original-pixel grid. Each of the nine tiles is 400 × 300 pixels.",
+    "3 filas × 3 columnas, con píxeles originales. Cada una de las nueve piezas mide 400 × 300 píxeles."
+  ],
+  "split-image-in-2": [
+    "1 row × 2 columns. A 1001-pixel width splits into widths of 500 and 501, retaining the odd pixel."
+  ],
+  "split-image-in-3": [
+    "1 row × 3 columns. The 1500-pixel width divides into three 500-pixel panels."
+  ],
+  "split-image-in-4": [
+    "2 rows × 2 columns; four quadrants, each 400 × 300 pixels.",
+    "2 filas × 2 columnas; cuatro cuadrantes de 400 × 300 píxeles."
+  ],
+  "split-image-in-9": [
+    "3 rows × 3 columns; original-pixel tiles, not a social profile crop."
+  ],
+  "long-image-splitter": [
+    "Fixed-pixel tiles: 800 × 1000 px, keep the remainder. The final section is 800 × 500 px."
+  ],
+  "instagram-grid-maker": [
+    "3 × 3 layout, 600 × 600 px example tiles. This is a test canvas, not a recommended upload resolution."
+  ],
+  "instagram-carousel-splitter": [
+    "Three 1000 × 1000 px panels from a 3000 × 1000 px panorama. Review seams before posting."
+  ],
+  "tiktok-banner-maker": [
+    "Three 600 × 600 px tiles with editable text STUDIO. These example dimensions are not an official TikTok banner specification."
+  ],
+  "split-image-for-printing": [
+    "400 × 560 mm poster, A4 sheets, 5 mm margins and 5 mm overlap. The generated PDF contains six pages; physical print size must be checked separately.",
+    "Póster de 400 × 560 mm, hojas A4, márgenes de 5 mm y solapamiento de 5 mm. El PDF contiene seis páginas; comprueba el tamaño físico al imprimir."
+  ],
+  "gif-splitter": [
+    "Three frames with source delays of 100, 200 and 300 ms. Extract all three as separate PNG files."
+  ],
+  "merge-images": [
+    "Two 600 × 400 px images side by side with a 20 px gap produce a 1220 × 400 px canvas.",
+    "Dos imágenes de 600 × 400 px en horizontal, con 20 px de separación, producen un lienzo de 1220 × 400 px."
+  ],
+  "image-size-checker": [
+    "Inspect a 1200 × 800 px source (3:2, 0.96 megapixels) and export its actual JSON report. DPI is metadata, not inferred from this pixel count."
+  ],
+  "recolor-image": [
+    "Replace #0066FF with #FF8800, tolerance 0, feather setting 1. The automated test checks the changed color at a sample pixel."
+  ],
+  "invert-image-colors": [
+    "Invert RGB channels on the sample image. The output preserves dimensions and the automated test checks a resulting RGBA pixel."
+  ],
+  "green-screen-remover": [
+    "Key color #00FF00, tolerance 0, feather setting 1. The automated test checks a fully transparent background pixel."
+  ],
+  "square-image": [
+    "1200 × 800 px source, Pad/Fit, target 1200 × 1200 px. Padding retains the source rather than cropping the sides."
+  ],
+  "aspect-ratio-changer": [
+    "1600 × 900 px source, Pad/Fit, target 1000 × 1000 px. The canvas becomes square without stretching the photo.",
+    "Imagen de 1600 × 900 px, ajuste con relleno, destino de 1000 × 1000 px. El lienzo queda cuadrado sin deformar la foto."
+  ],
+  "discord-banner-size": [
+    "Target 960 × 540 px, a 16:9 server banner. User and per-server profile banners have different dimensions."
+  ],
+  "crop-image": [
+    "X = 200, Y = 150, width = 400, height = 300 pixels. Export the bounded original-pixel rectangle.",
+    "X = 200, Y = 150, ancho = 400, alto = 300 píxeles. Exporta el rectángulo delimitado en píxeles originales."
+  ],
+  "image-resizer": [
+    "50% of an 1800 × 1200 px source produces 900 × 600 px, preserving its 3:2 aspect ratio.",
+    "El 50 % de una imagen de 1800 × 1200 px produce 900 × 600 px, con la misma proporción de 3:2."
+  ],
+  "perspective-crop": [
+    "Four source corners in percentages, clockwise: (15,20), (85,10), (90,85), (10,90); output 600 × 400 px."
+  ],
+  "brighten-image": [
+    "Brightness 35 and shadows 25 on the original sample. Export retains the original 600 × 400 px dimensions."
+  ],
+  "overlay-images": [
+    "800 × 600 px base, 400 × 300 px overlay, opacity 50%, scale 100%. The output uses the base canvas dimensions."
+  ],
+  "split-screen-photo": [
+    "Two 800 × 600 px source images, output 1200 × 600 px, labels Before and After. This combines images into one comparison."
+  ]
+}

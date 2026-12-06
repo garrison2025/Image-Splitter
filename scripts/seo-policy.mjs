@@ -1,5 +1,7 @@
 // Fail-closed SEO publication policy.
 import site from '../src/data/site.json' with {type:'json'};
+import verifiedExamples from '../src/data/verified-examples.json' with {type:'json'};
+export function exampleImage(route){const v=verifiedExamples[route.replace(/^\/|\/$/g,'').replaceAll('/','-')||'home'];return v?.kind==='png'?v.file:null}
 export function productionOrigin(value){
  const u=new URL(value||'');if(u.protocol!=='https:'||u.username||u.password||u.port||u.pathname!=='/'||u.search||u.hash||/\.(pages\.dev|invalid|test|localhost)$/.test(u.hostname)||u.hostname==='localhost'||!u.hostname.includes('.')||u.hostname.startsWith('www.')||/^[\d.]+$/.test(u.hostname))throw Error('SEO release requires the final HTTPS custom domain, without a path');return u.origin;
 }
@@ -35,13 +37,14 @@ export function robotsHeaders(template,routes,policy){
 export const xml=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
 export function sitemap(routes,policy){
  if(!policy.release)return null;
- return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'+routes.filter(r=>policy.approved.includes(r.route)).map(r=>'  <url><loc>'+xml(policy.origin+r.route)+'</loc>'+alternates(routes,policy.approved,r.route).map(([lang,p])=>'<xhtml:link rel="alternate" hreflang="'+lang+'" href="'+xml(policy.origin+p)+'"/>').join('')+'</url>').join('\n')+'\n</urlset>\n';
+ return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+routes.filter(r=>policy.approved.includes(r.route)).map(r=>'  <url><loc>'+xml(policy.origin+r.route)+'</loc>'+alternates(routes,policy.approved,r.route).map(([lang,p])=>'<xhtml:link rel="alternate" hreflang="'+lang+'" href="'+xml(policy.origin+p)+'"/>').join('')+(exampleImage(r.route)?'<image:image><image:loc>'+xml(policy.origin+exampleImage(r.route))+'</image:loc></image:image>':'')+'</url>').join('\n')+'\n</urlset>\n';
 }
 export function metadata(routes,r,policy){
  if(!policy.release||!policy.approved.includes(r.route))return '';
  const url=policy.origin+r.route,home=r.lang==='es'?'/es/':'/';
  const graph=[{'@type':'WebApplication','@id':url+'#app',name:r.h1,url,description:r.description,inLanguage:r.lang,applicationCategory:'MultimediaApplication',operatingSystem:'Any',browserRequirements:'JavaScript and a supported modern browser',isAccessibleForFree:true,offers:{'@type':'Offer',price:'0',priceCurrency:'USD'}}];
  graph[0].isPartOf={'@id':policy.origin+'/#website'};
+ const image=exampleImage(r.route);if(image)graph[0].image={'@type':'ImageObject',contentUrl:policy.origin+image,width:600,height:320,caption:r.lang==='es'?'Vista reducida del resultado real de '+r.h1:'Scaled preview of actual '+r.h1+' output'};
  if(r.route==='/')graph.push({'@type':'WebSite','@id':policy.origin+'/#website',url:policy.origin+'/',name:site.name,alternateName:['ImageSplitterLab','Splitter Lab'],inLanguage:['en','es']});
  if(r.route!==home)graph.push({'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:r.lang==='es'?'Herramientas':'All tools',item:policy.origin+home},{'@type':'ListItem',position:2,name:r.h1,item:url}]});
  return '<link rel="canonical" href="'+xml(url)+'"/><meta property="og:url" content="'+xml(url)+'"/><meta name="twitter:title" content="'+xml(r.title)+'"/><meta name="twitter:description" content="'+xml(r.description)+'"/>'+alternates(routes,policy.approved,r.route).map(([lang,p])=>'<link rel="alternate" hreflang="'+lang+'" href="'+xml(policy.origin+p)+'"/>').join('')+'<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g,'\\u003c')+'</script>';
