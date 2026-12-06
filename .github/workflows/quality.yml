@@ -58,5 +58,6 @@ jobs:
           path: |
             package-lock.json
             test-results/
+            qa-evidence/
           if-no-files-found: warn
           retention-days: 7
