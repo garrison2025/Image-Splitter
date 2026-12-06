@@ -9,7 +9,7 @@ export async function gifFrames(file){
   if(file.size>15*1024*1024)throw Error('GIF exceeds 15 MiB');
   const raw=await file.arrayBuffer(),bytes=new Uint8Array(raw),size=imageHeader(bytes,'image/gif');checkPixels(size.width,size.height,typeof matchMedia!=='undefined'&&matchMedia('(max-width: 700px)').matches);const loop=gifLoop(bytes),parsed=parseGIF(raw),w=parsed.lsd.width,h=parsed.lsd.height;
   if(w!==size.width||h!==size.height)throw Error('Inconsistent GIF dimensions');
-  const frames=validateGifFrames(parsed),c=canvas(w,h),g=ctx(c),result=[];
+  const frames=validateGifFrames(parsed,{mobile:typeof matchMedia!=='undefined'&&matchMedia('(max-width: 700px)').matches}),c=canvas(w,h),g=ctx(c),result=[];
   const background=parsed.gct?.[parsed.lsd.backgroundColorIndex];
   // A frame's transparent index belongs to that frame's palette, not the global palette.
   // Use transparent clearing for transparent frames; restore the logical background for opaque ones.
