@@ -1,6 +1,8 @@
 import {checkPixels} from './geometry.mjs';
+import {editColorPixels,perspectivePixels} from './raster.mjs';
 self.onmessage=async({data:m})=>{let bitmap=m.bitmap;try{
  const {tile,format,quality,background,mobile}=m;
+ if(m.operation==='edit'){const sw=bitmap.width,sh=bitmap.height;checkPixels(sw,sh,mobile);const input=new OffscreenCanvas(sw,sh),g=input.getContext('2d',{willReadFrequently:true});let output=input;try{g.drawImage(bitmap,0,0);bitmap.close();bitmap=null;const src=g.getImageData(0,0,sw,sh);if(m.mode==='perspective-crop'){const w=m.s.outW,h=m.s.outH;checkPixels(w,h,mobile);output=new OffscreenCanvas(w,h);const out=output.getContext('2d'),dst=out.createImageData(w,h);perspectivePixels(src.data,sw,sh,dst.data,w,h,m.quad);out.putImageData(dst,0,0)}else{editColorPixels(src.data,m.s,m.mode);g.putImageData(src,0,0)}const result=output.transferToImageBitmap();try{self.postMessage({id:m.id,bitmap:result},[result])}catch(e){result.close();throw e}return}finally{input.width=input.height=1;if(output!==input)output.width=output.height=1}}
  const w=tile.ow||tile.w,h=tile.oh||tile.h;checkPixels(w,h,mobile);
  const c=new OffscreenCanvas(w,h),g=c.getContext('2d');
  if(format==='jpeg'){g.fillStyle=background;g.fillRect(0,0,w,h)}

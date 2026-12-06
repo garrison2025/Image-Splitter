@@ -24,9 +24,8 @@ export function fit(img,w,h,mode='fit',bg='transparent',fx=.5,fy=.5,padStyle='so
 }
 export function scaled(img,w,h){const c=canvas(w,h);const g=ctx(c);g.imageSmoothingQuality='high';g.drawImage(img,0,0,w,h);return c}
 export function parseHex(h){return /^#[a-f0-9]{6}$/i.test(h)?[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)):[0,255,0]}
-export function editColor(img,s,mode){
-  const c=canvas(img.width,img.height),g=ctx(c);g.drawImage(img,0,0);
-  const data=g.getImageData(0,0,c.width,c.height),p=data.data,target=parseHex(s.key),replacement=parseHex(s.replacement);
+export function editColorPixels(p,s,mode){
+  const target=parseHex(s.key),replacement=parseHex(s.replacement);
   let clipping=0,alpha=false;
   const exposure=Math.pow(2,s.exposure),contrast=1+s.contrast/100,saturation=1+s.saturation/100,theta=s.hue*Math.PI/180,co=Math.cos(theta),si=Math.sin(theta),feather=Math.max(1,s.feather);
   for(let i=0;i<p.length;i+=4){
@@ -49,7 +48,9 @@ export function editColor(img,s,mode){
     }
     p[i]=r;p[i+1]=g0;p[i+2]=b;p[i+3]=a;
   }
-  g.putImageData(data,0,0);return {canvas:c,clipping:clipping/(p.length/4),alpha};
+  return {clipping:clipping/(p.length/4),alpha};
+}
+export function editColor(img,s,mode){const c=canvas(img.width,img.height),g=ctx(c);try{g.drawImage(img,0,0);const data=g.getImageData(0,0,c.width,c.height),stats=editColorPixels(data.data,s,mode);g.putImageData(data,0,0);return {canvas:c,...stats}}catch(e){release(c);throw e}
 }
 // Sample in pixel-center coordinates and interpolate premultiplied alpha to avoid dark transparent fringes.
 export function sampleBilinear(src,w,h,x,y,out,i=0){
@@ -60,10 +61,10 @@ export function sampleBilinear(src,w,h,x,y,out,i=0){
   for(let k=0;k<3;k++)out[i+k]=alpha?(src[a+k]*wa+src[b+k]*wb+src[c+k]*wc+src[d+k]*wd)/alpha:0;
   out[i+3]=alpha;
 }
+export function perspectivePixels(src,sw,sh,d,w,h,quad){const map=homography(quad);for(let y=0;y<h;y++)for(let x=0;x<w;x++){const [u,v]=map((x+.5)/w,(y+.5)/h);sampleBilinear(src,sw,sh,u-.5,v-.5,d,(y*w+x)*4)}}
 export function perspective(img,quad,w,h){
-  const map=homography(quad),input=canvas(img.width,img.height);let c;
-  try{ctx(input).drawImage(img,0,0);const src=ctx(input).getImageData(0,0,input.width,input.height);c=canvas(w,h);const g=ctx(c),d=g.createImageData(w,h);
-    for(let y=0;y<h;y++)for(let x=0;x<w;x++){const [u,v]=map((x+.5)/w,(y+.5)/h);sampleBilinear(src.data,src.width,src.height,u-.5,v-.5,d.data,(y*w+x)*4)}
+  const input=canvas(img.width,img.height);let c;
+  try{ctx(input).drawImage(img,0,0);const src=ctx(input).getImageData(0,0,input.width,input.height);c=canvas(w,h);const g=ctx(c),d=g.createImageData(w,h);perspectivePixels(src.data,src.width,src.height,d.data,w,h,quad);
     g.putImageData(d,0,0);return c;
   }catch(e){if(c)release(c);throw e}finally{release(input)}
 }

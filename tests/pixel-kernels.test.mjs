@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {editColorPixels,perspectivePixels} from '../editor/src/raster.mjs';
+test('shared color kernel preserves alpha while inverting RGB',()=>{const p=Uint8ClampedArray.from([10,20,30,255,255,0,128,64]);const stats=editColorPixels(p,{},'invert-image-colors');assert.deepEqual([...p],[245,235,225,255,0,255,127,64]);assert.equal(stats.alpha,true)});
+test('shared perspective kernel maps identity pixel centers exactly',()=>{const src=Uint8ClampedArray.from([10,20,30,255,100,200,30,255,0,0,0,0,42,99,10,255]),out=new Uint8ClampedArray(src.length);perspectivePixels(src,2,2,out,2,2,[[0,0],[2,0],[2,2],[0,2]]);assert.deepEqual([...out],[...src])});
