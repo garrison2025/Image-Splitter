@@ -19,7 +19,7 @@ export async function saveProject(files,state,mobile=false){
 }
 // Only accept our bounded stored ZIP format. No decompression, symlinks, filesystem writes or arbitrary entries.
 export function readStoredProjectZip(bytes,mobile=false){
- const fail=()=>{throw Error('Invalid or unsafe SliceStudio project ZIP')};
+ const fail=()=>{throw Error('Invalid or unsafe Image Splitter Lab project ZIP')};
  if(!(bytes instanceof Uint8Array)||bytes.length<22||bytes.length>projectLimit(mobile))fail();
  const v=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength),u16=p=>v.getUint16(p,true),u32=p=>v.getUint32(p,true),end=bytes.length-22;
  if(u32(end)!==0x06054b50||u16(end+4)||u16(end+6)||u16(end+20)||u16(end+8)!==u16(end+10))fail();

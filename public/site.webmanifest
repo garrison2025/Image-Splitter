@@ -1,6 +1,6 @@
 {
-  "name": "SliceStudio – Image Splitter",
-  "short_name": "SliceStudio",
+  "name": "Image Splitter Lab",
+  "short_name": "Splitter Lab",
   "start_url": "/",
   "scope": "/",
   "display": "browser",

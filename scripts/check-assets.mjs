@@ -3,3 +3,5 @@ import fs from 'node:fs';import path from 'node:path';for(const folder of ['dist
 if(!fs.existsSync('dist/third-party-notices.txt')||!fs.existsSync('test-results/license-inventory.json'))throw Error('Missing third-party notice or inventory');
 
 const csp=headerCsp(fs.readFileSync('dist/_headers','utf8'));for(const [label,html] of htmlEntries())assertScriptPolicy(csp,html,label);console.log('First-party script CSP and inline hashes checked on every generated HTML document');
+
+const site=JSON.parse(fs.readFileSync('src/data/site.json','utf8'));const contact=fs.readFileSync('dist/contact/index.html','utf8');if(!contact.includes('mailto:'+site.contact)||!contact.includes(site.name))throw Error('Missing configured contact or site name');const manifest=JSON.parse(fs.readFileSync('dist/site.webmanifest','utf8'));if(manifest.name!==site.name)throw Error('Manifest name mismatch');console.log('Domain-aligned brand and public contact verified in build');

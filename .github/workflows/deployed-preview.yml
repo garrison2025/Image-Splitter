@@ -43,6 +43,23 @@ jobs:
             if [ "$attempt" -lt 10 ]; then sleep 15; fi
           done
           exit 1
+      - name: Check bound custom domain during pre-release
+        if: vars.PRODUCTION_ORIGIN == ''
+        env:
+          EXPECTED_COMMIT: ${{ inputs.expected_commit || github.event.workflow_run.head_sha || '' }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          set -eo pipefail
+          if [ "$EVENT" = "workflow_run" ] && [ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$EXPECTED_COMMIT" ]; then
+            echo 'Superseded build; no custom domain deployment claim.'
+            exit 0
+          fi
+          origin=$(node -p "require('./src/data/site.json').origin")
+          for attempt in 1 2 3 4 5; do
+            if node scripts/check-deployed.mjs "$origin" "$EXPECTED_COMMIT" 2>&1 | tee -a test-results/custom-domain-http.txt; then exit 0; fi
+            if [ "$attempt" -lt 5 ]; then sleep 10; fi
+          done
+          exit 1
       - name: Monthly production check (only after origin and production branch are configured)
         if: github.event_name == 'workflow_run' && github.event.workflow_run.event == 'schedule' && vars.PRODUCTION_ORIGIN != ''
         env:
@@ -59,4 +76,5 @@ jobs:
           path: |
             test-results/deployed-http.txt
             test-results/production-http.txt
+            test-results/custom-domain-http.txt
           retention-days: 7

@@ -107,3 +107,7 @@ button:active:not(:disabled){transform:none}.canvas-wrap canvas{max-height:none}
 .zip-parts{margin:7px 0;padding:8px;border:1px solid var(--border);border-radius:8px}.zip-parts summary{cursor:pointer;font-size:12px;font-weight:650}.zip-parts .wide{margin-top:5px}
 
 .app .precision-toggle{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:34px;padding:7px 10px;border:1px solid var(--border);border-radius:8px;background:var(--panel);color:var(--ink);font-size:12px;font-weight:650;text-align:left}.app .precision-toggle[aria-expanded=false]{border-color:var(--accent);color:var(--accent)}.app .precision-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.app .mobile-panels .mobile-export-quick{grid-column:1/-1;justify-content:space-between;padding:10px 14px;color:#fff;background:#5146c9;border-color:#5146c9}.app.dark .mobile-panels .mobile-export-quick{background:#b1a3ff;border-color:#b1a3ff;color:#211a44}.app .mobile-panels .mobile-export-quick:disabled{opacity:.5}.app .mobile-export-quick:focus-visible{outline:2px solid var(--accent);outline-offset:2px}@media(max-width:780px){.app .precision-toggle{min-height:44px;font-size:13px}.app .mobile-panels .mobile-export-quick{min-height:46px}}
+
+/* Domain-aligned identity; compact on narrow editor toolbars. */
+.app .brand-wordmark{font-size:clamp(13px,1.6vw,16px);letter-spacing:-.65px}
+@media(max-width:380px){.app .brand-wordmark{font-size:12px;letter-spacing:-.7px}}
