@@ -1,0 +1,2 @@
+# SliceStudio brand v2
+Vector adaptation of approved blue-violet landscape, split tiles and crop-corner design. Main header, editor, legal pages, 404 and loading screen share the mark. Raster variants generated at build from matching geometry. Versioned filenames and ICO query refresh browser icon cache. Social preview uses a centered mark; OG titles are provided separately. No extra dependencies or Pages project. The prior generated presentation images are not embedded as page assets.

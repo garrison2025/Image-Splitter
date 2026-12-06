@@ -1,0 +1,23 @@
+{
+  "name": "SliceStudio – Image Splitter",
+  "short_name": "SliceStudio",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#f7f8fa",
+  "theme_color": "#4934d9",
+  "icons": [
+    {
+      "src": "/brand/app-192-v2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/app-512-v2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
