@@ -32,6 +32,8 @@ jobs:
           npm run build
           npm run check:seo
           node scripts/check-assets.mjs
+      - name: Verify isolated production SEO dry-run
+        run: node scripts/test-production-release.mjs
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
       - name: Browser smoke tests
