@@ -1,6 +1,11 @@
 name: Verify deployed preview HTTP and security
 on:
   workflow_dispatch:
+    inputs:
+      expected_commit:
+        description: 'Optional full deployed commit SHA (empty = check current deployed version)'
+        required: false
+        type: string
   push:
     branches: [main]
     paths: ['.github/workflows/deployed-preview.yml', 'scripts/check-deployed.mjs']
@@ -16,10 +21,12 @@ jobs:
         with:
           node-version: '24'
       - name: Check actual Cloudflare preview responses
+        env:
+          EXPECTED_COMMIT: ${{ inputs.expected_commit || '' }}
         run: |
           set -o pipefail
           mkdir -p test-results
-          node scripts/check-deployed.mjs https://image-splitter-a39.pages.dev/ 2>&1 | tee test-results/deployed-http.txt
+          node scripts/check-deployed.mjs https://image-splitter-a39.pages.dev/ "$EXPECTED_COMMIT" 2>&1 | tee test-results/deployed-http.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -4,17 +4,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://imageslicekit.com/",
+      "https://www.myimagesplitter.com/tool/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "image splitter",
+      "urls": [
+        "https://imageslicekit.com/",
+        "https://www.myimagesplitter.com/tool/"
+      ],
+      "finding": "Grid, custom cuts, odd-pixel handling and numbered ZIP are core; existing tested output covers these. Preset discoverability is a competitive factor."
     }
   },
   {
@@ -22,17 +34,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://imageslicekit.com/",
+      "https://www.myimagesplitter.com/tool/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "split image in half",
+      "urls": [
+        "https://imageslicekit.com/",
+        "https://www.myimagesplitter.com/tool/"
+      ],
+      "finding": "Two equal halves, horizontal/vertical layout and preserving odd pixels match tested functionality."
     }
   },
   {
@@ -40,17 +64,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://docsmall.com/en/split-image-into-3",
+      "https://www.piknova.com/tools/image-splitter"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "split image into 3",
+      "urls": [
+        "https://docsmall.com/en/split-image-into-3",
+        "https://www.piknova.com/tools/image-splitter"
+      ],
+      "finding": "Triptych orientation, equal cuts and numbered downloads match; dedicated one-click layouts are a convenience opportunity."
     }
   },
   {
@@ -58,17 +94,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://www.image-splitter.com/split-image-into-equal-parts/",
+      "https://imageslicekit.com/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "split image in 4",
+      "urls": [
+        "https://www.image-splitter.com/split-image-into-equal-parts/",
+        "https://imageslicekit.com/"
+      ],
+      "finding": "2×2 or four-strip workflows are present via row/column controls; competitor presets can be faster."
     }
   },
   {
@@ -138,17 +186,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://www.thousandtools.com/image-splitter/",
+      "https://stunna-app.com/instagram-grid-maker"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "instagram grid maker",
+      "urls": [
+        "https://www.thousandtools.com/image-splitter/",
+        "https://stunna-app.com/instagram-grid-maker"
+      ],
+      "finding": "Custom dimensions, mockup and reversed numbering fit intent. 3:4 profile presets require current platform verification."
     }
   },
   {
@@ -156,17 +216,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://mirrormypost.com/tools/instagram-carousel-splitter",
+      "https://madegooddesigns.com/tools/image-splitter/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "instagram carousel splitter",
+      "urls": [
+        "https://mirrormypost.com/tools/instagram-carousel-splitter",
+        "https://madegooddesigns.com/tools/image-splitter/"
+      ],
+      "finding": "Seamless panels and reading order match; convenient ratio presets are a gap."
     }
   },
   {
@@ -174,17 +246,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://imageslicekit.com/",
+      "https://www.splitimg.com/es"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "tiktok banner maker",
+      "urls": [
+        "https://imageslicekit.com/",
+        "https://www.splitimg.com/es"
+      ],
+      "finding": "Multi-tile profile concept is supported by first source; second source provides adjacent social grid context, not a direct TikTok specification. Intent ambiguity remains; do not claim official banner dimensions."
     }
   },
   {
@@ -192,17 +276,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://posterazor.org/online/",
+      "https://jernejletica.com/tools/print-poster-on-multiple-pages/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "image splitter for printing",
+      "urls": [
+        "https://posterazor.org/online/",
+        "https://jernejletica.com/tools/print-poster-on-multiple-pages/"
+      ],
+      "finding": "Physical size, paper, overlap, marks and PDF align. Physical printing remains untested."
     }
   },
   {
@@ -210,17 +306,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://imageonline.io/split-gif/",
+      "https://gifclear.com/gif-splitter"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "gif splitter",
+      "urls": [
+        "https://imageonline.io/split-gif/",
+        "https://gifclear.com/gif-splitter"
+      ],
+      "finding": "Frame/time extraction and animated tiles align. Draggable animated cut guides are a potential gap."
     }
   },
   {
@@ -228,17 +336,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://www.uutools.net/en/image-tools/image-merger",
+      "https://mergeimages.querygame.com/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "merge images",
+      "urls": [
+        "https://www.uutools.net/en/image-tools/image-merger",
+        "https://mergeimages.querygame.com/"
+      ],
+      "finding": "Core horizontal/vertical/grid merge aligns. Matching all images to one height or width is a gap; our workflow keeps original image sizes."
     }
   },
   {
@@ -246,17 +366,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://theresize.com/image-dimensions-checker/",
+      "https://www.imgtools.in/image-dimensions-checker/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "image size checker",
+      "urls": [
+        "https://theresize.com/image-dimensions-checker/",
+        "https://www.imgtools.in/image-dimensions-checker/"
+      ],
+      "finding": "Dimensions, aspect ratio, MIME and bytes align; megapixels, batch table and metadata may differ."
     }
   },
   {
@@ -264,17 +396,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://image2layers.org/recolor-image",
+      "https://formatter.org/replace-image-color"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "recolor images",
+      "urls": [
+        "https://image2layers.org/recolor-image",
+        "https://formatter.org/replace-image-color"
+      ],
+      "finding": "Hex color replacement and tolerance align. Eyedropper sampling and shading-preserving replacement are convenience/quality gaps."
     }
   },
   {
@@ -282,17 +426,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://ezgif.com/invert-colors",
+      "https://alphaize.com/invert-image"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "invert image",
+      "urls": [
+        "https://ezgif.com/invert-colors",
+        "https://alphaize.com/invert-image"
+      ],
+      "finding": "RGB inversion and PNG alpha preservation align; avoid claims of bit-exact restoration of hidden RGB or arbitrary metadata."
     }
   },
   {
@@ -300,17 +456,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://fileoraa.com/green-screen-remover/",
+      "https://cinepixel.ai/image/remove-green-screen"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "green screen remover",
+      "urls": [
+        "https://fileoraa.com/green-screen-remover/",
+        "https://cinepixel.ai/image/remove-green-screen"
+      ],
+      "finding": "Color key, tolerance, feather and alpha align; eyedropper and despill are gaps, not AI segmentation."
     }
   },
   {
@@ -318,17 +486,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://square-image.org/",
+      "https://squareimage.dev/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "make an image square",
+      "urls": [
+        "https://square-image.org/",
+        "https://squareimage.dev/"
+      ],
+      "finding": "Square crop and solid padding align; transparent and blurred padding are competitive gaps."
     }
   },
   {
@@ -336,17 +516,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://splitimage.im/aspect-ratio-changer/",
+      "https://exifpixel.com/image-aspect-ratio-changer/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "image aspect ratio changer",
+      "urls": [
+        "https://splitimage.im/aspect-ratio-changer/",
+        "https://exifpixel.com/image-aspect-ratio-changer/"
+      ],
+      "finding": "Crop/pad without distortion aligns; named ratio presets are a usability gap."
     }
   },
   {
@@ -354,17 +546,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://fromflow.dev/tools/discord-banner-resizer/",
+      "https://discordtools.de/en/avatar-tool"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "discord banner size",
+      "urls": [
+        "https://fromflow.dev/tools/discord-banner-resizer/",
+        "https://discordtools.de/en/avatar-tool"
+      ],
+      "finding": "Specific banner presets and visual platform mockups are gaps. Competitor dimensions are inconsistent; verify official guidance before promising a preset."
     }
   },
   {
@@ -436,17 +640,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://perspectivegrids.com/tools/perspective-crop/",
+      "https://imageonline.io/perspective-crop/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "perspective cropping",
+      "urls": [
+        "https://perspectivegrids.com/tools/perspective-crop/",
+        "https://imageonline.io/perspective-crop/"
+      ],
+      "finding": "Four-corner homography and rectangle export align. Do not claim automatic detection or lens correction."
     }
   },
   {
@@ -454,17 +670,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://underlock.app/tools/brighten-image/",
+      "https://brighten.video/brighten-image"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "brighten picture",
+      "urls": [
+        "https://underlock.app/tools/brighten-image/",
+        "https://brighten.video/brighten-image"
+      ],
+      "finding": "Brightness, shadows and exposure controls align. Automatic exposure is not implemented."
     }
   },
   {
@@ -472,17 +700,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://www.imageonlinetools.com/overlay-images",
+      "https://www.adobe.com/products/photoshop/overlay-images.html"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "overlay 2 photos",
+      "urls": [
+        "https://www.imageonlinetools.com/overlay-images",
+        "https://www.adobe.com/products/photoshop/overlay-images.html"
+      ],
+      "finding": "Per-layer position, scale, opacity, rotation, ordering and blend align. No claim of equivalent full Photoshop capabilities."
     }
   },
   {
@@ -490,17 +730,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://www.cameratale.com/tools/before-after/",
+      "https://www.makebeforeafter.com/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "split screen pics",
+      "urls": [
+        "https://www.cameratale.com/tools/before-after/",
+        "https://www.makebeforeafter.com/"
+      ],
+      "finding": "Static two-photo divider export aligns; interactive embeds and animated slider output are distinct tasks and not offered."
     }
   },
   {
@@ -508,17 +760,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://split-image.im/es/",
+      "https://imageslicekit.com/es/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "dividir imagen",
+      "urls": [
+        "https://split-image.im/es/",
+        "https://imageslicekit.com/es/"
+      ],
+      "finding": "Spanish search samples emphasize equal slices, grid options and local downloads. Tested general Spanish workflow aligns."
     }
   },
   {
@@ -526,17 +790,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://docsmall.com/es/split-image-into-4",
+      "https://www.splitimg.com/es/split-image-into-4"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "dividir imagen en 4 partes iguales",
+      "urls": [
+        "https://docsmall.com/es/split-image-into-4",
+        "https://www.splitimg.com/es/split-image-into-4"
+      ],
+      "finding": "Four quadrants or strips and ordered download align."
     }
   },
   {
@@ -544,17 +820,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://imagesizetools.com/es/a4-poster-splitter",
+      "https://splitanimage.com/es/split-image-for-printing/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "dividir imagen para imprimir",
+      "urls": [
+        "https://imagesizetools.com/es/a4-poster-splitter",
+        "https://splitanimage.com/es/split-image-for-printing/"
+      ],
+      "finding": "Multi-sheet A4/Letter PDF and actual-size printing align. Hardware printer verification remains open."
     }
   },
   {
@@ -562,17 +850,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://donustur.net/es/unir-imagenes",
+      "https://necsal.es/unir-imagenes/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "unir imagenes",
+      "urls": [
+        "https://donustur.net/es/unir-imagenes",
+        "https://necsal.es/unir-imagenes/"
+      ],
+      "finding": "Horizontal, vertical and grid workflows align. Common height/width scaling is a gap."
     }
   },
   {
@@ -580,17 +880,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://hemendonustur.com/es/recortar-imagen",
+      "https://utilidad.org/recortar-imagen/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "recortar imagen online",
+      "urls": [
+        "https://hemendonustur.com/es/recortar-imagen",
+        "https://utilidad.org/recortar-imagen/"
+      ],
+      "finding": "Exact pixel bounds align; fixed-ratio lock and presets are a gap."
     }
   },
   {
@@ -598,17 +910,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://hemendonustur.com/es/redimensionar-imagen",
+      "https://imagenow.net/es/redimensionar-imagen"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "cambiar de tamaño una imagen",
+      "urls": [
+        "https://hemendonustur.com/es/redimensionar-imagen",
+        "https://imagenow.net/es/redimensionar-imagen"
+      ],
+      "finding": "Pixel/percentage and preserving ratio align. Explicit width-or-height driver and preset ergonomics merit review."
     }
   },
   {
@@ -616,17 +940,29 @@
     "priority": "standard",
     "status": "pending",
     "reviewedAt": null,
-    "reason": "Real output and network checks passed; quick-start instructions revised. Final localized SERP review, production domain and independent page approval still pending.",
+    "reason": "Real output and privacy checks passed. Preliminary public search-intent sample recorded. Final country-specific SERP, competitor gap decisions, domain and production approval remain pending.",
     "evidence": [
       "https://github.com/garrison2025/Image-Splitter/actions/runs/47591720768",
       "tests/browser/worked-examples.spec.ts",
-      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407"
+      "https://github.com/garrison2025/Image-Splitter/actions/runs/47593332407",
+      "https://splitimage.im/es/aspect-ratio-changer/",
+      "https://www.myimagesplitter.com/es/cambiar-relacion-de-aspecto-imagen/"
     ],
     "editorialReview": {
       "date": "2026-12-06",
       "scope": "Repository content and tested features only",
       "status": "revised",
       "notes": "Task-specific quick start added; inaccurate preset, ratio-lock, metadata and banner claims corrected where applicable."
+    },
+    "searchEvidence": {
+      "date": "2026-12-06",
+      "scope": "Public web search result sample; not independently measured US Google top-10 ranks, country-specific traffic, or verified competitor operation",
+      "query": "cambiar relacion de aspecto imagen",
+      "urls": [
+        "https://splitimage.im/es/aspect-ratio-changer/",
+        "https://www.myimagesplitter.com/es/cambiar-relacion-de-aspecto-imagen/"
+      ],
+      "finding": "Crop and padding align; common ratio buttons and transparent padding are gaps."
     }
   }
 ]
