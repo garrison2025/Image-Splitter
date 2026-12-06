@@ -548,9 +548,9 @@
     "lang": "en",
     "title": "Image Size Checker – Find Pixel Dimensions and Ratio",
     "h1": "Image Size Checker",
-    "description": "Check decoded image width, height, aspect ratio, file size and MIME type locally. Download a JSON report of the measured values.",
+    "description": "Check decoded pixels, aspect ratio, bytes, MIME, transparency and supported orientation and DPI metadata. Export a local JSON report.",
     "primary": "image size checker",
-    "example": "Inspect a 1200 × 800 original illustration, see its 3:2 ratio, and download a JSON report with pixel dimensions, MIME type and file size. DPI is not currently reported.",
+    "example": "Inspect a 1200 × 800 original illustration, read its 3:2 ratio and export a JSON report. Recorded DPI is shown only when supported metadata is present.",
     "headings": [
       "Check pixel dimensions and file size",
       "Understand aspect ratio",
@@ -582,8 +582,8 @@
       ]
     ],
     "workflow": [
-      "Open a supported local image and read its decoded pixel dimensions, aspect ratio, MIME type and file size.",
-      "Generate the JSON report if you need to save the numbers. DPI and EXIF fields are not currently extracted."
+      "Open a supported local image and read decoded and encoded dimensions, aspect ratio, bytes and transparency.",
+      "Check EXIF orientation and recorded DPI if present, then export the JSON report. Pixel dimensions alone do not determine physical size."
     ]
   },
   {
@@ -1001,8 +1001,8 @@
       ]
     ],
     "workflow": [
-      "Adjust brightness, exposure, shadows and contrast; compare the original and result.",
-      "Review the highlight-clipping estimate (preview resolution for large images), then export at source resolution."
+      "Adjust brightness, exposure, shadows and contrast, then drag the before/after slider.",
+      "Review the edited-image luminance histogram and highlight clipping estimate, then export at source resolution."
     ]
   },
   {

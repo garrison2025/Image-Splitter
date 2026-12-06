@@ -89,7 +89,7 @@
   ],
   "image-dimensions": [
     "Inspect image dimensions",
-    "The editor displays decoded width and height, aspect ratio, file size and MIME type. Export the inspection record as JSON. It does not currently extract DPI or EXIF; pixel dimensions alone do not determine physical print size."
+    "Inspect decoded and encoded dimensions, aspect ratio, bytes, MIME type, transparency and supported EXIF orientation. DPI is shown only when found in valid EXIF, JFIF or PNG pHYs physical-resolution metadata. No DPI is inferred from pixels alone. Export a JSON report."
   ],
   "color-replacement": [
     "Replace a selected color",
@@ -137,7 +137,7 @@
   ],
   "brightness-controls": [
     "Adjust light and contrast",
-    "Use brightness, exposure, contrast, shadows and highlights. Compare with the original and inspect the clipped-highlight estimate. Lost source detail cannot be recovered by brightening."
+    "Adjust brightness, exposure, contrast, shadows and highlights. Use the before/after slider and edited preview luminance histogram (fully transparent pixels excluded), and inspect the clipped-highlight estimate. Lost source detail cannot be recovered."
   ],
   "text-layer": [
     "Add a text overlay",

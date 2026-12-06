@@ -77,3 +77,5 @@ button:active:not(:disabled){transform:none}.canvas-wrap canvas{max-height:none}
 .guide-editor{display:grid;gap:8px;border-top:1px solid var(--border);padding-top:10px}.guide-editor .two label{display:grid;gap:4px;min-width:0;font-size:11px}.guide-editor input,.guide-editor select{min-width:0;width:100%}.guide-editor button[aria-pressed=true]{border-color:#d5a756;color:var(--ink)}.guide-indicator{pointer-events:none}.canvas-content canvas:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
 .local-project{display:grid;gap:8px}.local-project .secondary{white-space:normal;min-height:38px}.local-project .hint{margin:0}@media(max-width:780px){.local-project .secondary{min-height:44px}}
+
+.tone-histogram{display:grid;gap:7px}.tone-histogram svg{width:100%;height:auto;color:var(--accent);background:var(--soft);border-radius:6px}.image-inspection dl{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12px;margin:0}.image-inspection dt{color:var(--muted)}.image-inspection dd{margin:0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
