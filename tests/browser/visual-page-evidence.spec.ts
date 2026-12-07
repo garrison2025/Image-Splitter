@@ -1,0 +1,36 @@
+import {test,expect} from '@playwright/test';
+import {readFileSync,mkdirSync} from 'node:fs';
+const routes=JSON.parse(readFileSync(new URL('../../src/data/routes.json',import.meta.url),'utf8'));
+const out='qa-evidence/visual-pages';
+const variants=[{name:'desktop-light',width:1440,height:900,theme:'light'},{name:'mobile-dark',width:390,height:844,theme:'dark'}] as const;
+
+for(const r of routes)test('visual evidence '+r.route,async({page})=>{
+ const id=r.route.replace(/^\/|\/$/g,'').replaceAll('/','-')||'home';
+ const dir=out+'/'+id;mkdirSync(dir,{recursive:true});
+ for(const v of variants){
+  await page.setViewportSize({width:v.width,height:v.height});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.addInitScript(theme=>{try{localStorage.setItem('slice-theme',theme)}catch{}},v.theme);
+  await page.goto(r.route);
+  // Set the intended variant explicitly, since init scripts from earlier variants can also run.
+  const theme=page.locator('.theme-switch');
+  if(await page.locator('html').getAttribute('data-theme')!==v.theme)await theme.click();
+  await expect(page.locator('html')).toHaveAttribute('data-theme',v.theme);
+  await expect(page.locator('.editor-shell')).toHaveAttribute('data-editor-state','ready',{timeout:20000});
+  const ed=page.frameLocator('iframe');
+  await expect(ed.locator('html')).toHaveAttribute('data-theme',v.theme);
+  await expect(ed.getByTestId('worked-example')).toBeVisible();
+  await page.evaluate(()=>document.fonts.ready);
+  await page.evaluate(()=>window.scrollTo(0,0));
+  await page.screenshot({path:dir+'/'+v.name+'.png',animations:'disabled'});
+  const overflow=await page.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
+  expect(overflow.scroll, r.route+' '+v.name+' document width').toBeLessThanOrEqual(overflow.width+1);
+  await expect(page.locator('header .brand-mark')).toBeVisible();
+  const icon=await page.locator('header .brand-mark').evaluate((el:HTMLImageElement)=>({src:el.getAttribute('src'),loaded:el.complete&&el.naturalWidth>0}));
+  expect(icon).toEqual({src:'/brand/slice-v2.svg',loaded:true});
+  if(r.route==='/'||r.route==='/es/'){
+   await page.locator('#tools').scrollIntoViewIfNeeded();
+   await page.screenshot({path:dir+'/'+v.name+'-tools.png',animations:'disabled'});
+  }
+ }
+});
