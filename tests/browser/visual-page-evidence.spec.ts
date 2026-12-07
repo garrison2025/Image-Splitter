@@ -70,6 +70,18 @@ for(const r of routes)test('visual evidence '+r.route,async({page})=>{
   await expect(navCard.locator('.choice-description')).not.toBeEmpty();
   const card=navCard.locator('..');const linkBox=await navCard.boundingBox(),cardBox=await card.boundingBox();
   expect(linkBox?.width).toBeCloseTo(cardBox?.width??0,0);
+  // Every complete grid row should fill the available width instead of leaving orphan columns.
+  for(const grid of await page.locator('#choose-tool ul[data-count],#tools .tiles[data-count]').all()){
+   const gaps=await grid.evaluate(el=>{
+    const outer=el.getBoundingClientRect();const rows=new Map<number,{left:number,right:number}>();
+    for(const child of Array.from(el.children)){
+     const b=child.getBoundingClientRect();const key=Math.round(b.top);const r=rows.get(key);
+     rows.set(key,r?{left:Math.min(r.left,b.left),right:Math.max(r.right,b.right)}:{left:b.left,right:b.right});
+    }
+    return [...rows.values()].map(r=>Math.max(Math.abs(r.left-outer.left),Math.abs(r.right-outer.right)));
+   });
+   for(const gap of gaps)expect(gap,r.route+' '+v.name+' balanced card row').toBeLessThanOrEqual(2);
+  }
   const faq=page.locator('#faq details').first();
   await faq.locator('summary').focus();
   await page.keyboard.press('Enter');
