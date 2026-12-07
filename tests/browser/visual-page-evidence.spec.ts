@@ -42,6 +42,8 @@ for(const r of routes)test('visual evidence '+r.route,async({page})=>{
    await expect(ed.getByTestId('generate')).toBeEnabled({timeout:20000});
    await page.evaluate(()=>window.scrollTo(0,0));
    await page.screenshot({path:dir+'/'+v.name+'-loaded.png',animations:'disabled'});
+   await ed.getByRole('button',{name:/^(Clear|Limpiar)$/}).click();
+   await expect(ed.getByTestId('worked-example')).toBeVisible();
   }
   if(r.route==='/'||r.route==='/es/'){
    await page.locator('#tools').scrollIntoViewIfNeeded();
