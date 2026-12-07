@@ -154,6 +154,24 @@ function App(){
  const fitScale=viewSize.w&&viewSize.h?Math.min(Math.max(1,viewportSize.w-16)/viewSize.w,Math.max(1,viewportSize.h-16)/viewSize.h):1;
  const displayW=Math.max(1,Math.round(viewSize.w*fitScale*viewZoom/100)),displayH=Math.max(1,Math.round(viewSize.h*fitScale*viewZoom/100));
  useEffect(()=>{if(!notice||notice.kind==='error'||notice.kind==='warning')return;const id=setTimeout(()=>setNoticeState(null),notice.kind==='success'?3500:5000);return()=>clearTimeout(id)},[notice]);
+ // Fixed positioning inside a tall iframe uses the iframe viewport, not the visible host screen.
+ // Anchor the notice to the intersection of the two viewports; no parent DOM mutation or forced scrolling.
+ useEffect(()=>{if(!notice||window.parent===window||query.get('parentOrigin')!==location.origin)return;
+  const el=document.querySelector<HTMLElement>('.workspace-toast');if(!el)return;
+  let host:Window,frame:Element;try{host=window.parent;frame=window.frameElement;if(!frame)return;void host.innerHeight}catch{return}
+  let raf=0;
+  const place=()=>{raf=0;const rect=frame.getBoundingClientRect();const screen=host.visualViewport;const screenTop=screen?.offsetTop||0;const screenBottom=screenTop+(screen?.height||host.innerHeight);
+   const lo=Math.max(0,screenTop-rect.top),hi=Math.min(innerHeight,screenBottom-rect.top),maxTop=Math.max(0,innerHeight-el.offsetHeight-10);
+   const top=hi>lo?Math.max(0,Math.min(maxTop,Math.max(lo+10,hi-el.offsetHeight-12))):10;
+   el.style.setProperty('--notice-top',Math.round(top)+'px');
+  };
+  const schedule=()=>{if(!raf)raf=requestAnimationFrame(place)};
+  place();const observer=new ResizeObserver(schedule);observer.observe(el);observer.observe(frame);
+  host.addEventListener('scroll',schedule,{passive:true,capture:true});host.addEventListener('resize',schedule);
+  host.visualViewport?.addEventListener('resize',schedule);host.visualViewport?.addEventListener('scroll',schedule);
+  window.addEventListener('resize',schedule);
+  return()=>{cancelAnimationFrame(raf);observer.disconnect();host.removeEventListener('scroll',schedule,true);host.removeEventListener('resize',schedule);host.visualViewport?.removeEventListener('resize',schedule);host.visualViewport?.removeEventListener('scroll',schedule);window.removeEventListener('resize',schedule)}
+ },[notice]);
  useEffect(()=>{if(!im)setTileThumbs([])},[im]);
  function applyChain(img,steps=chain){let result=img;try{for(const step of steps){const next=group(step.mode)==='color'?editColor(result,step.settings,step.mode).canvas:transform(result,step.settings,step.mode);if(result!==img)release(result);result=next}return result}catch(e){if(result!==img)release(result);throw e}}
  function clearPreviewCache(){const cached=previewCache.current;previewCache.current=null;if(cached)release(cached.image)}

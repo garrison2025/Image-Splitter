@@ -6,3 +6,5 @@
 - Native FAQ remains usable in browsers without intrinsic-size interpolation; progressive animation where supported.
 - Keyboard palette: arrow keys move between filtered results, Home/End within results, Enter activates focused result, Escape closes native dialog.
 - QA: existing 32-route desktop/mobile screenshot coverage, cross-engine functional tests, and additional normal-motion desktop/mobile cases. Human review of generated artifacts and production deployment verification remain release acceptance items.
+
+- Embedded notices are positioned within the visible intersection of the host viewport and iframe. The positioning follows host scroll/resize and notification dimensions without auto-scrolling or weakening origin checks; desktop and mobile regression tests assert an actual reachable dismiss button.
