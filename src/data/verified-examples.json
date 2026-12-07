@@ -57,7 +57,7 @@
         600
       ]
     ],
-    "file": "/verified-examples/split-image-in-2/preview.png",
+    "file": "/verified-examples/split-image-in-2/preview-722e78723633.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "722e78723633b208e05910cbdf27feb7fba077c8575945102b560ba5c50f93ab"
   },
@@ -78,7 +78,7 @@
         600
       ]
     ],
-    "file": "/verified-examples/split-image-in-3/preview.png",
+    "file": "/verified-examples/split-image-in-3/preview-8069de4e4356.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "8069de4e43565e2ac1211e09c10c0dc9fbbbe69cdcc5412bc52cab2ee730fe0c"
   },
@@ -103,7 +103,7 @@
         300
       ]
     ],
-    "file": "/verified-examples/split-image-in-4/preview.png",
+    "file": "/verified-examples/split-image-in-4/preview-808ba1e64b12.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "808ba1e64b12853986e687e84dc7f0e554960657d135b12572f6b30f8059c5a6"
   },
@@ -148,7 +148,7 @@
         300
       ]
     ],
-    "file": "/verified-examples/split-image-in-9/preview.png",
+    "file": "/verified-examples/split-image-in-9/preview-b5005b72859a.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "b5005b72859afa4d4ac743aea9c91188a13d310aa3faebd1488a0600f99c9714"
   },
@@ -173,7 +173,7 @@
         500
       ]
     ],
-    "file": "/verified-examples/long-image-splitter/preview.png",
+    "file": "/verified-examples/long-image-splitter/preview-ea7ca3105fbe.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "ea7ca3105fbe03056b36a915f0a74ed0185fae0db998fec9c0c9c22e6128ff08"
   },
@@ -218,7 +218,7 @@
         600
       ]
     ],
-    "file": "/verified-examples/instagram-grid-maker/preview.png",
+    "file": "/verified-examples/instagram-grid-maker/preview-ed278e53abae.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "ed278e53abae86bc90c8e31d949f087bbb2d8ff53701b556c19ba47153559f5c"
   },
@@ -239,7 +239,7 @@
         1000
       ]
     ],
-    "file": "/verified-examples/instagram-carousel-splitter/preview.png",
+    "file": "/verified-examples/instagram-carousel-splitter/preview-17d313d5c40e.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "17d313d5c40eb9818ed7cfce00acfd1ac5d1a792ff6c287ecb5cfde9277d52c3"
   },
@@ -260,7 +260,7 @@
         600
       ]
     ],
-    "file": "/verified-examples/tiktok-banner-maker/preview.png",
+    "file": "/verified-examples/tiktok-banner-maker/preview-b3678942ba70.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "b3678942ba702c38f100ccdc095a417a433af5c54b2b851210bb72cf6406d72f"
   },
@@ -289,7 +289,7 @@
         100
       ]
     ],
-    "file": "/verified-examples/gif-splitter/preview.png",
+    "file": "/verified-examples/gif-splitter/preview-429ac6dcf31d.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "429ac6dcf31d69d9133afa2b281219bf724a6a4dd1f0313314ba7ba71ffeb6d1"
   },
@@ -302,7 +302,7 @@
         400
       ]
     ],
-    "file": "/verified-examples/merge-images/preview.png",
+    "file": "/verified-examples/merge-images/preview-a37e5faede14.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "a37e5faede14b6379307dac69e5aa8c491f326272c7e8de9a928248ac99c3212"
   },
@@ -323,7 +323,7 @@
         400
       ]
     ],
-    "file": "/verified-examples/recolor-image/preview.png",
+    "file": "/verified-examples/recolor-image/preview-d2386abc3790.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "d2386abc379019f0ed116256e192d80676e3c9d1be305b28f6d14b10d944b18f"
   },
@@ -336,7 +336,7 @@
         400
       ]
     ],
-    "file": "/verified-examples/invert-image-colors/preview.png",
+    "file": "/verified-examples/invert-image-colors/preview-c73ce702df8e.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "c73ce702df8e384565066ed65a39e2ccf51dc5663297a56bd9865ef4124ed5f6"
   },
@@ -349,7 +349,7 @@
         400
       ]
     ],
-    "file": "/verified-examples/green-screen-remover/preview.png",
+    "file": "/verified-examples/green-screen-remover/preview-873e1efc4e40.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "873e1efc4e409838ef667a81d98ecd2274105a5e61f845d76a3351dd76fc7b68"
   },
@@ -362,7 +362,7 @@
         1200
       ]
     ],
-    "file": "/verified-examples/square-image/preview.png",
+    "file": "/verified-examples/square-image/preview-952ea8ba8bf5.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "952ea8ba8bf50db8556fa4de66158a58e411327f34219c91498a62eecc99af46"
   },
@@ -375,7 +375,7 @@
         1000
       ]
     ],
-    "file": "/verified-examples/aspect-ratio-changer/preview.png",
+    "file": "/verified-examples/aspect-ratio-changer/preview-de7aa3adde60.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "de7aa3adde60e13e8db5c7feabe9921c94cbcbbc0eb02d195cb94162e5d528a8"
   },
@@ -388,7 +388,7 @@
         540
       ]
     ],
-    "file": "/verified-examples/discord-banner-size/preview.png",
+    "file": "/verified-examples/discord-banner-size/preview-262b18d78f74.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "262b18d78f74e15a215109b2405768b11e50851e35f465fb2c3ea175004fd4ce"
   },
@@ -401,7 +401,7 @@
         300
       ]
     ],
-    "file": "/verified-examples/crop-image/preview.png",
+    "file": "/verified-examples/crop-image/preview-7434487963a0.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "7434487963a00d70423e628d0a6d851ce7a6ba1d86e505ef515bac401f82f327"
   },
@@ -414,7 +414,7 @@
         600
       ]
     ],
-    "file": "/verified-examples/image-resizer/preview.png",
+    "file": "/verified-examples/image-resizer/preview-7a7029d20b7f.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "7a7029d20b7fbc55592cb4169036b74311a5c9fa800f2bffbd41c702be101f76"
   },
@@ -427,7 +427,7 @@
         400
       ]
     ],
-    "file": "/verified-examples/perspective-crop/preview.png",
+    "file": "/verified-examples/perspective-crop/preview-e77b403605da.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "e77b403605dae21e6213a1f1afd754178f16063ccb42cb6b95fa032f43c69691"
   },
@@ -440,7 +440,7 @@
         400
       ]
     ],
-    "file": "/verified-examples/brighten-image/preview.png",
+    "file": "/verified-examples/brighten-image/preview-e88cdae5146c.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "e88cdae5146cf8b52dc751b66eeb1cb8d7da585bae04f08f7be0a806706af684"
   },
@@ -453,7 +453,7 @@
         600
       ]
     ],
-    "file": "/verified-examples/overlay-images/preview.png",
+    "file": "/verified-examples/overlay-images/preview-0f9bb292f680.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "0f9bb292f68037109129de934c413e4ad6e32ef468840a52bad57dfeb8b7c53c"
   },
@@ -466,7 +466,7 @@
         600
       ]
     ],
-    "file": "/verified-examples/split-screen-photo/preview.png",
+    "file": "/verified-examples/split-screen-photo/preview-dafe6dc91226.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "dafe6dc912269b0967da8498c6336836e23fe72bac8450ca4955509211709296"
   },
@@ -511,7 +511,7 @@
         300
       ]
     ],
-    "file": "/verified-examples/es/preview.png",
+    "file": "/verified-examples/es/preview-d9304324d72e.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "d9304324d72ed4c8ff1a60a705a422a722133f576ffccaa15cfc015cc6bf3df9"
   },
@@ -536,7 +536,7 @@
         300
       ]
     ],
-    "file": "/verified-examples/es-split-image-in-4/preview.png",
+    "file": "/verified-examples/es-split-image-in-4/preview-808ba1e64b12.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "808ba1e64b12853986e687e84dc7f0e554960657d135b12572f6b30f8059c5a6"
   },
@@ -557,7 +557,7 @@
         400
       ]
     ],
-    "file": "/verified-examples/es-merge-images/preview.png",
+    "file": "/verified-examples/es-merge-images/preview-a37e5faede14.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "a37e5faede14b6379307dac69e5aa8c491f326272c7e8de9a928248ac99c3212"
   },
@@ -570,7 +570,7 @@
         300
       ]
     ],
-    "file": "/verified-examples/es-crop-image/preview.png",
+    "file": "/verified-examples/es-crop-image/preview-7434487963a0.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "7434487963a00d70423e628d0a6d851ce7a6ba1d86e505ef515bac401f82f327"
   },
@@ -583,7 +583,7 @@
         600
       ]
     ],
-    "file": "/verified-examples/es-image-resizer/preview.png",
+    "file": "/verified-examples/es-image-resizer/preview-7a7029d20b7f.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "7a7029d20b7fbc55592cb4169036b74311a5c9fa800f2bffbd41c702be101f76"
   },
@@ -596,7 +596,7 @@
         1000
       ]
     ],
-    "file": "/verified-examples/es-aspect-ratio-changer/preview.png",
+    "file": "/verified-examples/es-aspect-ratio-changer/preview-de7aa3adde60.png",
     "sourceCommit": "93b2dc97be3019d1d2a7275f730670d2acce6512",
     "sha256": "de7aa3adde60e13e8db5c7feabe9921c94cbcbbc0eb02d195cb94162e5d528a8"
   }
