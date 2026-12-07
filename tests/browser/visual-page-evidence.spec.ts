@@ -20,6 +20,15 @@ for(const r of routes)test('visual evidence '+r.route,async({page})=>{
   const ed=page.frameLocator('iframe');
   await expect(ed.locator('html')).toHaveAttribute('data-theme',v.theme);
   await expect(ed.getByTestId('worked-example')).toBeVisible();
+  await expect(ed.locator('.top .brand')).toBeHidden();
+  await expect(ed.locator('.top .mode')).toBeVisible();
+  const editorWidth=await ed.locator('html').evaluate(el=>({client:el.clientWidth,scroll:el.scrollWidth}));
+  expect(editorWidth.scroll,r.route+' '+v.name+' editor width').toBeLessThanOrEqual(editorWidth.client+1);
+  if(v.name==='mobile-dark'){
+   for(const b of await ed.locator('.top .tools button').all()){
+    const rect=await b.boundingBox();expect(rect?.width).toBeGreaterThanOrEqual(44);expect(rect?.height).toBeGreaterThanOrEqual(44);
+   }
+  }
   await page.evaluate(()=>document.fonts.ready);
   await page.evaluate(()=>window.scrollTo(0,0));
   await page.screenshot({path:dir+'/'+v.name+'.png',animations:'disabled'});
@@ -28,6 +37,12 @@ for(const r of routes)test('visual evidence '+r.route,async({page})=>{
   await expect(page.locator('header .brand-mark')).toBeVisible();
   const icon=await page.locator('header .brand-mark').evaluate((el:HTMLImageElement)=>({src:el.getAttribute('src'),loaded:el.complete&&el.naturalWidth>0}));
   expect(icon).toEqual({src:'/brand/slice-v2.svg',loaded:true});
+  if(['/', '/overlay-images/','/crop-image/','/split-image-for-printing/','/gif-splitter/','/es/'].includes(r.route)){
+   await ed.getByTestId('worked-example').click();
+   await expect(ed.getByTestId('generate')).toBeEnabled({timeout:20000});
+   await page.evaluate(()=>window.scrollTo(0,0));
+   await page.screenshot({path:dir+'/'+v.name+'-loaded.png',animations:'disabled'});
+  }
   if(r.route==='/'||r.route==='/es/'){
    await page.locator('#tools').scrollIntoViewIfNeeded();
    await page.screenshot({path:dir+'/'+v.name+'-tools.png',animations:'disabled'});
