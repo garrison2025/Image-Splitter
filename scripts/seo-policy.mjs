@@ -25,6 +25,7 @@ export function alternates(routes,approved,route){
  if(!counterpart||!approved.includes(other))return [];
  const en=r.lang==='en'?route:other,es=r.lang==='es'?route:other;return [['en',en],['es',es],['x-default',en]];
 }
+function assertImageRule(url,origin){if(!url.startsWith(origin+'/verified-examples/')||!/^\/verified-examples\/[a-z0-9-]+\/preview\.png$/.test(new URL(url).pathname))throw Error('Unexpected public preview path '+url)}
 export function robotsHeaders(template,routes,policy){
  if(!policy.release)return template;
  const h=template.replace(/^  X-Robots-Tag: noindex, follow[ \t]*\r?\n/m,'');
@@ -32,6 +33,10 @@ export function robotsHeaders(template,routes,policy){
  // Pages expects one rule per path. Merge additional headers into existing blocks.
  const blocks=new Map();for(const block of h.trim().split(/\r?\n\s*\r?\n/)){const [path,...lines]=block.split(/\r?\n/);if(blocks.has(path))throw Error('Duplicate header path: '+path);blocks.set(path,lines)}
  for(const p of [...blocked,site.previewOrigin+'/*','https://www.'+new URL(site.origin).hostname+'/*']){const lines=blocks.get(p)||[];if(!lines.some(s=>/^\s+X-Robots-Tag:/i.test(s)))lines.push('  X-Robots-Tag: noindex, follow');blocks.set(p,lines)}
+ // Detach an inherited/default noindex only for verified public PNGs of approved routes on the apex.
+ // Exact absolute URLs keep editor, held assets and duplicate/preview hosts untouched.
+ for(const image of new Set(policy.approved.map(exampleImage).filter(Boolean))){const p=policy.origin+image;assertImageRule(p,policy.origin);blocks.set(p,['  ! X-Robots-Tag']);}
+ if(blocks.size>100)throw Error('Cloudflare Pages header rule budget exceeded');
  return [...blocks].map(([p,lines])=>[p,...lines].join('\n')).join('\n\n')+'\n';
 }
 export const xml=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
