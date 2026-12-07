@@ -11,11 +11,12 @@ const decodeText=value=>String(value).replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot
 function attr(tag,name){return tag.match(new RegExp('(?:^|\\s)'+name+'\\s*=\\s*(?:"([^"]*)"|\'([^\']*)\')','i'))?.slice(1).find(v=>v!==undefined)}
 export function checkRenderedContent(html,r){
  const label=r.route+' rendered content';
+ const head=html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1];assert(head,label+' missing head');
  const exact=(values,expected,field)=>{assert.equal(values.length,1,label+' '+field+' count');assert.equal(decodeText(values[0]),decodeText(expected),label+' '+field+' value')};
  const htmlTags=[...html.matchAll(/<html\b[^>]*>/gi)].map(m=>m[0]);
  exact(htmlTags.map(t=>attr(t,'lang')||''),r.lang,'language');
- exact([...html.matchAll(/<title\b[^>]*>([\s\S]*?)<\/title>/gi)].map(m=>m[1]),r.title,'title');
- const descriptions=[...html.matchAll(/<meta\b[^>]*>/gi)].map(m=>m[0]).filter(t=>attr(t,'name')?.toLowerCase()==='description');
+ exact([...head.matchAll(/<title\b[^>]*>([\s\S]*?)<\/title>/gi)].map(m=>m[1]),r.title,'title');
+ const descriptions=[...head.matchAll(/<meta\b[^>]*>/gi)].map(m=>m[0]).filter(t=>attr(t,'name')?.toLowerCase()==='description');
  exact(descriptions.map(t=>attr(t,'content')||''),r.description,'description');
  exact([...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)].map(m=>m[1].replace(/<[^>]*>/g,'')),r.h1,'H1');
 }
