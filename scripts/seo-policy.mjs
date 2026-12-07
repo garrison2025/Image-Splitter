@@ -25,7 +25,7 @@ export function alternates(routes,approved,route){
  if(!counterpart||!approved.includes(other))return [];
  const en=r.lang==='en'?route:other,es=r.lang==='es'?route:other;return [['en',en],['es',es],['x-default',en]];
 }
-function assertImageRule(url,origin){if(!url.startsWith(origin+'/verified-examples/')||!/^\/verified-examples\/[a-z0-9-]+\/preview\.png$/.test(new URL(url).pathname))throw Error('Unexpected public preview path '+url)}
+function assertImageRule(url,origin){if(!url.startsWith(origin+'/verified-examples/')||!/^\/verified-examples\/[a-z0-9-]+\/preview(?:-[a-f0-9]{12})?\.png$/.test(new URL(url).pathname))throw Error('Unexpected public preview path '+url)}
 export function robotsHeaders(template,routes,policy){
  if(!policy.release)return template;
  const h=template.replace(/^  X-Robots-Tag: noindex, follow[ \t]*\r?\n/m,'');
