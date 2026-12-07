@@ -1,5 +1,25 @@
 import assert from 'node:assert/strict';
 import {alternates,sitemap,exampleImage} from './seo-policy.mjs';
+
+ // Normalize the small set of HTML entities used by the static renderer.
+const decodeText=value=>String(value).replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(m,k)=>{
+ const named={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '};
+ if(k[0]!=='#')return named[k.toLowerCase()]??m;
+ const n=k[1].toLowerCase()==='x'?parseInt(k.slice(2),16):parseInt(k.slice(1),10);
+ return n>0&&n<=0x10ffff?String.fromCodePoint(n):m;
+}).replace(/\s+/g,' ').trim();
+function attr(tag,name){return tag.match(new RegExp('(?:^|\\s)'+name+'\\s*=\\s*(?:"([^"]*)"|\'([^\']*)\')','i'))?.slice(1).find(v=>v!==undefined)}
+export function checkRenderedContent(html,r){
+ const label=r.route+' rendered content';
+ const exact=(values,expected,field)=>{assert.equal(values.length,1,label+' '+field+' count');assert.equal(decodeText(values[0]),decodeText(expected),label+' '+field+' value')};
+ const htmlTags=[...html.matchAll(/<html\b[^>]*>/gi)].map(m=>m[0]);
+ exact(htmlTags.map(t=>attr(t,'lang')||''),r.lang,'language');
+ exact([...html.matchAll(/<title\b[^>]*>([\s\S]*?)<\/title>/gi)].map(m=>m[1]),r.title,'title');
+ const descriptions=[...html.matchAll(/<meta\b[^>]*>/gi)].map(m=>m[0]).filter(t=>attr(t,'name')?.toLowerCase()==='description');
+ exact(descriptions.map(t=>attr(t,'content')||''),r.description,'description');
+ exact([...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)].map(m=>m[1].replace(/<[^>]*>/g,'')),r.h1,'H1');
+}
+
 const noindex=v=>/\bnoindex\b/i.test(v||'');
 export function checkPageSEO(html,headers,routes,route,policy){
  const approved=policy.release&&policy.approved.includes(route),label=route+' SEO';
