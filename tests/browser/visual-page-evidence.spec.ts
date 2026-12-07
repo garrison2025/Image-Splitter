@@ -61,6 +61,29 @@ for(const r of routes)test('visual evidence '+r.route,async({page})=>{
    await ed.getByRole('button',{name:/^(Clear|Limpiar)$/}).click();
    await expect(ed.getByTestId('worked-example')).toBeVisible();
   }
+  // Inspect the content below the editor, not only the first viewport.
+  const guide=page.locator('#settings-guide');
+  await expect(guide.locator('.guide-topic').first()).toBeVisible();
+  const navCard=page.locator('#choose-tool .choice-link').first();
+  await expect(navCard).toBeVisible();
+  await expect(navCard.locator('img')).toHaveAttribute('src',/^\/tools-icons\//);
+  await expect(navCard.locator('.choice-description')).not.toBeEmpty();
+  const card=navCard.locator('..');const linkBox=await navCard.boundingBox(),cardBox=await card.boundingBox();
+  expect(linkBox?.width).toBeCloseTo(cardBox?.width??0,0);
+  const faq=page.locator('#faq details').first();
+  await faq.locator('summary').focus();
+  await page.keyboard.press('Enter');
+  await expect(faq).toHaveAttribute('open','');
+  await expect(faq.locator('p')).toBeVisible();
+  await page.keyboard.press('Enter');
+  await expect(faq).not.toHaveAttribute('open','');
+  if(['/', '/overlay-images/','/crop-image/','/split-image-for-printing/','/instagram-grid-maker/','/es/'].includes(r.route)){
+   for(const [section,name] of [['#settings-guide','guide'],['#choose-tool','choices'],['#faq','faq'],['#tools','collection']]){
+    await page.locator(section).evaluate(el=>el.scrollIntoView({block:'start'}));
+    await page.evaluate(()=>document.fonts.ready);
+    await page.screenshot({path:dir+'/'+v.name+'-'+name+'.png',animations:'disabled'});
+   }
+  }
   if(r.route==='/'||r.route==='/es/'){
    await page.locator('#tools').scrollIntoViewIfNeeded();
    await page.screenshot({path:dir+'/'+v.name+'-tools.png',animations:'disabled'});
