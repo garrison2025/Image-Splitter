@@ -74,3 +74,9 @@ main,nav,footer,.intro,.intro-copy,.workspace,.editor-shell,.details,.details>se
 
 /* Keep the embedded workspace loading surface in the same theme. */
 html[data-theme=dark] .workspace iframe,html[data-theme=dark] .editor-shell{background:#151a24}html[data-theme=dark] .editor-notice-icon{background:var(--panel);border-color:var(--border)}
+
+/* Equal interaction feedback for pointer, touch and keyboard navigation. */
+.tool-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 15%,transparent);text-decoration:none}.tool-card:focus-visible .tool-card-icon{background:color-mix(in srgb,var(--accent) 14%,var(--panel));border-color:var(--accent)}.local-handoff select:focus-visible,.local-handoff button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.local-handoff button:not(:disabled):hover{border-color:var(--accent);color:var(--accent)}.local-handoff button:disabled{cursor:not-allowed;opacity:.65}.local-handoff select{max-width:100%;min-width:0}.local-handoff label{min-width:min(140px,100%)}
+@media(hover:none){.tool-card:hover .tool-card-icon,.tool-card:hover .tool-arrow{transform:none}}
+@media(max-width:480px){.local-handoff label,.local-handoff button{flex-basis:100%}.local-handoff select{width:100%;font-size:16px}.local-handoff button{width:100%}.language{min-width:44px}}
+@media(prefers-reduced-motion:reduce){.tool-card:focus-visible .tool-card-icon{transform:none!important;transition:none!important}}
