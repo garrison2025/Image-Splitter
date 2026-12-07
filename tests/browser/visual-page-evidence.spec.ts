@@ -40,6 +40,22 @@ for(const r of routes)test('visual evidence '+r.route,async({page})=>{
   if(['/', '/overlay-images/','/crop-image/','/split-image-for-printing/','/gif-splitter/','/es/'].includes(r.route)){
    await ed.getByTestId('worked-example').click();
    await expect(ed.getByTestId('generate')).toBeEnabled({timeout:20000});
+   // Decode readiness is not paint readiness: the editor debounces canvas rendering.
+   await expect(ed.getByTestId('canvas-status')).toContainText(/(?:px|DPI|ms)/,{timeout:20000});
+   const canvas=ed.locator('.canvas-content > canvas');
+   await expect(canvas).toBeVisible();
+   await expect.poll(()=>canvas.evaluate((el:HTMLCanvasElement)=>{
+    const ctx=el.getContext('2d');if(!ctx||!el.width||!el.height)return false;
+    // These built-in example files have visible pixels; sample several interior positions.
+    let visible=0;
+    for(let y=1;y<=5;y++)for(let x=1;x<=5;x++){
+     const pixel=ctx.getImageData(Math.min(el.width-1,Math.floor(el.width*x/6)),Math.min(el.height-1,Math.floor(el.height*y/6)),1,1).data;
+     if(pixel[3]>0)visible++;
+    }
+    return visible>0;
+   }),{timeout:20000,message:r.route+' example canvas must contain rendered pixels'}).toBe(true);
+   await page.evaluate(()=>document.fonts.ready);
+   await page.evaluate(()=>new Promise<void>(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()))));
    await page.evaluate(()=>window.scrollTo(0,0));
    await page.screenshot({path:dir+'/'+v.name+'-loaded.png',animations:'disabled'});
    await ed.getByRole('button',{name:/^(Clear|Limpiar)$/}).click();
