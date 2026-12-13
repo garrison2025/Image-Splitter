@@ -1,0 +1,5 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {pageEvidence,liveEvidence} from '../scripts/seo-live-evidence.mjs';
+const origin='https://example.org',html='<html lang="es"><title>Imagen</title><h1>Dividir</h1><meta name="robots" content="index,follow"><link rel="canonical" href="https://example.org/"><link rel="alternate" hreflang="es" href="https://example.org/">';
+const row=pageEvidence('/',{status:200,url:origin+'/',headers:new Headers()},html),xml='<urlset><url><loc>'+origin+'/</loc></url></urlset>';
+test('complete approved route and exact revision evidence',()=>{const r=liveEvidence(origin,['/'],[row],xml,'sha','sha');assert.equal(r.status,'PASS');assert.equal(r.pages[0].html_lang,'es');assert.deepEqual(r.pages[0].hreflang,[{code:'es',href:origin+'/'}]);});
+test('noindex or mismatched revision cannot pass',()=>{assert.equal(liveEvidence(origin,['/'],[row],xml,'sha','old').status,'PARTIAL');assert.equal(liveEvidence(origin,['/'],[{...row,robots_meta:['noindex']}],xml,'sha','sha').status,'PARTIAL');});
