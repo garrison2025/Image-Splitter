@@ -1,0 +1,402 @@
+{
+  "kind": "seo-live",
+  "production": "https://imagesplitterlab.com",
+  "status": "PASS",
+  "scope": "Verified core projection of actual completed production audit; HTTP status, final URL, canonical, robots and sitemap only. Other observed metadata retained in original artifact; no actual indexing claim.",
+  "pages": [
+    {
+      "route": "/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/",
+      "canonical": [
+        "https://imagesplitterlab.com/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/split-image-in-2/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/split-image-in-2/",
+      "canonical": [
+        "https://imagesplitterlab.com/split-image-in-2/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/split-image-in-3/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/split-image-in-3/",
+      "canonical": [
+        "https://imagesplitterlab.com/split-image-in-3/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/split-image-in-4/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/split-image-in-4/",
+      "canonical": [
+        "https://imagesplitterlab.com/split-image-in-4/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/split-image-in-9/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/split-image-in-9/",
+      "canonical": [
+        "https://imagesplitterlab.com/split-image-in-9/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/long-image-splitter/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/long-image-splitter/",
+      "canonical": [
+        "https://imagesplitterlab.com/long-image-splitter/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/instagram-grid-maker/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/instagram-grid-maker/",
+      "canonical": [
+        "https://imagesplitterlab.com/instagram-grid-maker/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/instagram-carousel-splitter/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/instagram-carousel-splitter/",
+      "canonical": [
+        "https://imagesplitterlab.com/instagram-carousel-splitter/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/tiktok-banner-maker/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/tiktok-banner-maker/",
+      "canonical": [
+        "https://imagesplitterlab.com/tiktok-banner-maker/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/split-image-for-printing/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/split-image-for-printing/",
+      "canonical": [
+        "https://imagesplitterlab.com/split-image-for-printing/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/gif-splitter/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/gif-splitter/",
+      "canonical": [
+        "https://imagesplitterlab.com/gif-splitter/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/merge-images/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/merge-images/",
+      "canonical": [
+        "https://imagesplitterlab.com/merge-images/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/image-size-checker/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/image-size-checker/",
+      "canonical": [
+        "https://imagesplitterlab.com/image-size-checker/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/recolor-image/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/recolor-image/",
+      "canonical": [
+        "https://imagesplitterlab.com/recolor-image/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/invert-image-colors/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/invert-image-colors/",
+      "canonical": [
+        "https://imagesplitterlab.com/invert-image-colors/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/green-screen-remover/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/green-screen-remover/",
+      "canonical": [
+        "https://imagesplitterlab.com/green-screen-remover/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/square-image/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/square-image/",
+      "canonical": [
+        "https://imagesplitterlab.com/square-image/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/aspect-ratio-changer/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/aspect-ratio-changer/",
+      "canonical": [
+        "https://imagesplitterlab.com/aspect-ratio-changer/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/discord-banner-size/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/discord-banner-size/",
+      "canonical": [
+        "https://imagesplitterlab.com/discord-banner-size/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/crop-image/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/crop-image/",
+      "canonical": [
+        "https://imagesplitterlab.com/crop-image/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/image-resizer/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/image-resizer/",
+      "canonical": [
+        "https://imagesplitterlab.com/image-resizer/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/perspective-crop/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/perspective-crop/",
+      "canonical": [
+        "https://imagesplitterlab.com/perspective-crop/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/brighten-image/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/brighten-image/",
+      "canonical": [
+        "https://imagesplitterlab.com/brighten-image/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/overlay-images/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/overlay-images/",
+      "canonical": [
+        "https://imagesplitterlab.com/overlay-images/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/split-screen-photo/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/split-screen-photo/",
+      "canonical": [
+        "https://imagesplitterlab.com/split-screen-photo/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/es/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/es/",
+      "canonical": [
+        "https://imagesplitterlab.com/es/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/es/split-image-in-4/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/es/split-image-in-4/",
+      "canonical": [
+        "https://imagesplitterlab.com/es/split-image-in-4/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/es/split-image-for-printing/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/es/split-image-for-printing/",
+      "canonical": [
+        "https://imagesplitterlab.com/es/split-image-for-printing/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/es/merge-images/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/es/merge-images/",
+      "canonical": [
+        "https://imagesplitterlab.com/es/merge-images/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/es/crop-image/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/es/crop-image/",
+      "canonical": [
+        "https://imagesplitterlab.com/es/crop-image/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/es/image-resizer/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/es/image-resizer/",
+      "canonical": [
+        "https://imagesplitterlab.com/es/image-resizer/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    },
+    {
+      "route": "/es/aspect-ratio-changer/",
+      "http_status": 200,
+      "final_url": "https://imagesplitterlab.com/es/aspect-ratio-changer/",
+      "canonical": [
+        "https://imagesplitterlab.com/es/aspect-ratio-changer/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "sitemap_listed": true
+    }
+  ],
+  "provenance": {
+    "run_id": 49082497499,
+    "artifact_id": 16663175512,
+    "artifact_entry": "seo-live.json",
+    "source_sha256": "990eee293eaec8fd6b94042fe5ebbf80f9ea735085dbf481a3ca14b5e77fdc3e",
+    "workflow_checkout_commit": "3ec2099148acf15bb58e2b616567b6f7ccfa3641",
+    "source_url": "https://github.com/garrison2025/Image-Splitter/actions/runs/49082497499",
+    "pages_checksum_fnv1a_utf16": "9ab6a5ea",
+    "projection": true
+  }
+}
