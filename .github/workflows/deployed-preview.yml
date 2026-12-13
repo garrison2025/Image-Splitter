@@ -43,6 +43,14 @@ jobs:
             if [ "$attempt" -lt 10 ]; then sleep 15; fi
           done
           exit 1
+      - name: Compare accepted SEO evidence (advisory)
+        if: always()
+        run: |
+          if [ -f tests/seo-baseline.live.json ] && [ -f test-results/seo-live.json ]; then
+            python3 tools/seo_drift.py --baseline tests/seo-baseline.live.json --current test-results/seo-live.json --output test-results/seo-drift.json || echo '::warning::SEO drift comparison unavailable'
+          else
+            echo 'SEO drift NOT_RUN: no accepted baseline or current evidence'
+          fi
       - name: Report canonical hostname redirects
         if: always()
         run: |
@@ -63,4 +71,6 @@ jobs:
             test-results/deployed-http.txt
             test-results/hostname-dns.txt
             test-results/crawler-access.txt
+            test-results/seo-live.json
+            test-results/seo-drift.json
           retention-days: 7
